@@ -1,109 +1,7 @@
 {
   "version": 3,
-  "lastRun": "2026-12-02T18:24:11.738Z",
+  "lastRun": "2026-12-03T22:13:53.468Z",
   "knownKeys": [
-    "url:https://news.google.com/rss/articles/CBMi7AFBVV95cUxNd0pFRVcxZW5fSGlrZjVNVzBmNE1mc2ZibnFnZlYzZERjTjF3LWh2SnJrLUFZQmhkTHFqdUdwaTZuRG9qZUFUSUVSUlR5VjZlc1Nxc2Z4RWhvNFRjbnhFQ05KRTJ6SllQU2xwWFlEVnpSQkMzcWx4bHIzQXNmTlZhWWx3dFZKbHZ0YmZzV1VoU3B1SzhvRnRuUHMycGhqWVcxSGxtdDR6ZE1TcC1Ed1FSWGlmYnhMQkxmX2lLeEVxeVZJTUI1RWotMnoyNDBvVmFtWUt5TjUxaF9HR3JhQURCQnNGNkdLRE5EWkl6WQ?oc=5",
-    "title:mp york presses ministers on battery waste electric scooter rules and school repair bills smn news",
-    "url:https://electrek.co/2026/09/29/we-dont-need-more-e-bike-laws-this-11-year-olds-ticket-shows-why/",
-    "title:we don t need more e bike laws this 11 year old s ticket shows why",
-    "url:https://news.google.com/rss/articles/CBMimgFBVV95cUxPNC1YRnFwLWpXc05oMlkwYzY5WG82bHVBWnNrRkFGWUFMRVFwNklZVVRDckQ0UU9nWUIzaHdIZGwtbm5vZk1UTTNGNnNEdkpJZHJTdXk5Q0VvT2hwMFdob0NVbGZDNkFyT0NLUTlQUE1BUF9pRGFNSmM3NHY5RWVJSTNQXzVvUVZHQlV1TzMxa3IwZzg4MlA2RTd30gGiAUFVX3lxTE5wYWhBNWRQSWVreHNrUnh3Z2E5WUFEdUhrV1ZJcmljRTh3LW1DMUV1R1NXWEladzJMT21oblltM2pSME5SU3gzQmstMkxibjB4b0N4UGVaV1pnQW5DQW5tWEpTQmNMS3lxa2NRWFUzVUJGbEhhaE5PTWJJTUZFMk5uVl82LTJSWm5UZVRlZWN4OUtfOXBRSjdUNktqdU83eUtIZw?oc=5",
-    "title:e sprinto to launch consumer electric scooter in october autocar professional",
-    "url:https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNG1PdHpkeUtOa0FfbkNDSzFGYVQ2cTJQa0Q2enpUcUhjc2VKR1BaYVl5UktpZmZCRThRTFI3UlhHaktSZlItN1FnQzZkdjBBS2xKWXZwWkYzcFpmUF9xa2QwTmJid3FrNTZXdkZadmhHMDJwTnV2VGZmNUJnMHdiNkVXVnJfSnUwQzhob1B1V1RiMjc2Z2RtUU1rT0Y1VmxPODNQNk4wRTZOdk5Xc0RKUW5ZeHJfZWNpVnBVQ3dWeWdwUmVMOUZCU0RfdXIxV2V5aWcxTmJkbzRMZ9IB3wFBVV95cUxQbGFZX1Fnd0RLY1ljTUhwVDNIajlvMUhIMExQd0hkZXczVFRvT3BsUXQ0WkJHT3JxUU11M20tV181MGF4V0RVcmgwOUs0M2M5NmpOM0tsYlFwZDRQUndhREZ2Qkh4czJsMnNoY2dtRE9Zekw3cGVjR1g4Qmc3V0wtVFJpOFNxZWNETngxQThWdUZwTzVZal9ubzgycEZQQ1dLRExoR1lZc0tEaW51U002TnVJOGhXRENoZnBfOENKY3Y1WkRDWUhabWhXbllDcHlLanlabmdIYWdhR2dTR0dN?oc=5",
-    "title:jagtial electric scooter catches fire after battery explosion while charging deccan chronicle",
-    "url:https://news.google.com/rss/articles/CBMitwFBVV95cUxQRFNhb0pfUkNvaEtCdXdmRkJDbXJYZzd5RWt5X0FWUWlSeHE0SVhLb0pDNmRqOVZPM2tLcENib2E4bjl5NlMycllBcXlkX0N1UVlyaW1KSWplUXBiSDdtUmkzcWNYZGZic2ZmTjA3TUlUeGJ3ZE9oWFk5VDM1d0FHV0Z3NEd5X0ozMFVsZmdFMFg5dHhzcVc4dGpZT09jR0dZVVI1SDJSb05MVmFJX0FISUljTXdMdkU?oc=5",
-    "title:fire prevention week targets battery fires your home policy may not cover the e bike money talks news",
-    "url:https://news.google.com/rss/articles/CBMi4AFBVV95cUxONHczYm9mQlZmMDJTRXJ4WmUzTkdfQU5ZNHBvb0Rrb00zWkxLTmFYaVJubmdUWmhndkRTbUd1cjd5d1ltWGhGZ25KcmRFd0RyWFZPdHY5Z3J6QVdTUmpSSUdUSWx6bHQ5S21MdXpQNTR2TUJUZTkxR19aZ1JtczlfcmZMbGl2bzhPdW12dzFOd0Z0VWxhc3diYUFobG1wVjhnRDVUWlNxQnVmSjhCR2M2RkFvM0lUc3FuVmlPSHpmTDdIMUJkVUtvTnBEY0RoRi1LMmRmNkdNTGw1aGtmc3pLdA?oc=5",
-    "title:jhelio launches four new electric scooters in nepali market ratopati",
-    "url:https://news.google.com/rss/articles/CBMihwJBVV95cUxOQWRRdFJld3dlVGJvT0N4OFROTmhlMlVBekVzbExmYV9IY1ZjeWZSQkkwdnk1YlViRjM1ZHdoYzZ5VG90d2JNa2pKcUFxM2ZPczFRcU84MmVZR0hiRUpneU1yUU5nakNSNDh6VGpmNUhJX2kzYVZTamZ3MmsxcGJKZTJ0YXJKcjViQk1VQ3hIWFFCNXN4RGt3TWlMQlM5T0xTd2RGR3lVNlp5djhsdHlMMnpnam85cW15VDdjWjA4QU9tWE5pNGlFdVJaUjJxX2x3LVdRSk16cEJ6VWdBWHRITHhNY1N3dVM0OXhGZnFraHB5c0JXQmxOT0FDdmdPTVFGSE9OVEZzNNIBjAJBVV95cUxNMnl4Ykg1ZlJwNFZkRmY2d0pYbWI2ZW9kM2hfVHl2eGl1dzYyVU55bVdJV3V6N3NZMHFXOWJ0TnZtZlRheFFkWlVoUGtRakpOelp2ejJxYXNOdjFMNjN2cTZETGplZ0dnaHowVTI0NHdEV3VCS1NGcDBIeXotcTRldUNFdUZyQW9JSUF3dm56NzJoOTBoaTB5V3JFbXVJSmpMS0Q1R2xDUHhxOWRrTzRHNS1kLV9TREFkV2lqRmFEQ3Q5MFU2M1J3cTcwSTNaTU83dDNWb1YyejdBQmcwNkxiR0hKRjV6ZHNpQ3A0cFJDblhIaEZjZDRCRkRFM19vZHFkbGNNYlBubTZReXhk?oc=5",
-    "title:honda qc3 promises 145km for 1 35 lakh but only five indian cities get the electric scooter first at launch business today",
-    "url:https://electrek.co/2026/08/26/bafangs-new-electric-bike-motors-produce-8x-your-own-pedaling-power/",
-    "title:bafang s new electric bike motors produce 8x your own pedaling power",
-    "url:https://electrek.co/2026/08/03/aniiokis-latest-6000w-dual-motor-e-bike-blurs-past-the-line-so-much-its-basically-an-electric-motorcycle/",
-    "title:aniioki s latest 6 000w dual motor e bike blurs past the line so much it s basically an electric motorcycle",
-    "url:https://electrek.co/2026/07/31/hmps-new-3999-electric-scooter-is-the-affordable-street-legal-commuter-the-us-needs/",
-    "title:hmp s new 3 999 electric scooter is the affordable street legal commuter the us needs",
-    "url:https://electrek.co/2026/07/29/huffys-kids-e-bike-makes-a-compelling-case-for-pedal-assisted-riding/",
-    "title:huffy s kids e bike makes a compelling case for pedal assisted riding",
-    "url:https://electrek.co/2026/07/20/will-we-soon-see-sodium-ion-batteries-on-electric-bikes/",
-    "title:will we soon see sodium ion batteries on electric bikes",
-    "url:https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fWG5sREsyaXV1SjQwTVpTRGNwX3QzVTBadlBybC1jczlPaDhCZnVIWkxNSlVVQV9OeTNrLUJYU3VXSTVrRWlxdEs5Q2ttaHBVMS1YTzdNdnhjQm8?oc=5",
-    "title:what can i do to prevent e bike and e scooter battery fires bbc",
-    "url:https://news.google.com/rss/articles/CBMipwFBVV95cUxQWk9yS2tGT1F2eVBkODVBNEItS3dwRXVWbWN2OVJNWExaRUtHQjJpQ290Q09zRlJFVVNqQXJRRk9KOE5IT0lDeXNwRkpEcUhOUGRkMXFBZnhUajAyRXF4VnJuX1EwYnFzRnlvcU1GX3pPcllDQTRXOXFtLVM3ZTNSdElEVndmWWMybEFjYXN3RFBTb0xqNXN5ZUUwOHQwWlc1NGF6dlphQdIBrwFBVV95cUxOR3p0Y0c1UE4yelRlZERHWXk5OGxXanFVMDlWd0dxTUZPNENrSDM0VEgwSDBMczZtcFdaajl4RXYzWTJNQjJXbkFDaGlGTWxZTzIzbWNqdDFVTlJ6UlVrZlJJVUhoOEM3dmxMbU5jUEpQczI0NkFqem9VdE02OHZYZXB1eXVQTUw5RWZsN29CWjhVSHNKd1FTWHdGSkQwQ0FxdnZjMWxuOUc4V0ctSjVz?oc=5",
-    "title:electric scooter battery fire destroys university bus in faisalabad the express tribune",
-    "url:https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcHZjOF9Pb2pwQk1HVzVzWFpPVXozbFZNOHhNRTgxZkFQaFZuTTNnVnJ5bEd3WjBPTWhqMlA3UGw3SjdGeGtOX3lwbE4wQURRYUdOd0FmbXM0WnlUQUt4cFRGZWFpcTRGQVdBby1Yd0o0dzJ3b1FHVGJoRDNiYThkTzJXYlBkcWZjMEJtZGFrRFZOeDNodE1Fank4UDdURE1ZeXNJM0pUS1VHTzI2LWdWRlUzNTlTT3BxNmxpcHRCQk95LW9qMGU4OUJVeWNJelNaZnN2V0xHUWk4UdIB3wFBVV95cUxOdEVMR205WDgyRTJlZ0JrZS1wQ19ES2pzRENRZ3JFWWh2RGpBTmFrMjdDNnNfNGhuTHp0UUxBZkswS3NWaXN4cGt3NGszeTk5aGZIWDA4Y09qZjc5NzJKLWNaMjJNWF90RUt2aHdDZllCU2s1blNzdE01SVppZXdORlVBNXFJTzlMUFYtMWk3S3VjSG1fYXBkWnpaNEp1LW1JWGZibUljOGNiWEVWWjA3UWlUYVZqS19pNWdFNXlnRVpncVFLQUxocEUxempyQnV0dFFVT2xldVhNRDNFU2xr?oc=5",
-    "title:honda qc3 electric scooter launched price 145 km range battery features rivals and more livemint",
-    "url:https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWGkxelhCS3lYRkxJeFZvNzd6VjJ5MlRNSm12Ul9iSkxxSHV4dlNuM01Qb3VnMGd3RlNLdnJmV3NSd0l4Rno1eFk1UXYwaTVkdFNxem9hTzNmdHdaaFVyT1k2SC1XTDdsUGtaeV90SkZubF9MaW1MbEI4QVRpZ0NjSFFLNTFfQ1p4SUFjVzhVa0RYMzRaMmo0cVlIY1BYNmZCa2kwcE5UajFzeGpFLXdfMHppbld1OTZERU5rSGozN0RCSzQxRk9uRW1vV3BwTFBOdmtGSWtkWE9vUzRpN2VxajQtLV9LRDAxb2NB0gHwAUFVX3lxTFBMMDZQSEhnbEkyLWI4MzQwT0hfaEtGamxBcUJVSzYtLXczQWM2dUp1N0p3ZG5uczNSOGVVT05Gd1hZYm9XcE45Z2lPM0phU2NSR2dSZmwzQVptMVlCaDQtZ1pPRWktWWdHZmdaZGpvS04yVmZpbnRrSmxHSE9yLVpRb0VwTmV5bE94NlY4YzZlaDFpYVNXWnd3dFQ1c180RDBGa2ZocXd0WDA2d1hSLW1uS0dFSms2TjlTRkpHV3ZzXzNrcDlsaE41VEZUaktpeGRQXzJiNEhzRFAyTzhxSFVlTUc0cDRHRUZpSmhEZ013Rg?oc=5",
-    "title:honda qc3 electric scooter launched at rs 1 35 lakh new tvs iqube rival gets 145km range times now",
-    "url:https://news.google.com/rss/articles/CBMirgFBVV95cUxPTzluRFJOczRBWmVNNXA1elMxdEJTWm9xbnFUM0dERmtoRG16TGhHZ1hRdW9FOEJnc2ttcUVzUFQwYzRaMzQyWXVISWpTVXBVOGVGZ0g4WWFYTGt6T1RSZF8xU2QxdGQwWDZzUHN0bGVHalNTVWJ6T0ZRN25VM1kxd1Ixb2loZVo4aEFQb0Y3M0xlV25QdEJBbVRLQWIyODZUcHliSWNQM1YxSXZBYWfSAbYBQVVfeXFMTkpIemVxTVpCVXlxQmJ0Tm40MFFxNGt1U0Y0VWowV2RkaTZlUE42S2EwaE1KY1R6LXc2bE1Kd1RYSnRleVMxNlVVMUJ3Mm54OVRjWllhUmpYUFhneTNsQXU4NXQ3Qjl4YXh5RTlQWTlXTUZBWW5VUS1mTDk0TGVORkg1Q2FXLUxnelFSVVBUckd0b0FxVGc0ZW9XSVVPWmtsbzVIaEx2dm9QSDBSWTZEN0dxaFZMdWc?oc=5",
-    "title:honda announces pricing for qc3 e scooter cb500 and updated cb350 range autocar professional",
-    "url:https://news.google.com/rss/articles/CBMingFBVV95cUxON01lT2dTSTJXNjIwTlJBNUFVZW5sc1R3VXlnNGZHRUg0X0w1Rk5NYnZyTmc3WEFhMk1HUmRlMl8yQWozZHMzMy0td0NibWpkQXNDWnV3YzJvemV0ZDgxdktRdVZCVklJQkU2dkRzUEk4dDY4ZFFxTU5iRDhWRlVYZVhZODRFZjVERFhHRnZUbTJVNUJCTTlUaDl0UXUtUdIBowFBVV95cUxNSVhpSW1oSlVIOU5aNHBPZFJNS21XeDY4dE80YUdEdF9wcF8xVldrU3VjVlJ2QkhXSE9OOXA5UlM3SFNZZ3FfY01ZVm01U21MMlQ0S0tMWk9vWXZPNVNNWllIakNrM19XdDBtQ1VwQ0M1T1F3eDg3UWJ6NXBfQ2dqNHRBWWNYUGpTdXowR0taU1ZRTENpLUJkQklrU1FFRXFLN2Nz?oc=5",
-    "title:5 new electric scooters launch in pakistan offer 100 km range propakistani",
-    "url:https://electrek.co/2026/09/21/south-park-just-took-on-americas-e-bike-problem-and-surprisingly-nailed-a-lot-of-it/",
-    "title:south park just took on america s e bike problem and surprisingly nailed a lot of it",
-    "url:https://electrek.co/2026/09/15/segways-new-28-mph-muxi-pro-cargo-e-bike-gets-automatic-shifting-and-regen-braking/",
-    "title:segway s new 28 mph muxi pro cargo e bike gets automatic shifting and regen braking",
-    "url:https://electrek.co/2026/09/08/engwes-new-e26-3-0-packs-dual-motors-full-suspension-and-tons-of-torque/",
-    "title:engwe s new e26 3 0 e bike packs dual motors full suspension and half a deer",
-    "url:https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV3BoTXJGQldqMUdqdFBHQnFZZUY3RTZub3BWRExrQ3E0NzQwcXYwSUlGNm1PclVuamF4NGZpanVzR1NSN1cwZG56X2F5THVtbDd6bTdhaHZYU1ljaDJpNUxpTVpMRE53bS02V3JZd25WbTZfdnZqdUtrRUotLUpCNzFXOE02YnRBZ3J5WjRpYm0xZWhnU1dLcEhpRWotSTcwdm5JdE1IWmQyMlNwUS1IbWlCejlsM3dISWlrZmtMbzM?oc=5",
-    "title:fake ul certifications fueling lithium ion battery fires in e bikes and e scooters the legal examiner",
-    "url:https://electrek.co/2026/08/25/i-tested-this-lithium-ion-battery-charging-cabinet-as-the-safest-place-to-charge-your-e-bike-batteries/",
-    "title:i tested this lithium ion battery charging cabinet as the safest place to charge your e bike batteries",
-    "url:https://news.google.com/rss/articles/CBMixwFBVV95cUxNUG1WSUFKV0R6QTZtUDdZalZZYXhDVUQ2QXVaNXV5NnV4Tk9rNVM5azljQnEyMXlGblhvd25NcDlKczJVN2diSXZUd1VGYWREOWdLSWU4ZUpIczY2R0p0a1F2MktnUXlJN29jLVdNYnhlWmJNM0NTRVNwcW9mbm5yNHprTHhGbjlTZFp1UDhybWs1NGtKbjc2ZW9xelBJdGtzUkJEZmhwVFpDNkxpVHNsclhSZTRvMGlNZWZoNkN1WUJxWmN1MkJV0gHMAUFVX3lxTE5xRnpJMXVEOVFra0poeXhtbC1oY2tueTctay1LY3NVUHZYMlo0ZHJLcU5Bb2VTS3YwZW5xZWd0VEhOWmNEalBsUzZTUG5qTHlQTWRiX2JPdFEzODFiYXRGM0lmZGVZQU1PNlozaUx1bVFFdmdiVDBBaTduTUx6eVNmQlVZQkY2c1BMdmZVbGQ2ektPVS1sZEJkUS11bGxJUjBCYkVDbTFzeDFyNnJXZlRHNUs2M3lRN0ZrWTI0Y3BQV25GQlJqNk1JVHIyYQ?oc=5",
-    "title:simple energy raises 1 750 crore as it targets india s mass market electric scooter segment cnbc tv18",
-    "url:https://news.google.com/rss/articles/CBMihAFBVV95cUxQRy1wTHQ1Z2lJam5uWldnX1hPcHQxZDI4VzVfck9qcy1zOG1RckRBMmdVTHVCZkNqMko0N0M0V0tBN1FVejhTSmNmdk9tMGdqY054N2RGYTdGSzBBMnZKY2R6Nko2ZmtZSUJWQ2VaMndicm5mRlNvRXppS0Y5TkFTZ2YtZUw?oc=5",
-    "title:electric scooter battery market size share growth 2034 fortune business insights",
-    "url:https://news.google.com/rss/articles/CBMipAFBVV95cUxOY05KTXp2MzBFMUZJaHRQMFlvYUxMbEdnc1A4VkhEZ2dRTnJCOFY0MGlDNG9aYlVkWjdrYTlFWHRxMG9ENjRmSGRLdXg0MEo2SnZrZVZxZUZvN2N1a2xWaGl2RTlkVlpyM2NFX0VFSk1XU2w1UG5pRXBqY1JyQzE1SkZXQzFlUGVJczBOSVFpcGJvcUtkdllUcHFmX1hjNm9LRnJMN9IBrAFBVV95cUxPZzByd3FpcWNnUkwtNmVqSVlTSGs0UVZoampkSjcwaFFQNFBTUUlwdUV1bGpGX1ZCeUE1ZTlTSTNBdXVPWWlTTHg5WWE2Tm9ZVVJvTmZYaG9nQlI5RGdGMlRBc2JtWnFfeWx2dk14eFlkR1lrNG1XclhORWlpX1N6SElpWlJEeXZRekpCcmEzOC1aNWxVSEJqRWhVZjNsNWhabWltRkZod3ZDb0Ft?oc=5",
-    "title:e sprinto g1 electric scooter launched prices start at rs 89 999 carandbike",
-    "url:https://electrek.co/2026/10/13/lectric-launches-lighter-lower-cost-version-of-its-bestselling-urban-e-bike-lectric-xpress-lite/",
-    "title:lectric launches lighter lower cost version of its bestselling urban e bike lectric xpress lite",
-    "url:https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yZC1qV1hKZWtzUzg5NDNvT3NPOGI5bWozNVVfck1iQXJsS1FxODJ4N3JVNFQwZGhjSW5PQ2V5MW45ZzROSUJudEY4bnBoakE?oc=5",
-    "title:vlf strada electric scooter launched in india at rs 1 20 lakh gets up to 250km range motoroids",
-    "url:https://news.google.com/rss/articles/CBMingFBVV95cUxOaGdpMEFKNTA2b1RkeWRvUVA4Q194SEd0Q2xqMXdYTFBSS0U2T1dtbl83akdHLXQxTUZNZnBjTkFxTS0xUjd5QmZkSFoxNDF3S0xaLWJXNDlxaGpkclVvZGxrdjR4V0c1bE9pSVRId0pjaDJoejQ5Q1ptczI5RFVUcDRiVUZZU1N1Mnk2TnA2NnNnOHdPdS1fYnNIRWJaUdIBowFBVV95cUxPSEdXMjhtR1VkaTYyZ2c1R3UtcnF4REdka3J4YkZGdzhHaUw5U2RQNkxIcTZrbzJMQU5ESG1fbFJFYjRwbmM0SG0teTBKcUJxS3ZGajViMDR1Vlo3d2xkaU90eXJpM0JpQ0VYNTVQQ29VdnNtZE44VjE2WHpnWFV0bTZ3TTk2WnM5M2VDX0FmQklUZFlaQ0l5UGdKS1JHbGZEeVgw?oc=5",
-    "title:ather to launch budget electric scooter by august to rival ola and tvs times bull",
-    "url:https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLXEtd1BuaUpoM0FFV0tWXzYzdFdZUWRZeEQxd2NBSlpOc3JhaU5udF9Qb3JkQ1JyOEw5YmhoWlhfcmhLZ1RJOW96VzFRZ2hjamhPT2FqUGpVQ3NXQ1ZndFpVVXNtMm9aRWtScHB5QVF2VzBvMDI3aEh0U2dWYmF3X3lQUUp5eDZDRUEzNGMwMTZlazRyZXRTV1Boa0ZwUXFybExiSWthekY4d0MyOWJOZ1RTTXY1STkt?oc=5",
-    "title:hub motor market to 2035 e bike and scooter electrification fuels expansion news and statistics indexbox",
-    "url:https://news.google.com/rss/articles/CBMitgFBVV95cUxPbnRJUFpoUFBKRC1ORmxDLTFSVW9iRUN0ODNkZV9HeUtCOEx1WHA2cXlCOVEwMnU4TVlkeGVrZVhpbFI2cGcwOHh2Nl9UOEhrY0ZMeTdZZ1dKOEw2bG81YVM3c1JpelplWHNoNWlwa3RRZGZtRS15bzBtWU05SHVPT21ZMGl1MEJnQWstMG50Tks5alk3alYtbG1zNFlyNS1xQ1VRR1NLZVhRRmpVUkVEb0dueENoZw?oc=5",
-    "title:bike culver city celebrates legal win with e bike regulation law culver city crossroads",
-    "url:https://news.google.com/rss/articles/CBMikgFBVV95cUxQUE9mTXNJYkUtM21pNjNiZHM0cy11QmYyWm5MUkpCRUs3WEVZOVJWWEJoWTFlWEkzVHFnamw2NmJsMDYwTXpoMVVKc1RTWlZpVmNqWHpKelV0T3NvT3lhMWxrakNCbkwwZlZKX2FjLTlCMTgzRHlwTVFwdnZFS1dtbGU4TTloRFhpTkkxYUFpUVJDdw?oc=5",
-    "title:taylorville police prepare for e bike law roll out taylorville daily news",
-    "url:https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTEVCZXJPMnNqNnEwSnFvMVFtYmZHT2phRmNybXgyTlpnbkduZ1MtS3Vta3RHdmo5UG93RVBmanNsdDk0YXJKMWtfXzJKU1ZHS0ZPZFhNVlhWMzRuSWZuM2tHSjgzR29Pdlp6OTdweFJNSk5HbGI4T0FCVlJLSFBTcE9XUjhpRUl3Y0YzaWRCbXNIMFRPd2dHcEhNTkE1V2J5ZjBzbnZDYm5RSmtTWThWTEVWWDdtckJUV3JZWlFDcjZtWW5lVW9aS0pJdlgzWm9qOWJxeTFVdkjSAd4BQVVfeXFMUGp5WmVxSGFSNlhVN2tpWmtvVmI2b3hSZ2JGT2NxYUVyZ0Y0N3RES3F5aWdCUXkycHNKUERSdWNzTTdyZXdjTHg2aGZNckpuVzdaNS00YUs5RWMyZk5QeUhFV1EydW5KRnJ0YV9TeFpydl8zaDNibm5Qbl9WSVRGMld0TkxlLTc0TWxLX1A2YUE4ZDB6dHpRVHBiemgyNXoySUh1a1I4MEVWb3ROUzJWRDRCWTFXU2xLNWo5cXRHYUJQdE1pZUZ6cUdDRTVPaU5zSzgtbmRrcnlqRUw3eE5R?oc=5",
-    "title:vinfast takes on tvs bajaj and ather as electric scooter launch plans advance in india livemint",
-    "url:https://news.google.com/rss/articles/CBMixgFBVV95cUxOLXNhSEFvWkVPVVBSU0xOVU5NT0dTN0dWbXlUS0tIbkJHS2NEODMxUm0wWE1mV0d2eGxfVjBTMzk2S0N4RXMyZjJIU1hnZFh5dGo5Znowem04TTR1V3VmVnhseHdqVldfb1o3Y2p0dThEdXRIaGVVRUliSGRWLUgxVC1MWFpXbFpaa2djVnludTRseWVnTV92YXItX3NpNEFUcmdROFBlczdEa3g2VjU5bjJnZlBibzB5eFVwa0FoVVpCeXBvTFE?oc=5",
-    "title:2 200 w motor and 899 wh battery segway unveils two new flagship electric scooters notebookcheck",
-    "url:https://electrek.co/2026/10/07/this-e-bike-fits-seven-riders-and-thats-not-even-the-craziest-thing-about-it/",
-    "title:this e bike fits seven riders and that s not even the craziest thing about it",
-    "url:https://news.google.com/rss/articles/CBMickFVX3lxTE03U0tMN0JvbVVUSXJCRzJxbDViemZJVDl5eHc2VWhpVGkwYUtoR3Z0WGg1M2pFZXExUzcxNktZOXlfTkt2ems0UUt1SHBkVnc5NURkOVlrcGxfNjAyVUtFbWZ2RDhVaHRYdTcxNXBPWGtpZw?oc=5",
-    "title:new jersey s e bike law under attack by riders bike shops and advocacy groups whyy",
-    "url:https://electrek.co/2026/10/06/this-funky-solar-electric-scooter-could-handle-your-commute-without-ever-plugging-in/",
-    "title:this funky solar electric scooter could handle your commute without ever plugging in",
-    "url:https://news.google.com/rss/articles/CBMijwFBVV95cUxPdF8xc3BfcHRaOXBPM052dk9jak81MTZKT25iMm9vejFvYk53ek83a1R4c1ZkUnB4M1JCNk9wQWw3YlBwNll5SlZNOHIzQnA4NUhwa29OT0tyR2pEeGsyX0l5Y1BiNkJoTnZ0clVTQ3ZVMDZQdUJYeXQ4ZzFrSk52cF9rbmRIQTFscjVPakJqQQ?oc=5",
-    "title:ampere nexus ex electric scooter launched with 5 kw motor acko drive",
-    "url:https://news.google.com/rss/articles/CBMihAFBVV95cUxQaW05b3F0N25DRExPbzlwNE1NeGhEajNuODhtbGR5cVJmSUU1NlctWS1MVnZfb0JDT3RpMkRHQk5UdzNxOS1md2xyQmhLRHBfZEtUZzd4Ujg2RDBocUhobXlBdTBuVFJNMXpnY1VybTQ4dzFVV1ZxTXRXLVJPa2paRk84Vnc?oc=5",
-    "title:under pressure deliveroo calls for ban on e bike conversion kits cycling electric",
-    "url:https://news.google.com/rss/articles/CBMiywFBVV95cUxQaVkwX2J4UGlVWjhodDJjQW5wYlVmSmJTMEFZN1p0a016NUFoSlJJUTYyRnJZcXMxY3lxaEI3SjFRZUQzc1dIWXZtdW5YLXJpaEh5eGUwd1JuaGtCdWNwZFdTSF85QjNIRUdDS0V3UHNrX1JxdjFqTmVrM1FhQzFJNUlzQnV4Wlo4STBHekM4bE51Y293Umc1bjh2Z0c2RV9zYW5lUDV3Y2taQlZZdUZ1NDBrcU9vSURnc3RzLWs3SkZkdDR1OW1kX2dSUdIB0AFBVV95cUxPSHdvUER0SkdCeE1Ucl9ROFVjWVlSTHY4cW04aVRWNi1wRi1qQ041TWY2OHk3WElUdmFncUlJVlZfV1Jfd05nVm5JYmNhV1RLNVN6ck9xdDRENnhDYllGOW9zZlA5SE5TZUtHMFpCOENTZVd2OXhBZTlkd05CX1Q0aTQ3OEFTOXN0RjltdXJlMmdEMWtVYXdhUmZlSEZzUnY3SjIxdzl6WEJnVFdzLXMzQmZjSWkxTjI3QjRQWS1wOEQzeEFlUm03OHp0c3EzLXd5?oc=5",
-    "title:upper arlington passes new e bike rules drawing concerns from bike advocates nbc4 wcmh tv",
-    "url:https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWF3R3JiVXRaR3FRZHVTdURiOXJfcFZvbTFud1pOcUJNUUNIeV9KalVyLS04ZHpBMzV5Q2JYOWNpOXhWMGp4M3p5QjdaUEJoRTlPU1RHM0EtVEEzb2FIRnVGbUpJNnJmVzlCalZZTE4xSFJ0V1dGblhfRHRvTEF5NnlodmVBb2NP?oc=5",
-    "title:new ampere nexus ex launch price rs 1 30 lakh 136 km range bikeadvice",
-    "url:https://news.google.com/rss/articles/CBMisAFBVV95cUxQclBqY1dZUWdNdWwxY2xzeC1mNENZODZ1WUc0XzA3TkNTV1FJWjdIZTlERXhlY0pxcVl4NlRiQjY1TVQ0WE4wNlBaOXlTVm1FWmlCakxiN2N1LTFPQzVucXBtZTdEUEdaNjZVWURwdUdrTUN2d0FGVTU2WG56MHF4cWlrN0VKZW9FbFZfYWZsWnZxNG81SlJ6QmJadlBndS1Ld1BRX2szVzNlZjZUbHFEcQ?oc=5",
-    "title:minespider and tenways partner on e bike battery passports ahead of eu regulation bike europe",
-    "url:https://news.google.com/rss/articles/CBMisAFBVV95cUxQZG9MOVJvel94YmZvbVFsQkptcVV5TEttT2ZxZWE4RmxKY0gwZjdIUTdFNC10Y0tQTjlDVEQwYWlQSTJZdDJ5S3dLNGViTk04a2VrZ1ZXM0h5c1pacUN2WDNSWGNQZy12bDZFejN4M3VIUGV2Q1UwM3R6WVhEQ2N1UUZoMHB0QUduLUoxUm9ZNFhLQkV6TE0xRzVrVWw1cUtWRDRBQjZFU2tfMmdYYnlaNQ?oc=5",
-    "title:cpsc proposes new federal safety standard for lithium ion batteries in e bikes and e scooters freedom for all americans",
-    "url:https://news.google.com/rss/articles/CBMi2wJBVV95cUxPTFZBSDR2blVEeWs3djdWWHNRTEl5T1ZwMmo0RGdvVFdvUXZsUzJsMVU4WTBNRHZBcU9odEROUEo2N1FDU1RmSGg3MzBwX2JYV2dnY2stczd2Zy0xVDlRekIxRTdYUENsc3RPQWFhRXQ1TlFfdVJMQVU1Q1FaM2VuM0tHY1dCRGo1MW9XUDVZcElPWXNuRjdDY09LT0ExYzJTMHdzaEwxVVhiVEhxRk9nLTM4MkJXUlV3aVVPNGNUNi1uQ19Lem5GYjUxSXoyNFFKQ1NuS2pnbEJ6VlhVbzJGV0N5NnNEUXRuS1R3Yk1qTk5QV0ZxRGw0MzZqZFQxWXpmTkNZaDUydVY4Z1l6NUlld0RTbUhxTG9aUXN4VW9rY05UTVJDUzVBWDk4Q2VndFFCd1FqNkR6cUpiOG9GUGxRTjRFcFc1NDBnN1ZZdDA2d0ltellKV1daYnlEZw?oc=5",
-    "title:will your kid soon be breaking the law e bike riders could see criminal penalties in ohio wkrc",
-    "url:https://news.google.com/rss/articles/CBMiowFBVV95cUxQZExic2VvSE5BQ2c3bGdOdWJobjlxdmItWkJNOHc5UFppRGtPWDlmcFJsbmszNEt0RzlPRTNDa0FLRHBZWVFjYWtEOEcyVlhkYkZqWGhheTA2aU1lN0VLdTFWeG5iRXd2NWZaaFJKYWxJZDA0bEZHazB0bEJPMGp2VWlyLTRXZ3Uzb085dWkydVNMemp3R2tSdFJJUGpBM2tkRU5V?oc=5",
-    "title:ohio lawmakers to introduce new e bike legislation to create universal rules for riders wlwt",
-    "url:https://news.google.com/rss/articles/CBMinwFBVV95cUxQeXJYRmFhYWpHSUxBaV93MkYwSEZSRnBnNzYxREcxbnVVRlJ2dzh0LWxUZFVmM1cyMHBFbEV5ZjNycUlLanhDcUJSb0lBbzFmbWh4RElLYjJXRDROUUZKX0RTYVNTV2JJU0pmbVpFbEJVU0N1VTMtRmxMQWhvLWR5YUFFZFNnbTl5dzJKeUo0dVdhcGUtWVlra3dxSzQzVUE?oc=5",
-    "title:mayor of london announces shared e bike policy change environment journal",
-    "url:https://electrek.co/2026/10/02/ride1up-just-launched-a-28-mph-german-mid-drive-e-bike-for-an-insanely-low-1295/",
-    "title:ride1up just launched a 28 mph german mid drive e bike for an insanely low 1 295",
-    "url:https://electrek.co/2026/10/03/i-took-the-budget-priced-ride1up-roadster-v3-e-bike-offroading-heres-what-happened-next/",
-    "title:i tried taking the budget priced ride1up roadster v3 e bike off roading here s what happened next",
-    "url:https://news.google.com/rss/articles/CBMipgFBVV95cUxQT1lWZnhXSWtuT0UzQzg2Q2gzbnNpN1VtZ1VIRjd4akRySldON2dfcW5sbDMxV0xDR19mMVJyMUlHQW5Wdm01WWlCc2tHRUNqRm5EZE94bi0xRm5SdUo0TDdYQTBhLV8zTzBSeXVGem9sLUpGZnhHc2pBM1FENmZmd1RBRHFlaUdfeURhWGxDYmQ2NWtfQnd0aGJxT2xCNUlUMG80UEhn?oc=5",
-    "title:e sprinto to launch a new high speed electric scooter in october bw auto world",
-    "url:https://electrek.co/2026/10/01/gazelle-just-made-its-premium-electric-bikes-a-lot-more-affordable/",
-    "title:gazelle just made its premium electric bikes a lot more affordable",
-    "url:https://news.google.com/rss/articles/CBMi7AFBVV95cUxNd0pFRVcxZW5fSGlrZjVNVzBmNE1mc2ZibnFnZlYzZERjTjF3LWh2SnJrLUFZQmhkTHFqdUdwaTZuRG9qZUFUSUVSUlR5VjZlc1Nxc2Z4RWhvNFRjbnhFQ05KRTJ6SllQU2xwWFlEVnpSQkMzcWx4bHIzQXNmTlZhWWx3dFZKbHZ0YmZzV1VoU3B1SzhvRnRuUHMycGhqWVcxSGxtdDR6ZE1TcC1Ed1FSWGlmYnhMQkxmX2lLeEVxeVZJTUI1RWotMnoyNDBvVmFtWUt5TjUxaF9HR3JhQURCQnNGNkdLRE5EWkl6WQ?oc=5",
-    "title:mp york presses ministers on battery waste electric scooter rules and school repair bills smn news",
     "url:https://electrek.co/2026/09/29/we-dont-need-more-e-bike-laws-this-11-year-olds-ticket-shows-why/",
     "title:we don t need more e bike laws this 11 year old s ticket shows why",
     "url:https://news.google.com/rss/articles/CBMimgFBVV95cUxPNC1YRnFwLWpXc05oMlkwYzY5WG82bHVBWnNrRkFGWUFMRVFwNklZVVRDckQ0UU9nWUIzaHdIZGwtbm5vZk1UTTNGNnNEdkpJZHJTdXk5Q0VvT2hwMFdob0NVbGZDNkFyT0NLUTlQUE1BUF9pRGFNSmM3NHY5RWVJSTNQXzVvUVZHQlV1TzMxa3IwZzg4MlA2RTd30gGiAUFVX3lxTE5wYWhBNWRQSWVreHNrUnh3Z2E5WUFEdUhrV1ZJcmljRTh3LW1DMUV1R1NXWEladzJMT21oblltM2pSME5SU3gzQmstMkxibjB4b0N4UGVaV1pnQW5DQW5tWEpTQmNMS3lxa2NRWFUzVUJGbEhhaE5PTWJJTUZFMk5uVl82LTJSWm5UZVRlZWN4OUtfOXBRSjdUNktqdU83eUtIZw?oc=5",
@@ -5001,9 +4899,147 @@
     "url:https://news.google.com/rss/articles/CBMiowFBVV95cUxQbnFMd3ZuOXBGY3BsVlNoMG0wdHRULXpsdjhwaWlCcjlGV1BSV0phMkluaUdQT2RUZDRsY2NQNlFFV1pST09jRXpPRHdVRFpiQlZPemhfSzNBWWFQNGF1c2Fqd0I3WFFvV0pxM0pGQ2lQYTFVM3lfVFViZmQ3SnJqV3VrZzJ1RnNHSDlTYWhIeGRPbXdfQmN6NzRycHJQTTNJX2pn?oc=5",
     "title:vinfast to enter india s electric scooter market with three new models motoroids",
     "url:https://electrek.co/2026/11/06/apollos-newest-electric-scooter-is-also-its-lowest-cost-yet/",
+    "title:apollo s newest electric scooter is also its lowest cost yet",
+    "url:https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGRHTC1mUlE2Y2p5a2VONjVqLUNSb0prYmFtc1lMd2JaUl9Xam02bFRqeE9TTldqVVhucGplZGFra3BycWNiWnh5RkdQV0dKaUhYbEZsdXJ0V3N4dTRXZGxoUU1wYno4a04wemY0MzVaVXBLYUo0aUI4TTkxajVWOEdlX2gza01MRWxFWjhXM1pTSUxrdllUa3NpU21mSUJNVmNQRTBkVUtCbGthZ0VudGRmRHlMRVJKMjln?oc=5",
+    "title:tvs motor launches electric scooter in sierra leone marking west african debut taxguru",
+    "url:https://news.google.com/rss/articles/CBMirgFBVV95cUxQdlhEdFdXMmt6ZGtHOS16UkFIc21hQzhyT0JPVGNCbjl2TXR6eV95TkxudTh4SGtkSFU4eV9KSk1hU1JiM1pvelJtYnZiUHNNeVRnclhuX25GTWl2MEt5TTY3N2oxeG8tR2tVWDB1Y0ZNVnR5bjg0ZTAtYWNvR0stUlBxV0U2RnJzVjdObVZVbkhqdVg3MTFtM19RMlphanZzcWNYQ0dPS3lHNkg5Umc?oc=5",
+    "title:is suzuki ph preparing to launch the e access electric scooter motopinas com",
+    "url:https://electrek.co/2026/11/30/1000-miles-later-this-is-my-favorite-low-cost-fitness-focused-e-bike/",
+    "title:1 000 miles later this is my favorite low cost fitness focused e bike",
+    "url:https://news.google.com/rss/articles/CBMigwFBVV95cUxNbjcwYVVlQ0Y3UDRlc3Z0ODE3UU54cXNNdFBhcVpwS2dmdkQzMFZHQk9JUzJrOGlIOFMybElfM0psUGhZaUdMRGtXbEZZY2VHd2J5OHduZnlEZnp2SlJhSVVnamJkT0x1SUY0NFZPaEU1eUt5NUI4YVAwOWg3YlV4b3poRQ?oc=5",
+    "title:motovolt urbn x electric scooter launch price rs 57 999 bikeadvice",
+    "url:https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/",
+    "title:schwinn hurricane a fun little moto style e bike that won t break the bank",
+    "url:https://news.google.com/rss/articles/CBMihwFBVV95cUxNZnUxdWVheXVaTkVjWmxpM0I3X0gwMGMwZkhqUFRqVG9DbjF0X01fR1UwT1VaVVM4UWZyWDQ3WjNwNVpDdnROdnpXeHRtUXgxbk9JbmlOUkZUc2owdmx6T085TVZYbUxOSkR6WHFlRDhmXzlDM0tlS3JkRzFOQk1NWU1DNEpwZlnSAYcBQVVfeXFMTVIyRGRxRWp0djVYc3lBV1k3Sk5oNnlCWVdyR0tqc1E4R2xRazJhYU8xVmprRk1qU2paZ3lmQzFhbDdkMGFvWU1NUkNIcWVKaHl4amFGdmpyYWYyclBpRV9NeWx2akxJNEZKRXZaN3RraUVTVHZsTEROYy16R2dtaWxkS0dMcm9n?oc=5",
+    "title:e bikes are hot what to know about a new nc law before you buy one raleigh news observer",
+    "url:https://news.google.com/rss/articles/CBMikwFBVV95cUxON3lnM1lNVUllQ1VsSW9DY09FOGVzMXl4UllsbTROY21uWlU2YkxkRTlJTjVBUlBfTk9mRTAxTFJwRlVZRTdKMV9VNmFWOU4yYkFydjhxeTN0bVlsQWxWNGg1ZkNxWkMzeDY5VGlpRXVfSXFVLVd4LWIwcDE5bVJ2RmxSd05FNXV4Q1pxOXQ0T3g1TlXSAZgBQVVfeXFMT0tDd3NnQjZJd1dQZ0lPMlhNcDVwV2pHREZSYndOQXdhcDQ2dG5PVzNZMmxPbE9YSXB1YVp2ZDlOX2d5UVpwcFI3LWlMSW1HLW82REtZSmFiUFhFS3pvNGlzSS13SjBEa055X3FxcnFmamlHZUJzckk4aXkzZmVINkxNdWl1Mng5X0pLZ09KSlFxdXZLWkcyclQ?oc=5",
+    "title:nyc city council aproves e bike safety bills class 3 e bike ban abc7 new york",
+    "url:https://news.google.com/rss/articles/CBMiekFVX3lxTE82VUtNa2NLQVplWFQySVF1RUdwWDhfSTZJOWJQRk9PdGdoZWF5QndsTFYzNjk2S0k3d2tIcG40bkhfemFxZWQ3RzN1MjJUVlJaaUh2TTlxZ1lrLTBBdTNsVExYSkZCcU9aZkRUNjgxUmo1c1NmWU93NmNR0gF6QVVfeXFMUDV1UlFWSm5mM2VDNGlZS0tNSXc2cGxXNmI2Tk91YUtEN3Zibk5DQ0VtRG5DRFhZc0lvd3djR2tydGl5elVBM1c1ZmVIaUhod0pRQ1ZJTUx1ZzVia2RTc2dNMFcwMmNsRHpXOUozSmJhNEZkU093WUtIMFE?oc=5",
+    "title:thinking about gifting an e bike law enforcement doctor issue psa warning sacramento bee",
+    "url:https://news.google.com/rss/articles/CBMilwFBVV95cUxNVm4xYlRiTzJKdWlrN09WTldVeGVkR205MWlFLXNSUThOb1NMcE5WTGtydlV3Rk5MSXBwWkJSYVpPd3ZuXzdWSzhtZXlqMWRNUXVYTUpEaE9GWDc1dFdsb1FxcE9UbVNHdWRVS01hTE1kOHc2NS1XZGJ3X3EzM014djRlY1R6TXJZSEt1NGIwZWRCbHpZcDh3?oc=5",
+    "title:new e bike law among other laws in effect in north carolina wtoc",
+    "url:https://news.google.com/rss/articles/CBMipgFBVV95cUxOdXBGTDdiUE9FNDgzclVidGlnbGdnZWhCd0xyaUdWRUNMeG1UdXFFdUM5REkwdUVyN2N6X0RXdDdOYjNBX19sdFhpMjV4anliMU5ndFdSZEV5azd5NUg4NktJUzdNNXhldEdxMkptMm1TUXp2Q2dqZ1Nranp0bGt6cTFYSGNDOFBlRGJIdHZMSm1LMFF4OTFoU3FlQmlvWnktaDBRTGtR?oc=5",
+    "title:charlotte tightens e bike safety rules as new state law takes effect wcnc",
+    "url:https://news.google.com/rss/articles/CBMitwFBVV95cUxOVFpkdXNWdFhFaEdtTC1ZWVlld1lkcGRBM0U5NURzREwzVXlvbi12bjhLU0VZNFVLeFpSZE80RnljakVxbVlUTHN4NjJ0dnFDYXVxd1JlYjJJbXlsZFNMTGtoNlZyY2Z6UGktYS1aSWMtNktVLUdOTXNzMUU2TFJVY2JEWlBHVWhQWkZUZ0hRT0RlMzhqOGpzS3hSendMay1hQ0EyQ19Eb2FUazcwemVBaWxGT2lLRE0?oc=5",
+    "title:salt lake city adopts new transportation plan to fit state law new e bike rules ksl",
+    "url:https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2RSVGhxX0toVHFBbjRNTzhzVTBLbmZtUGdVamR4bHlWMExEMmduelF3NzhIWTZoOXp1SFN0ejBJbmoyMktWQkVBZHdrTWx0dmFjMUFlVjVpTERCaFFlM0dwLWpoU1FTaE9TdE1aNnhwemVXSC0zbVpSaTBnek1fYUp2dzEwSEVmcEt1ZTB5MzBUVTdFTVE?oc=5",
+    "title:palm beach county approves new e bike rules here s what changes wpec",
+    "url:https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3BtZWdFei1BdUlWYVhlYjRpSXBLX2pGa3ljVGk1VW9FMmtVSmZ0TWV5blB4WS1pUk1KUDlEWWYxb0E0Q1hNcDFRNjY1WnpGYmdzekppVTVLN2xkVmlsNEdHMWtqNE8tX21za2FUS2M2Y2ZGLWFyR1RnZGhSUkFYRTRvQkNNcHNhMUlFdFlBdmtBLUtKWVI2SkRscEx5dUpPVGZUSWhhOGhtdw?oc=5",
+    "title:north carolina s new e bike law what riders need to know wowt",
+    "url:https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ1Zkb1Ftc2VoLWN1bkQ2dWJPM3I3UlRUdFY5aTFzY2JLWWZ0VmF6aDlrNC1BTVRSZC1mNzdmZElYRlM2UTkxTURLSlF4bzNpeGxjSy0xODVfczZpaEhuVlROMGdMcTFjd1pjLWpsQm8wSTEzS1J3QmhzNzlnTmdwaDIxU0RHMmtuYkZSY2hOSjIxQVdUZ2pMRjY3R2FLT3hkZDRONWVfdW9Eal9hWFRxdVl30gG3AUFVX3lxTE5lVWlmTTNVU0tiYWV0aU1IQTJPVkY4Zzd3QlZWLW5FQ21mOEpERDlQaFEwM1BRMnBhSjdpcThWVk5nTXY5dGYxQnI5SWV0MEkxR2NIQjRyWUY2bFh6WkJUcUlHTVNkbktiVnlhbzNkQ21zNlVhN0h4X0E3Qjd0WUh6MC1ESU90NHUxQUJZeEdsMTY2M1pGUHpLay1mQzJyWXkzMmF0Nm9wLTFKdjRfSXRhd1A0cTZaMA?oc=5",
+    "title:nc e bike new law requires helmet for some riders establishes a three class system for electric bike riders owners abc11 news",
+    "url:https://news.google.com/rss/articles/CBMiswFBVV95cUxNZFVMeGVnLXpwUnMyclVYQzMtdHc3OFBRUVIxa3V5WTJvbkM3ejYySGprVllWWS1zQnM4VXVTS1dRRlhDUUd5UmFvZEFaZGx1TVhkZWx0eTF0ZWpSNVptR2xkMXlMOVRtdEtpMXg1em5kR0FoQjNLNkNJUWNMLXZHdGowbEJjd1VMTWp2M3ZwanRpOWtCTVB1dE82WlpfeWRTYjJKTmtBOGg4N0xNem9YTldfWQ?oc=5",
+    "title:congress just passed a major e bike safety law here s what it actually means adafruit",
+    "url:https://electrek.co/2026/11/24/two-tech-companies-tried-to-reinvent-the-e-bike-why-djis-amflow-soared-while-rivians-also-floundered/",
+    "title:two tech companies tried to reinvent the e bike why dji s amflow soared while rivian s also floundered",
+    "url:https://news.google.com/rss/articles/CBMisgFBVV95cUxPTllnM3FSaHNkUUp5c0hkSHlDUE5hbUhfMVM1MkRmUDduWFBvRE1UcEVSZi1ZQ1BnWmpSN3ByV0JzU0s4U2Z4dzQ0MEVyOXBIMzhTNFg4NHc0MGlBU1VoTkNZYUxraUVNYjVLUy0zMnN6bExUNmRBYTRBU3dOLXEwOGt4SUVUbG5TT3liZVUxajVJMjVuYWs5WDAyLVJ4Q1JCdXF5SHcxcEFlZW9hSXI1SVhn?oc=5",
+    "title:e bike and e scooter battery fire safety tips and alert fuel cells works",
+    "url:https://news.google.com/rss/articles/CBMilAFBVV95cUxPU0tWZkdjX2dFZnVhcXh2ZDhteWJiZXo5TC1vWjFYdy1taGtjOW1HWkVONVRvbUZsTUtId0dfTk5NV0ROT3VEYklsR1hIeS0wUzZHc3NRUDh6QzJydk1ZXzlsMnZjWmxNRndFZm9uZzdPN21PQlVoRC10UDIxZ1QxdmpaUXZjRDV0eDN5YUFkaloxRGFD?oc=5",
+    "title:millat tractors to launch five electric scooters on november 29 pakwheels",
+    "url:https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFAwOW94bFhGbEZtMGJDSUFfcjJGRUJ0bjY2Y0hQNWhxUDhSUDItRmd3cHZ4VVRtenNBOHNGUDgyZGR1ckk5enN3WWpHeXhGNF9DaWxxRFFRdWFleUVvSi1yTXJ6eFRaYVBnRzVBZzI1X3h5a1N2b1NqSU5vVVhfS1NYR1E4djh1VjhrUm12NllhcmRTVHlpejBjMNIBowFBVV95cUxQVGtlS3kycndEU3gtLVI0M3ROdzFRQW0wa0lhU1lMLS1BU2UxcVlsR1haMXgtcU9TdnM1bExfX2J4TXdRWHctWlRaVGJFZ01Hc2lzVk1ycENUQ1ZSbC1VUl85b1pBUjNUOVdyc0U0VXJiOHpGQTZQQnM1alFveEZIRF9nOTZqcE9Bakh6LURxTDBxOW4yRkxlUlMtS281ZzRjblhZ?oc=5",
+    "title:vinfast india to launch electric scooters in early 2027 carandbike",
+    "url:https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN1ZhaVp6c080VnlQR3A4dlFNZzJOdVpuNkFFYXVVX3RaRHEzc2Rta3d2R1lYaVJqOVJkN0RvNG9zbldDblQ2aTdkeUU0eE9TeXgtTnUxUjVPMG83ZXZCLVlZYmdyY3ZRX2d2Q1c5emZiLUsweVYya1dBTmRVNWJVXzdjaGYxZ1pSQnRXZ0JhV0tGcG1Yek9XY0tDMjllSUo4S1lOQ3hja1JlaDZlYmpNVjlhSVBrcS01c0JJQzd0REZwNjh1WV84ZGtTNTZNQkNfWkhWUzBsTFl2U1R0SnlVTUcxY3rSAeoBQVVfeXFMUFNjRkJ0bUxPY19FVUk2blNIaHIybFVNd2dScFRCb0Rqc1NFaTVoRzl6NWdRZzMzY09NTXJ0RmpSUDNyNkpxTUZEU1hHX1pWNG9oZzFEbGxyYVU1a1U1LXR6Z1FQdEgzX1VGZDFpQmdDQnhhTTFKdXQ0NlNiMDQ5WEdHUXlpa3ZwVUR1WmoxcjJGbV9oQlVIX2g5d2hNSVNXcDYycHcwWHNvWG5EVmVWM0dtTVZ6NEhydW52aDFpaGRWNlM5eW1HWkxFb04yQVZ0ZjhRZUx0TFR0Yl9naFlSam10SDRxRW93Qm5R?oc=5",
+    "title:vinfast plans to launch two electric scooters in india in 2027 expand tamil nadu manufacturing storyboard18",
+    "url:https://news.google.com/rss/articles/CBMinAFBVV95cUxPZjdlcmI4el9BLWZzemVBYngxQkxWTWVqY00yVG1obTN6d3BNMWhqZEszSnVGRGZJNDluS3E0MUdiNDMtQ25iMlQ2Vm1EbTNpZVJhQ2M0dzlEdjhWNk1uWFMyRHU5am5mb1ZpN3ltMjhQVGdUSlp6SGVUUk1vMzFRLTVlc19Zbld0VUlnTkkyaVBQcXZkdUMxQ1ZMUWk?oc=5",
+    "title:river rx02 electric scooter spotted testing india launch expected in 2027 bikeadvice",
+    "url:https://electrek.co/2026/11/21/toyota-just-built-a-tiny-folding-electric-bike-to-fit-in-your-trunk/",
+    "title:toyota just built a tiny folding electric bike to fit in your trunk",
+    "url:https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjI1eUhzWFpLTGpwQzYxSEtkbVpocDFuZDA3ZjJkSU5kYnZoa1p2Wkg2YVlPZlBkLWNiam9vTWZYT19BbEhXTDliZ0U0VHJJZ3ZHSU5vYl9KbHRSdEE5QlBubGRGSnRWOHBiMXBIbkhiaDc3LV91UFc2ekY1TlZ5MGo4ZHEzOWJ1WTgxTDA2UTRLcjFaVy1QTEhDZWhucnZYS1FuczRKV2Y1T2E0Nzh0OVZTdDVaSkMtbGg2NmJ1MVFRRmRkYVRXSW1EVW51ZU53cTN0Y3F0R19rV0plQUs2cVU3ZVc2Y183TFHSAe8BQVVfeXFMUEFCQWRZMllNSzlhUzJsUkRVemVZR2NhdnN5N0JyVThIc0tlaWFGWXY5SlZLNTZ4c3h1blBmLXZkc2VHX1FUZHM4NEpkVHIxOUNpZ3BZVVdPWEl0TXpncUxyYThaZHZZUTY2bzB4Z0FSY0dNbDk5c3h2U0UzRFEzN19fXzg1dFBEZjNKejkxcWZyTmtiRXVoY2xfSjljUUdYMHBjRGloVkxpdm10aWFPbS1ZLVhfYjJwaEF1bXVtb3hXbC1Ua2JfdDBUemdmRy11c2lta3B1d1ZYSDdjc1Zqdm9WSm9kVGFkcDBEXzQzWG8?oc=5",
+    "title:vinfast to launch three new electric scooters in india by 2027 with a solid 165 km range asianet newsable",
+    "url:https://electrek.co/2026/11/18/rivians-also-pauses-high-tech-e-bike-deliveries-over-software-issues-that-we-saw-coming/",
+    "title:rivian s also pauses high tech e bike deliveries over software issues that we saw coming",
+    "url:https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUU1CMXdkU0UzaE1ncWxIeEFTbHVtZzNlMkdxeE1vcnhlVW1hN3lueUdMWEtUbllxNUJ1NHJvbXVadnVHdlVhd1B1VkdxeDZxLUtBZTdYbW9VZ0hsR1VwcmRmX0FkOWtoWmFjbDNYVldBUWxBNjVJMjhlb19NODV1QVBYSjV1V0ZjWENHei01Z0FNejF0VVJER0ZWUGtwV2xQbVkyV0V5azM1cFhjQzMwTFg2SzhaUENBZnhiX0x5dk5GOXY3Rjl1clk5X3JSZEpCWi1oaGd0VUxLbkVwNzRUTWhHaVVuTmxoeHZMX9IB8gFBVV95cUxPVlpGbFhSajNmSk84ZUdHMng1MjNNNnlJcjBVUUd6cTBWQkNxNDU4Nk50ZHVHYmpERWVtNjluMEpnZFphOTRIcDBQRzIwaGtXZldndTRRY3RsVDdweE0tZTIwdlh6RmVMNGRtQko3NVYwVUV1TTV6WVZsX0g1TFVZdk4wWWdGQWZxZ0hfVmpvYlNVU1RCd2gyY1dRWklkUmtJRmZraGNyY01fWXp0OEZJR3o3b1BmOEFXN015SDNHbzF6NEJlTEQ5LXlxN2xMVzFMREhIUTI1elBzblExX242Z3Z5SnNfa29uU242UVVMR0tYQQ?oc=5",
+    "title:vinfast to launch 3 made for india electric scooters in 2027 evo kyo and kinet based models explained livemint",
+    "url:https://news.google.com/rss/articles/CBMikwFBVV95cUxPc2FQb2ZtdElIUWp3Z05JVnJKSkNlUksxVzlVSUxtak1tZXJsSFBhT2s5T1hiYWZfdXVYTlBUMFVYM1RhQXg4a0haMXRXNlBvcGl5QTFkLXJkdDNCQ29oZGhRT3lBcDRZQy1USW5wd2tuSUJ6MlRVYjBqLUlyWWxXY1YxajhuN05hc3k5QTV0NUhrTlk?oc=5",
+    "title:vinfast electric scooters for india range specs battery launch details autopunditz",
+    "url:https://electrek.co/2026/11/17/elderly-florida-man-leads-police-on-wild-16-mph-e-bike-chase-thank-goodness-they-caught-him/",
+    "title:elderly florida man leads police on wild 16 mph e bike chase thank goodness they caught him",
+    "url:https://electrek.co/2026/11/17/juiced-scrambler-mini-launched-as-a-cooler-and-safer-e-bike-option-for-teens-and-parents/",
+    "title:juiced scrambler mini launched as a cooler and safer e bike option for teens and parents",
+    "url:https://news.google.com/rss/articles/CBMif0FVX3lxTE9nMmFmaHBSSUloQVgxUUd6U0llNUZlYjB0cVRXWXJsVFY2WXJTRUNYanhXZkcyMExrcFNaRjExT0c0RTB4Y25Mb0ZLT1g3NEdwdjhYQTlkSi1ORUFaNF9pdVVlY1dFYzROMnJrQWJ4TFpoNnBIY3FjaU9BYXBJN0U?oc=5",
+    "title:vespa electric scooter range unveiled 100km range removable battery retro design auto india daily",
+    "url:https://news.google.com/rss/articles/CBMitAFBVV95cUxPRTBvei1JdGgzVHY3MUJNYVRWNUNOUlFXbExzOXZqUHA1alNkN1BJNzFEZDQySGFsdmw1T2VBQVlIMjF4X2VjcXNEY0xnZDd2VURFM1VDdjF0RTRiTVQtX1BtLUlGdTlCc1Y1R2RnS21abkY0X3NETXFUZzhheWRHWThwWGZGWGZ0T1FneHZ2NWJCOWJoOExsbTZUZUEzVUlkQVBoMUxEY2pIMlo0M21zLXFEZWnSAbQBQVVfeXFMT0Uwb3otSXRoM1R2NzFCTWFUVjVDTlJRV2xMczl2alBwNWpTZDdQSTcxRGQ0MkhhbHZsNU9lQUFZSDIxeF9lY3FzRGNMZ2Q3dlVERTNVQ3YxdEU0Yk1ULV9QbS1JRnU5QnNWNUdkZ0ttWm5GNF9zRE1xVGc4YXlkR1k4cFhmRlhmdE9RZ3h2djViQjliaDhMbG02VGVBM1VJZEFQaDFMRGNqSDJaNDNtcy1xRGVp?oc=5",
+    "title:new vinfast electric scooter motorcycle patented launch at bharat auto expo rushlane",
+    "url:https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkJKSWgtdFA4NHY0a3BOSFhGRENTT0NPRHRLb21QMGhobFJUS0U5dmtuSTVadFp3ZE9yNWJ5UnZBSTBOdi04YktKZzRCTUltSGtHNjRKSVpOUmhiTTM2eVA0cS1Lb2tFb1dFZl93MTJYTWdWb2tZNlA5SnFoNEJkMHQ1c0ZiVmdiRlFiaWtsQjJaRFZLeVRoa2c4RG3SAaQBQVVfeXFMUHhPdXRGcGl2Nm5BbGFKUFpEQUVUMXRJWmI3QXVkVFFpU2wtM19BNlFINno1VFNTNENCR1BBUkx6RU8ySHhoNExoS0RSLXI3enFMMzdyblE2WWsza1V4amJsQmNnNmJwNjZ5X2hiRm03YnJ0TUlSX1p0U1Y1WEIyOHJndlgzdF9uRHVqZmN4WE5YNmdXTlpJTGNHU1FhcFhldEZKZFo?oc=5",
+    "title:tvs motor enters sierra leone ev market with iqube scooter autocar professional",
+    "url:https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbjVOU1NzYXp4RUNLd1FhcC05c2NlYXpYNkFhQnVBWWQwYkdMU3V5S1BfWkdMcVZHaDJTTGs4SzBueXhjaXNhaTA2a1BDMW4xQld6Xzl0RTY1cmF4a3BaUWJDYWdkaFUzNDFTenBYeDN2LVFYNnloVnZRMXJyRmtXRUpDQUJ2dk9uZjEzZXFISnVFdXNycldoQUQ4TzNrTDRzT2t4amZsblJGbnJBWDdkaTYyVlNZMDB6MzNvR1ViWGRCRkZnRmNZSXBEMDVRS1FCRUlJNVpUVEhFNFpyMVpIcXRR0gHnAUFVX3lxTE9XSVI1bFdkRG1XMEI3N2RFSzVDaFpSenZ0cVpCZW9GckZ6b2JfS3AyeTNmRzZfRHNvVTBZcWFyeVVjVm44Z2xtZXZpNm9vMmJGNWYyMnpVRzdSRnpCS2d6QXY3bk1tbU1GN0x6aXhvekNtM01BbmJITWFDMmIxYjM1d2V3a1Jad1A0SVYzc25DamRtOHNrQWl3a0N2cGc5NjkzVzNneWFmbG9oRmd4RnctWTZKNldvcjdpWEgzLVJUaEZaQXJjTzc3blVkTExYTkk2NEp2YzUyMEpZM1I2WUhOSEJMZTBzUQ?oc=5",
+    "title:yamaha xenter e electric scooter unveiled at eicma 108 km range 16 inch wheels launch details livemint",
+    "url:https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nZlhJWW1PMFYzTDlldl93MjRacnJXQUs0dGduNHJ5QXhiSzI5NXNkWWlnV2NqajAwTHVVdVdCTktKUkk4SnhYWS16cDNQb3RlQ0FtZy11bzA?oc=5",
+    "title:watch e bike battery explodes into massive fireball inside oregon home bbc",
+    "url:https://electrek.co/2026/11/09/electric-dirt-bikes-keep-getting-called-e-bikes-the-bicycle-industry-wants-that-to-stop/",
+    "title:electric dirt bikes keep getting called e bikes the bicycle industry wants that to stop",
+    "url:https://electrek.co/2026/10/29/someone-ran-rivians-pedal-by-wire-e-bike-out-of-battery-and-things-got-weird/",
+    "title:someone ran rivian s pedal by wire e bike out of battery and things got weird",
+    "url:https://electrek.co/2026/10/29/new-trek-e-bike-is-first-to-get-boschs-new-motor-with-a-major-power-upgrade/",
+    "title:new trek e bike is first to get bosch s new motor with a major power upgrade",
+    "url:https://electrek.co/2026/10/28/boschs-popular-e-bike-motor-just-got-upgraded-with-more-power-and-less-weight/",
+    "title:bosch s popular e bike motor just got upgraded with more power and less weight",
+    "url:https://electrek.co/2026/10/19/why-this-major-e-bike-brand-just-started-selling-battery-less-electric-bikes/",
+    "title:why this major e bike brand just started selling battery less electric bikes",
+    "url:https://electrek.co/2026/10/16/this-cool-accessory-turns-your-bike-electric-in-just-three-seconds/",
+    "title:this cool accessory turns your bike electric in just three seconds",
+    "url:https://electrek.co/2026/10/07/this-e-bike-fits-seven-riders-and-thats-not-even-the-craziest-thing-about-it/",
+    "title:this e bike fits seven riders and that s not even the craziest thing about it",
+    "url:https://electrek.co/2026/10/06/this-funky-solar-electric-scooter-could-handle-your-commute-without-ever-plugging-in/",
+    "title:this funky solar electric scooter could handle your commute without ever plugging in",
+    "url:https://electrek.co/2026/10/02/ride1up-just-launched-a-28-mph-german-mid-drive-e-bike-for-an-insanely-low-1295/",
+    "title:ride1up just launched a 28 mph german mid drive e bike for an insanely low 1 295",
+    "url:https://electrek.co/2026/09/29/we-dont-need-more-e-bike-laws-this-11-year-olds-ticket-shows-why/",
+    "title:we don t need more e bike laws this 11 year old s ticket shows why",
+    "url:https://news.google.com/rss/articles/CBMixAFBVV95cUxQbktnY194WGJ4WkJQUEZkcklNX2o3bzZEZmlZZGtVUXJLQTljQm5FLVJRd2dCRHNmbGVQcjNGMTVVZUdjTnhhSHRPcmZ0LTNocmNMbmZBOFNTbFBNeE5mZE9KN1hYZzR2VExHQTF6bXFKUDdTMXZnZk1ZcVdTWVU4ZzZnZ3czNW9KVy1uN05GV1BZYzZjb280VEl0bDB4NkkxUDlRWTZfWGgzOWVLakJjaUFkcXBiQlp6aFBSdnFBdll3UEpG?oc=5",
+    "title:electric scooter market worth 12 47 billion by 2035 marketsandmarkets pr newswire",
+    "url:https://news.google.com/rss/articles/CBMisgFBVV95cUxOWjVOTkVvbzdqcF9CMFphaTVYNWd0ZFZGdU9tNzBpTTJpT1BsNVU1aC1kSms0YW1RbkxzSXBlMnBOWHpxZ1o5T2Zra1FwN2ZrbjFEZ0pKVUU1dG9YckZJbHNZV3hRRWx3UEt1WmRKczhmN1NJZ1hkLUQ5Wm03a3Axd0xLdThXd0k2NEpRR01DVUdCSlNPWjQ5NVVzalFJZGF5YXc4Mk14MkVINXJBWFM3TmdR?oc=5",
+    "title:greaves electric mobility to assess new manufacturing capacity for ampere e scooters acko drive",
+    "url:https://electrek.co/2026/11/07/yamahas-new-electric-scooter-takes-aim-at-europes-125cc-commuters/",
+    "title:yamaha s new electric scooter takes aim at europe s 125cc commuters",
+    "url:https://electrek.co/2026/11/23/the-e-bike-industry-has-a-horsepower-problem/",
+    "title:the e bike industry has a horsepower problem",
+    "url:https://news.google.com/rss/articles/CBMilAFBVV95cUxOSzJkbV84dlV5TGhYNHFwR2V3TGhRWlY3ejlKVVk0VklQT1RlU010RWhfLU9Bd0FZVFIyWnNLUjVHRFdSMEV6VmQ3SzdpLUpFSFdCclZTNTBqa01WTGhIUzlrVUJ4ZkI1Wk9pa2tyeXZvM3o2d1VreElzT3ZULTlhUmhIb20zam5GWWRxZVBpdmhlRDFo?oc=5",
+    "title:indian electric scooter motorcycles market 2026 motorcycles data",
+    "url:https://news.google.com/rss/articles/CBMiowFBVV95cUxQbnFMd3ZuOXBGY3BsVlNoMG0wdHRULXpsdjhwaWlCcjlGV1BSV0phMkluaUdQT2RUZDRsY2NQNlFFV1pST09jRXpPRHdVRFpiQlZPemhfSzNBWWFQNGF1c2Fqd0I3WFFvV0pxM0pGQ2lQYTFVM3lfVFViZmQ3SnJqV3VrZzJ1RnNHSDlTYWhIeGRPbXdfQmN6NzRycHJQTTNJX2pn?oc=5",
+    "title:vinfast to enter india s electric scooter market with three new models motoroids",
+    "url:https://news.google.com/rss/articles/CBMihAFBVV95cUxQRy1wTHQ1Z2lJam5uWldnX1hPcHQxZDI4VzVfck9qcy1zOG1RckRBMmdVTHVCZkNqMko0N0M0V0tBN1FVejhTSmNmdk9tMGdqY054N2RGYTdGSzBBMnZKY2R6Nko2ZmtZSUJWQ2VaMndicm5mRlNvRXppS0Y5TkFTZ2YtZUw?oc=5",
+    "title:electric scooter battery market size share growth 2034 fortune business insights",
+    "url:https://electrek.co/2026/11/06/apollos-newest-electric-scooter-is-also-its-lowest-cost-yet/",
     "title:apollo s newest electric scooter is also its lowest cost yet"
   ],
   "history": [
+    {
+      "key": "url:https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGRHTC1mUlE2Y2p5a2VONjVqLUNSb0prYmFtc1lMd2JaUl9Xam02bFRqeE9TTldqVVhucGplZGFra3BycWNiWnh5RkdQV0dKaUhYbEZsdXJ0V3N4dTRXZGxoUU1wYno4a04wemY0MzVaVXBLYUo0aUI4TTkxajVWOEdlX2gza01MRWxFWjhXM1pTSUxrdllUa3NpU21mSUJNVmNQRTBkVUtCbGthZ0VudGRmRHlMRVJKMjln?oc=5",
+      "firstSeenAt": "2026-12-03",
+      "publishedAt": "Thu, 03 Dec 2026 16:00:17 GMT",
+      "category": "品牌新品",
+      "importance": "normal",
+      "region": "全球",
+      "sourceName": "TaxGuru",
+      "sourceFeed": "Google News：新車與新品",
+      "title": "TVS Motor launches electric scooter in Sierra Leone, marking West African debut - TaxGuru",
+      "titleZh": "",
+      "briefZh": "",
+      "summary": "TVS Motor launches electric scooter in Sierra Leone, marking West African debut &nbsp;&nbsp; TaxGuru",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGRHTC1mUlE2Y2p5a2VONjVqLUNSb0prYmFtc1lMd2JaUl9Xam02bFRqeE9TTldqVVhucGplZGFra3BycWNiWnh5RkdQV0dKaUhYbEZsdXJ0V3N4dTRXZGxoUU1wYno4a04wemY0MzVaVXBLYUo0aUI4TTkxajVWOEdlX2gza01MRWxFWjhXM1pTSUxrdllUa3NpU21mSUJNVmNQRTBkVUtCbGthZ0VudGRmRHlMRVJKMjln?oc=5",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageCredit": "原始報導縮圖",
+      "citation": "TaxGuru｜Thu, 03 Dec 2026 16:00:17 GMT｜TVS Motor launches electric scooter in Sierra Leone, marking West African debut - TaxGuru｜https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGRHTC1mUlE2Y2p5a2VONjVqLUNSb0prYmFtc1lMd2JaUl9Xam02bFRqeE9TTldqVVhucGplZGFra3BycWNiWnh5RkdQV0dKaUhYbEZsdXJ0V3N4dTRXZGxoUU1wYno4a04wemY0MzVaVXBLYUo0aUI4TTkxajVWOEdlX2gza01MRWxFWjhXM1pTSUxrdllUa3NpU21mSUJNVmNQRTBkVUtCbGthZ0VudGRmRHlMRVJKMjln?oc=5｜擷取日 2026-12-03"
+    },
+    {
+      "key": "url:https://news.google.com/rss/articles/CBMirgFBVV95cUxQdlhEdFdXMmt6ZGtHOS16UkFIc21hQzhyT0JPVGNCbjl2TXR6eV95TkxudTh4SGtkSFU4eV9KSk1hU1JiM1pvelJtYnZiUHNNeVRnclhuX25GTWl2MEt5TTY3N2oxeG8tR2tVWDB1Y0ZNVnR5bjg0ZTAtYWNvR0stUlBxV0U2RnJzVjdObVZVbkhqdVg3MTFtM19RMlphanZzcWNYQ0dPS3lHNkg5Umc?oc=5",
+      "firstSeenAt": "2026-12-03",
+      "publishedAt": "Thu, 03 Dec 2026 06:59:00 GMT",
+      "category": "品牌新品",
+      "importance": "normal",
+      "region": "全球",
+      "sourceName": "MotoPinas.com",
+      "sourceFeed": "Google News：新車與新品",
+      "title": "Is Suzuki PH preparing to launch the e-Access electric scooter? - MotoPinas.com",
+      "titleZh": "",
+      "briefZh": "",
+      "summary": "Is Suzuki PH preparing to launch the e-Access electric scooter? &nbsp;&nbsp; MotoPinas.com",
+      "articleUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdlhEdFdXMmt6ZGtHOS16UkFIc21hQzhyT0JPVGNCbjl2TXR6eV95TkxudTh4SGtkSFU4eV9KSk1hU1JiM1pvelJtYnZiUHNNeVRnclhuX25GTWl2MEt5TTY3N2oxeG8tR2tVWDB1Y0ZNVnR5bjg0ZTAtYWNvR0stUlBxV0U2RnJzVjdObVZVbkhqdVg3MTFtM19RMlphanZzcWNYQ0dPS3lHNkg5Umc?oc=5",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageCredit": "原始報導縮圖",
+      "citation": "MotoPinas.com｜Thu, 03 Dec 2026 06:59:00 GMT｜Is Suzuki PH preparing to launch the e-Access electric scooter? - MotoPinas.com｜https://news.google.com/rss/articles/CBMirgFBVV95cUxQdlhEdFdXMmt6ZGtHOS16UkFIc21hQzhyT0JPVGNCbjl2TXR6eV95TkxudTh4SGtkSFU4eV9KSk1hU1JiM1pvelJtYnZiUHNNeVRnclhuX25GTWl2MEt5TTY3N2oxeG8tR2tVWDB1Y0ZNVnR5bjg0ZTAtYWNvR0stUlBxV0U2RnJzVjdObVZVbkhqdVg3MTFtM19RMlphanZzcWNYQ0dPS3lHNkg5Umc?oc=5｜擷取日 2026-12-03"
+    },
     {
       "key": "url:https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ3A1d3dKdjhKTHlBWXVyR0NaeXhwekJJLWlnNTJDak14QWw5R1poRFdDckRfWFlDeWZYZWxFRjhQVENQbXNNT09ydllOaGxtUUVQQVF5NDJQQ2hycmNfNGdkZWxNSzVfN1VFaWZielhRbjJ3ankwZjdrckJzSHAzZl9iV19veHhLUDFFUGwxREI3M2pL?oc=5",
       "firstSeenAt": "2026-12-02",
@@ -5038,7 +5074,7 @@
       "articleUrl": "https://electrek.co/2026/11/30/1000-miles-later-this-is-my-favorite-low-cost-fitness-focused-e-bike/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/11/ride1up-roadster-v3-header.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Mon, 30 Nov 2026 15:18:15 +0000｜1,000 miles later, this is my favorite low-cost fitness-focused e-bike｜https://electrek.co/2026/11/30/1000-miles-later-this-is-my-favorite-low-cost-fitness-focused-e-bike/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Mon, 30 Nov 2026 15:18:15 +0000｜1,000 miles later, this is my favorite low-cost fitness-focused e-bike｜https://electrek.co/2026/11/30/1000-miles-later-this-is-my-favorite-low-cost-fitness-focused-e-bike/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMigwFBVV95cUxNbjcwYVVlQ0Y3UDRlc3Z0ODE3UU54cXNNdFBhcVpwS2dmdkQzMFZHQk9JUzJrOGlIOFMybElfM0psUGhZaUdMRGtXbEZZY2VHd2J5OHduZnlEZnp2SlJhSVVnamJkT0x1SUY0NFZPaEU1eUt5NUI4YVAwOWg3YlV4b3poRQ?oc=5",
@@ -5056,7 +5092,7 @@
       "articleUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbjcwYVVlQ0Y3UDRlc3Z0ODE3UU54cXNNdFBhcVpwS2dmdkQzMFZHQk9JUzJrOGlIOFMybElfM0psUGhZaUdMRGtXbEZZY2VHd2J5OHduZnlEZnp2SlJhSVVnamJkT0x1SUY0NFZPaEU1eUt5NUI4YVAwOWg3YlV4b3poRQ?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "BikeAdvice｜Tue, 01 Dec 2026 11:07:41 GMT｜Motovolt Urbn X Electric Scooter Launch Price Rs 57,999 - BikeAdvice｜https://news.google.com/rss/articles/CBMigwFBVV95cUxNbjcwYVVlQ0Y3UDRlc3Z0ODE3UU54cXNNdFBhcVpwS2dmdkQzMFZHQk9JUzJrOGlIOFMybElfM0psUGhZaUdMRGtXbEZZY2VHd2J5OHduZnlEZnp2SlJhSVVnamJkT0x1SUY0NFZPaEU1eUt5NUI4YVAwOWg3YlV4b3poRQ?oc=5｜擷取日 2026-12-02"
+      "citation": "BikeAdvice｜Tue, 01 Dec 2026 11:07:41 GMT｜Motovolt Urbn X Electric Scooter Launch Price Rs 57,999 - BikeAdvice｜https://news.google.com/rss/articles/CBMigwFBVV95cUxNbjcwYVVlQ0Y3UDRlc3Z0ODE3UU54cXNNdFBhcVpwS2dmdkQzMFZHQk9JUzJrOGlIOFMybElfM0psUGhZaUdMRGtXbEZZY2VHd2J5OHduZnlEZnp2SlJhSVVnamJkT0x1SUY0NFZPaEU1eUt5NUI4YVAwOWg3YlV4b3poRQ?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/",
@@ -5074,7 +5110,7 @@
       "articleUrl": "https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/11/schwinn-hurricane-moped-style-e-bike-header.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Sun, 29 Nov 2026 07:00:16 +0000｜Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank｜https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Sun, 29 Nov 2026 07:00:16 +0000｜Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank｜https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkJEaV9hMm41VUMyOXFVeno2YjNua2dQeWtTZ3dBQ1ZTVWZZLU1YZXN6WU15SjhURmpCd2xTMUFMT2xrb3FTWVdUN01FdzEzYTlNMXQ5ay1fenU0R0hBRFJWMVB5Uk93eHJmbXpYbUVPQklpRVUycDA4RGxVeUFTUXJSN0g4UUZZbGRuMmNHRm1XMnEyVHV1MEJpcXNicHl0djBZa2lwWEw2QjlVU0FKTUF5MFZ2b3JpQldxelVBMTltXzVKQUF5RXNxNVlqUW8?oc=5",
@@ -5095,6 +5131,24 @@
       "citation": "Mid-Day｜Sun, 29 Nov 2026 02:01:17 GMT｜Mumbai: Electric scooter battery blast injures three in Govandi - Mid-Day｜https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkJEaV9hMm41VUMyOXFVeno2YjNua2dQeWtTZ3dBQ1ZTVWZZLU1YZXN6WU15SjhURmpCd2xTMUFMT2xrb3FTWVdUN01FdzEzYTlNMXQ5ay1fenU0R0hBRFJWMVB5Uk93eHJmbXpYbUVPQklpRVUycDA4RGxVeUFTUXJSN0g4UUZZbGRuMmNHRm1XMnEyVHV1MEJpcXNicHl0djBZa2lwWEw2QjlVU0FKTUF5MFZ2b3JpQldxelVBMTltXzVKQUF5RXNxNVlqUW8?oc=5｜擷取日 2026-11-29"
     },
     {
+      "key": "url:https://news.google.com/rss/articles/CBMihwFBVV95cUxNZnUxdWVheXVaTkVjWmxpM0I3X0gwMGMwZkhqUFRqVG9DbjF0X01fR1UwT1VaVVM4UWZyWDQ3WjNwNVpDdnROdnpXeHRtUXgxbk9JbmlOUkZUc2owdmx6T085TVZYbUxOSkR6WHFlRDhmXzlDM0tlS3JkRzFOQk1NWU1DNEpwZlnSAYcBQVVfeXFMTVIyRGRxRWp0djVYc3lBV1k3Sk5oNnlCWVdyR0tqc1E4R2xRazJhYU8xVmprRk1qU2paZ3lmQzFhbDdkMGFvWU1NUkNIcWVKaHl4amFGdmpyYWYyclBpRV9NeWx2akxJNEZKRXZaN3RraUVTVHZsTEROYy16R2dtaWxkS0dMcm9n?oc=5",
+      "firstSeenAt": "2026-12-03",
+      "publishedAt": "Thu, 03 Dec 2026 16:05:31 GMT",
+      "category": "法規更新",
+      "importance": "high",
+      "region": "全球",
+      "sourceName": "Raleigh News & Observer",
+      "sourceFeed": "Google News：法規與補助",
+      "title": "E-bikes are hot. What to know about a new NC law before you buy one - Raleigh News & Observer",
+      "titleZh": "",
+      "briefZh": "",
+      "summary": "E-bikes are hot. What to know about a new NC law before you buy one &nbsp;&nbsp; Raleigh News & Observer",
+      "articleUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZnUxdWVheXVaTkVjWmxpM0I3X0gwMGMwZkhqUFRqVG9DbjF0X01fR1UwT1VaVVM4UWZyWDQ3WjNwNVpDdnROdnpXeHRtUXgxbk9JbmlOUkZUc2owdmx6T085TVZYbUxOSkR6WHFlRDhmXzlDM0tlS3JkRzFOQk1NWU1DNEpwZlnSAYcBQVVfeXFMTVIyRGRxRWp0djVYc3lBV1k3Sk5oNnlCWVdyR0tqc1E4R2xRazJhYU8xVmprRk1qU2paZ3lmQzFhbDdkMGFvWU1NUkNIcWVKaHl4amFGdmpyYWYyclBpRV9NeWx2akxJNEZKRXZaN3RraUVTVHZsTEROYy16R2dtaWxkS0dMcm9n?oc=5",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageCredit": "原始報導縮圖",
+      "citation": "Raleigh News & Observer｜Thu, 03 Dec 2026 16:05:31 GMT｜E-bikes are hot. What to know about a new NC law before you buy one - Raleigh News & Observer｜https://news.google.com/rss/articles/CBMihwFBVV95cUxNZnUxdWVheXVaTkVjWmxpM0I3X0gwMGMwZkhqUFRqVG9DbjF0X01fR1UwT1VaVVM4UWZyWDQ3WjNwNVpDdnROdnpXeHRtUXgxbk9JbmlOUkZUc2owdmx6T085TVZYbUxOSkR6WHFlRDhmXzlDM0tlS3JkRzFOQk1NWU1DNEpwZlnSAYcBQVVfeXFMTVIyRGRxRWp0djVYc3lBV1k3Sk5oNnlCWVdyR0tqc1E4R2xRazJhYU8xVmprRk1qU2paZ3lmQzFhbDdkMGFvWU1NUkNIcWVKaHl4amFGdmpyYWYyclBpRV9NeWx2akxJNEZKRXZaN3RraUVTVHZsTEROYy16R2dtaWxkS0dMcm9n?oc=5｜擷取日 2026-12-03"
+    },
+    {
       "key": "url:https://news.google.com/rss/articles/CBMigwFBVV95cUxOWUtxNVc3NzBhWlJ1eTA4Tl8tb0JPWko0SHNXd1dVeVd2QnN5WkF1RzBHSWx5SVV0LVpNSzJXT09KWnYxT1hMV1ViSWVfRmFGVDhyZGlnbDBaamVHSUpuY2JSS2U3LVJDcDRBcVY3RDQ1YnkyaEdwNnRMdlJyZkw5dGJ6SQ?oc=5",
       "firstSeenAt": "2026-11-29",
       "publishedAt": "Sat, 28 Nov 2026 15:11:00 GMT",
@@ -5111,6 +5165,42 @@
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
       "citation": "The Cool Down｜Sat, 28 Nov 2026 15:11:00 GMT｜E-scooter battery tossed in South Carolina trash catches fire after garbage truck crushes it - The Cool Down｜https://news.google.com/rss/articles/CBMigwFBVV95cUxOWUtxNVc3NzBhWlJ1eTA4Tl8tb0JPWko0SHNXd1dVeVd2QnN5WkF1RzBHSWx5SVV0LVpNSzJXT09KWnYxT1hMV1ViSWVfRmFGVDhyZGlnbDBaamVHSUpuY2JSS2U3LVJDcDRBcVY3RDQ1YnkyaEdwNnRMdlJyZkw5dGJ6SQ?oc=5｜擷取日 2026-11-29"
+    },
+    {
+      "key": "url:https://news.google.com/rss/articles/CBMikwFBVV95cUxON3lnM1lNVUllQ1VsSW9DY09FOGVzMXl4UllsbTROY21uWlU2YkxkRTlJTjVBUlBfTk9mRTAxTFJwRlVZRTdKMV9VNmFWOU4yYkFydjhxeTN0bVlsQWxWNGg1ZkNxWkMzeDY5VGlpRXVfSXFVLVd4LWIwcDE5bVJ2RmxSd05FNXV4Q1pxOXQ0T3g1TlXSAZgBQVVfeXFMT0tDd3NnQjZJd1dQZ0lPMlhNcDVwV2pHREZSYndOQXdhcDQ2dG5PVzNZMmxPbE9YSXB1YVp2ZDlOX2d5UVpwcFI3LWlMSW1HLW82REtZSmFiUFhFS3pvNGlzSS13SjBEa055X3FxcnFmamlHZUJzckk4aXkzZmVINkxNdWl1Mng5X0pLZ09KSlFxdXZLWkcyclQ?oc=5",
+      "firstSeenAt": "2026-12-03",
+      "publishedAt": "Thu, 03 Dec 2026 09:29:07 GMT",
+      "category": "法規更新",
+      "importance": "high",
+      "region": "全球",
+      "sourceName": "ABC7 New York",
+      "sourceFeed": "Google News：法規與補助",
+      "title": "NYC City Council aproves e-bike safety bills, Class 3 e-bike ban - ABC7 New York",
+      "titleZh": "",
+      "briefZh": "",
+      "summary": "NYC City Council aproves e-bike safety bills, Class 3 e-bike ban &nbsp;&nbsp; ABC7 New York",
+      "articleUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON3lnM1lNVUllQ1VsSW9DY09FOGVzMXl4UllsbTROY21uWlU2YkxkRTlJTjVBUlBfTk9mRTAxTFJwRlVZRTdKMV9VNmFWOU4yYkFydjhxeTN0bVlsQWxWNGg1ZkNxWkMzeDY5VGlpRXVfSXFVLVd4LWIwcDE5bVJ2RmxSd05FNXV4Q1pxOXQ0T3g1TlXSAZgBQVVfeXFMT0tDd3NnQjZJd1dQZ0lPMlhNcDVwV2pHREZSYndOQXdhcDQ2dG5PVzNZMmxPbE9YSXB1YVp2ZDlOX2d5UVpwcFI3LWlMSW1HLW82REtZSmFiUFhFS3pvNGlzSS13SjBEa055X3FxcnFmamlHZUJzckk4aXkzZmVINkxNdWl1Mng5X0pLZ09KSlFxdXZLWkcyclQ?oc=5",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageCredit": "原始報導縮圖",
+      "citation": "ABC7 New York｜Thu, 03 Dec 2026 09:29:07 GMT｜NYC City Council aproves e-bike safety bills, Class 3 e-bike ban - ABC7 New York｜https://news.google.com/rss/articles/CBMikwFBVV95cUxON3lnM1lNVUllQ1VsSW9DY09FOGVzMXl4UllsbTROY21uWlU2YkxkRTlJTjVBUlBfTk9mRTAxTFJwRlVZRTdKMV9VNmFWOU4yYkFydjhxeTN0bVlsQWxWNGg1ZkNxWkMzeDY5VGlpRXVfSXFVLVd4LWIwcDE5bVJ2RmxSd05FNXV4Q1pxOXQ0T3g1TlXSAZgBQVVfeXFMT0tDd3NnQjZJd1dQZ0lPMlhNcDVwV2pHREZSYndOQXdhcDQ2dG5PVzNZMmxPbE9YSXB1YVp2ZDlOX2d5UVpwcFI3LWlMSW1HLW82REtZSmFiUFhFS3pvNGlzSS13SjBEa055X3FxcnFmamlHZUJzckk4aXkzZmVINkxNdWl1Mng5X0pLZ09KSlFxdXZLWkcyclQ?oc=5｜擷取日 2026-12-03"
+    },
+    {
+      "key": "url:https://news.google.com/rss/articles/CBMiekFVX3lxTE82VUtNa2NLQVplWFQySVF1RUdwWDhfSTZJOWJQRk9PdGdoZWF5QndsTFYzNjk2S0k3d2tIcG40bkhfemFxZWQ3RzN1MjJUVlJaaUh2TTlxZ1lrLTBBdTNsVExYSkZCcU9aZkRUNjgxUmo1c1NmWU93NmNR0gF6QVVfeXFMUDV1UlFWSm5mM2VDNGlZS0tNSXc2cGxXNmI2Tk91YUtEN3Zibk5DQ0VtRG5DRFhZc0lvd3djR2tydGl5elVBM1c1ZmVIaUhod0pRQ1ZJTUx1ZzVia2RTc2dNMFcwMmNsRHpXOUozSmJhNEZkU093WUtIMFE?oc=5",
+      "firstSeenAt": "2026-12-03",
+      "publishedAt": "Wed, 02 Dec 2026 18:07:42 GMT",
+      "category": "法規更新",
+      "importance": "high",
+      "region": "全球",
+      "sourceName": "Sacramento Bee",
+      "sourceFeed": "Google News：法規與補助",
+      "title": "Thinking about gifting an e-bike? Law enforcement, doctor issue PSA warning - Sacramento Bee",
+      "titleZh": "",
+      "briefZh": "",
+      "summary": "Thinking about gifting an e-bike? Law enforcement, doctor issue PSA warning &nbsp;&nbsp; Sacramento Bee",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82VUtNa2NLQVplWFQySVF1RUdwWDhfSTZJOWJQRk9PdGdoZWF5QndsTFYzNjk2S0k3d2tIcG40bkhfemFxZWQ3RzN1MjJUVlJaaUh2TTlxZ1lrLTBBdTNsVExYSkZCcU9aZkRUNjgxUmo1c1NmWU93NmNR0gF6QVVfeXFMUDV1UlFWSm5mM2VDNGlZS0tNSXc2cGxXNmI2Tk91YUtEN3Zibk5DQ0VtRG5DRFhZc0lvd3djR2tydGl5elVBM1c1ZmVIaUhod0pRQ1ZJTUx1ZzVia2RTc2dNMFcwMmNsRHpXOUozSmJhNEZkU093WUtIMFE?oc=5",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageCredit": "原始報導縮圖",
+      "citation": "Sacramento Bee｜Wed, 02 Dec 2026 18:07:42 GMT｜Thinking about gifting an e-bike? Law enforcement, doctor issue PSA warning - Sacramento Bee｜https://news.google.com/rss/articles/CBMiekFVX3lxTE82VUtNa2NLQVplWFQySVF1RUdwWDhfSTZJOWJQRk9PdGdoZWF5QndsTFYzNjk2S0k3d2tIcG40bkhfemFxZWQ3RzN1MjJUVlJaaUh2TTlxZ1lrLTBBdTNsVExYSkZCcU9aZkRUNjgxUmo1c1NmWU93NmNR0gF6QVVfeXFMUDV1UlFWSm5mM2VDNGlZS0tNSXc2cGxXNmI2Tk91YUtEN3Zibk5DQ0VtRG5DRFhZc0lvd3djR2tydGl5elVBM1c1ZmVIaUhod0pRQ1ZJTUx1ZzVia2RTc2dNMFcwMmNsRHpXOUozSmJhNEZkU093WUtIMFE?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMimAFBVV95cUxOcE5FRHJGR19fM19vWUpiUHVDX0wtY3h1Q1RkQzZVS2o1OExQeXJmNFRteklOX0dzSHlrY3Q3UklVVnIzNy1rLUc1TjNKc3ppRTlLZGtDbjBuQTVzVU42YVJQMlRVQUJld3kxN3ZQc0cxMEd4TWdOaGNsOUZSX2otd1ZPMHFZckxiNUMzMHRYVDVseFlTNzdBVA?oc=5",
@@ -5146,7 +5236,7 @@
       "articleUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdXBGTDdiUE9FNDgzclVidGlnbGdnZWhCd0xyaUdWRUNMeG1UdXFFdUM5REkwdUVyN2N6X0RXdDdOYjNBX19sdFhpMjV4anliMU5ndFdSZEV5azd5NUg4NktJUzdNNXhldEdxMkptMm1TUXp2Q2dqZ1Nranp0bGt6cTFYSGNDOFBlRGJIdHZMSm1LMFF4OTFoU3FlQmlvWnktaDBRTGtR?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "WCNC｜Wed, 02 Dec 2026 14:10:00 GMT｜Charlotte tightens e-bike safety rules as new state law takes effect - WCNC｜https://news.google.com/rss/articles/CBMipgFBVV95cUxOdXBGTDdiUE9FNDgzclVidGlnbGdnZWhCd0xyaUdWRUNMeG1UdXFFdUM5REkwdUVyN2N6X0RXdDdOYjNBX19sdFhpMjV4anliMU5ndFdSZEV5azd5NUg4NktJUzdNNXhldEdxMkptMm1TUXp2Q2dqZ1Nranp0bGt6cTFYSGNDOFBlRGJIdHZMSm1LMFF4OTFoU3FlQmlvWnktaDBRTGtR?oc=5｜擷取日 2026-12-02"
+      "citation": "WCNC｜Wed, 02 Dec 2026 14:10:00 GMT｜Charlotte tightens e-bike safety rules as new state law takes effect - WCNC｜https://news.google.com/rss/articles/CBMipgFBVV95cUxOdXBGTDdiUE9FNDgzclVidGlnbGdnZWhCd0xyaUdWRUNMeG1UdXFFdUM5REkwdUVyN2N6X0RXdDdOYjNBX19sdFhpMjV4anliMU5ndFdSZEV5azd5NUg4NktJUzdNNXhldEdxMkptMm1TUXp2Q2dqZ1Nranp0bGt6cTFYSGNDOFBlRGJIdHZMSm1LMFF4OTFoU3FlQmlvWnktaDBRTGtR?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVmttNVZMMk41MFA0VlpNUFR1b2xKNlpULWdBYmY2QTJWSXFzcUNJVzVjTWhlSXNPMmVUX0NDaEphNC1yQkZ0dzZRM25tTXk3aWk5d2liU0R1OGVCSU8tT2VZS0l4VVRlNVVNcXdaa043S1BmVVZhX0xjdkM4YWhkLXV6b2duLVBiNzNPV2dlSk1PeXo5dkFoazkta1dpLXVuNHhtOTVPVGVqLXJVX3BnQkxLbUI5ZXZQMzE0YnZidllGQ3g4bHVEWFhadklyY29rWF9nUXdqRE5rVmQzQzNwQW9jV0FjM24y?oc=5",
@@ -5200,7 +5290,25 @@
       "articleUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVFpkdXNWdFhFaEdtTC1ZWVlld1lkcGRBM0U5NURzREwzVXlvbi12bjhLU0VZNFVLeFpSZE80RnljakVxbVlUTHN4NjJ0dnFDYXVxd1JlYjJJbXlsZFNMTGtoNlZyY2Z6UGktYS1aSWMtNktVLUdOTXNzMUU2TFJVY2JEWlBHVWhQWkZUZ0hRT0RlMzhqOGpzS3hSendMay1hQ0EyQ19Eb2FUazcwemVBaWxGT2lLRE0?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "KSL｜Wed, 02 Dec 2026 05:34:00 GMT｜Salt Lake City adopts new transportation plan to fit state law, new e-bike rules - KSL｜https://news.google.com/rss/articles/CBMitwFBVV95cUxOVFpkdXNWdFhFaEdtTC1ZWVlld1lkcGRBM0U5NURzREwzVXlvbi12bjhLU0VZNFVLeFpSZE80RnljakVxbVlUTHN4NjJ0dnFDYXVxd1JlYjJJbXlsZFNMTGtoNlZyY2Z6UGktYS1aSWMtNktVLUdOTXNzMUU2TFJVY2JEWlBHVWhQWkZUZ0hRT0RlMzhqOGpzS3hSendMay1hQ0EyQ19Eb2FUazcwemVBaWxGT2lLRE0?oc=5｜擷取日 2026-12-02"
+      "citation": "KSL｜Wed, 02 Dec 2026 05:34:00 GMT｜Salt Lake City adopts new transportation plan to fit state law, new e-bike rules - KSL｜https://news.google.com/rss/articles/CBMitwFBVV95cUxOVFpkdXNWdFhFaEdtTC1ZWVlld1lkcGRBM0U5NURzREwzVXlvbi12bjhLU0VZNFVLeFpSZE80RnljakVxbVlUTHN4NjJ0dnFDYXVxd1JlYjJJbXlsZFNMTGtoNlZyY2Z6UGktYS1aSWMtNktVLUdOTXNzMUU2TFJVY2JEWlBHVWhQWkZUZ0hRT0RlMzhqOGpzS3hSendMay1hQ0EyQ19Eb2FUazcwemVBaWxGT2lLRE0?oc=5｜擷取日 2026-12-03"
+    },
+    {
+      "key": "url:https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2RSVGhxX0toVHFBbjRNTzhzVTBLbmZtUGdVamR4bHlWMExEMmduelF3NzhIWTZoOXp1SFN0ejBJbmoyMktWQkVBZHdrTWx0dmFjMUFlVjVpTERCaFFlM0dwLWpoU1FTaE9TdE1aNnhwemVXSC0zbVpSaTBnek1fYUp2dzEwSEVmcEt1ZTB5MzBUVTdFTVE?oc=5",
+      "firstSeenAt": "2026-12-03",
+      "publishedAt": "Tue, 01 Dec 2026 18:10:22 GMT",
+      "category": "法規更新",
+      "importance": "high",
+      "region": "全球",
+      "sourceName": "WPEC",
+      "sourceFeed": "Google News：法規與補助",
+      "title": "Palm Beach County approves new e-bike rules. Here’s what changes. - WPEC",
+      "titleZh": "",
+      "briefZh": "",
+      "summary": "Palm Beach County approves new e-bike rules. Here’s what changes. &nbsp;&nbsp; WPEC",
+      "articleUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2RSVGhxX0toVHFBbjRNTzhzVTBLbmZtUGdVamR4bHlWMExEMmduelF3NzhIWTZoOXp1SFN0ejBJbmoyMktWQkVBZHdrTWx0dmFjMUFlVjVpTERCaFFlM0dwLWpoU1FTaE9TdE1aNnhwemVXSC0zbVpSaTBnek1fYUp2dzEwSEVmcEt1ZTB5MzBUVTdFTVE?oc=5",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageCredit": "原始報導縮圖",
+      "citation": "WPEC｜Tue, 01 Dec 2026 18:10:22 GMT｜Palm Beach County approves new e-bike rules. Here’s what changes. - WPEC｜https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2RSVGhxX0toVHFBbjRNTzhzVTBLbmZtUGdVamR4bHlWMExEMmduelF3NzhIWTZoOXp1SFN0ejBJbmoyMktWQkVBZHdrTWx0dmFjMUFlVjVpTERCaFFlM0dwLWpoU1FTaE9TdE1aNnhwemVXSC0zbVpSaTBnek1fYUp2dzEwSEVmcEt1ZTB5MzBUVTdFTVE?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMiTkFVX3lxTE13SXFEY2R4di13ekVCeVJ2SFVvN2l5ZV9fbV9kWXJCbDdhblNPUjY5Q0ZrNGYyekZndF9vTkhlRU9NTXJSOVcwS3VBU2htZw?oc=5",
@@ -5236,7 +5344,7 @@
       "articleUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3BtZWdFei1BdUlWYVhlYjRpSXBLX2pGa3ljVGk1VW9FMmtVSmZ0TWV5blB4WS1pUk1KUDlEWWYxb0E0Q1hNcDFRNjY1WnpGYmdzekppVTVLN2xkVmlsNEdHMWtqNE8tX21za2FUS2M2Y2ZGLWFyR1RnZGhSUkFYRTRvQkNNcHNhMUlFdFlBdmtBLUtKWVI2SkRscEx5dUpPVGZUSWhhOGhtdw?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "WOWT｜Mon, 30 Nov 2026 22:26:45 GMT｜North Carolina’s new e-bike law: What riders need to know - WOWT｜https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3BtZWdFei1BdUlWYVhlYjRpSXBLX2pGa3ljVGk1VW9FMmtVSmZ0TWV5blB4WS1pUk1KUDlEWWYxb0E0Q1hNcDFRNjY1WnpGYmdzekppVTVLN2xkVmlsNEdHMWtqNE8tX21za2FUS2M2Y2ZGLWFyR1RnZGhSUkFYRTRvQkNNcHNhMUlFdFlBdmtBLUtKWVI2SkRscEx5dUpPVGZUSWhhOGhtdw?oc=5｜擷取日 2026-12-02"
+      "citation": "WOWT｜Mon, 30 Nov 2026 22:26:45 GMT｜North Carolina’s new e-bike law: What riders need to know - WOWT｜https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3BtZWdFei1BdUlWYVhlYjRpSXBLX2pGa3ljVGk1VW9FMmtVSmZ0TWV5blB4WS1pUk1KUDlEWWYxb0E0Q1hNcDFRNjY1WnpGYmdzekppVTVLN2xkVmlsNEdHMWtqNE8tX21za2FUS2M2Y2ZGLWFyR1RnZGhSUkFYRTRvQkNNcHNhMUlFdFlBdmtBLUtKWVI2SkRscEx5dUpPVGZUSWhhOGhtdw?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://bikerumor.com/ebike-popemobile-for-leo-xiv-from-scott/",
@@ -5272,25 +5380,7 @@
       "articleUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZFVMeGVnLXpwUnMyclVYQzMtdHc3OFBRUVIxa3V5WTJvbkM3ejYySGprVllWWS1zQnM4VXVTS1dRRlhDUUd5UmFvZEFaZGx1TVhkZWx0eTF0ZWpSNVptR2xkMXlMOVRtdEtpMXg1em5kR0FoQjNLNkNJUWNMLXZHdGowbEJjd1VMTWp2M3ZwanRpOWtCTVB1dE82WlpfeWRTYjJKTmtBOGg4N0xNem9YTldfWQ?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "Adafruit｜Mon, 30 Nov 2026 14:48:50 GMT｜Congress just passed a major e-bike safety law. Here’s what it actually means - Adafruit｜https://news.google.com/rss/articles/CBMiswFBVV95cUxNZFVMeGVnLXpwUnMyclVYQzMtdHc3OFBRUVIxa3V5WTJvbkM3ejYySGprVllWWS1zQnM4VXVTS1dRRlhDUUd5UmFvZEFaZGx1TVhkZWx0eTF0ZWpSNVptR2xkMXlMOVRtdEtpMXg1em5kR0FoQjNLNkNJUWNMLXZHdGowbEJjd1VMTWp2M3ZwanRpOWtCTVB1dE82WlpfeWRTYjJKTmtBOGg4N0xNem9YTldfWQ?oc=5｜擷取日 2026-12-02"
-    },
-    {
-      "key": "url:https://news.google.com/rss/articles/CBMixwFBVV95cUxNcF9tYmZkZjNsVV90cUQ5UkZEWDRMZTVJM2hEbW01QkJOQzNzaFM2UE9YNWc2VHlqTFAtUWNBbjlLVkZkYUFxeHgtLXNBV0haOVJSRkZ1YjBMa1VLWVNKLXgzdG1ZX2NWZ29hVnprOXVIekwtMnZBeU5yRkdrX0tQTUdJcmx2cExVUmhpQlk2OEVIRmpsWFQtVk13Qm5neW54aVFNNmlqRmdxbmp5S2ZodFdxTmhhM1hnSFZDb3A1TkFqN0g1QjhB?oc=5",
-      "firstSeenAt": "2026-12-01",
-      "publishedAt": "Mon, 30 Nov 2026 10:00:00 GMT",
-      "category": "法規更新",
-      "importance": "high",
-      "region": "全球",
-      "sourceName": "Wilmington Star-News",
-      "sourceFeed": "Google News：法規與補助",
-      "title": "What to know about e-bikes, from a new NC law to helmets - Wilmington Star-News",
-      "titleZh": "",
-      "briefZh": "",
-      "summary": "What to know about e-bikes, from a new NC law to helmets &nbsp;&nbsp; Wilmington Star-News",
-      "articleUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcF9tYmZkZjNsVV90cUQ5UkZEWDRMZTVJM2hEbW01QkJOQzNzaFM2UE9YNWc2VHlqTFAtUWNBbjlLVkZkYUFxeHgtLXNBV0haOVJSRkZ1YjBMa1VLWVNKLXgzdG1ZX2NWZ29hVnprOXVIekwtMnZBeU5yRkdrX0tQTUdJcmx2cExVUmhpQlk2OEVIRmpsWFQtVk13Qm5neW54aVFNNmlqRmdxbmp5S2ZodFdxTmhhM1hnSFZDb3A1TkFqN0g1QjhB?oc=5",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageCredit": "原始報導縮圖",
-      "citation": "Wilmington Star-News｜Mon, 30 Nov 2026 10:00:00 GMT｜What to know about e-bikes, from a new NC law to helmets - Wilmington Star-News｜https://news.google.com/rss/articles/CBMixwFBVV95cUxNcF9tYmZkZjNsVV90cUQ5UkZEWDRMZTVJM2hEbW01QkJOQzNzaFM2UE9YNWc2VHlqTFAtUWNBbjlLVkZkYUFxeHgtLXNBV0haOVJSRkZ1YjBMa1VLWVNKLXgzdG1ZX2NWZ29hVnprOXVIekwtMnZBeU5yRkdrX0tQTUdJcmx2cExVUmhpQlk2OEVIRmpsWFQtVk13Qm5neW54aVFNNmlqRmdxbmp5S2ZodFdxTmhhM1hnSFZDb3A1TkFqN0g1QjhB?oc=5｜擷取日 2026-12-01"
+      "citation": "Adafruit｜Mon, 30 Nov 2026 14:48:50 GMT｜Congress just passed a major e-bike safety law. Here’s what it actually means - Adafruit｜https://news.google.com/rss/articles/CBMiswFBVV95cUxNZFVMeGVnLXpwUnMyclVYQzMtdHc3OFBRUVIxa3V5WTJvbkM3ejYySGprVllWWS1zQnM4VXVTS1dRRlhDUUd5UmFvZEFaZGx1TVhkZWx0eTF0ZWpSNVptR2xkMXlMOVRtdEtpMXg1em5kR0FoQjNLNkNJUWNMLXZHdGowbEJjd1VMTWp2M3ZwanRpOWtCTVB1dE82WlpfeWRTYjJKTmtBOGg4N0xNem9YTldfWQ?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMijgFBVV95cUxQWE10bTZCMFd1dm5HU3dTamVSUFFfQnk1bEVrc2VqRzNLMHVCWEI3QlZOc05yTEJIdTZOQUdLOUotTjlySWdyb3hiaTZVZG9LYl94c29OSExTV1RZN1VrZllfcGZuTkFGQVdDclhvQUJSRVA2cDRrV0R3MGFwcVRjRURYdzVVNUd1NWc0cWdR0gGTAUFVX3lxTE1hSW0tcDJoQzVWYkVyVmFKc3lRN016Ukpsb2hRVGZXU2xlellkc3dubG9ROEYyOTlRMmZWM0N4Q0I2aVJYZzRyRDh1ZkZTaUdzajZlUXpoZWQ4WlpVVy14NmJ6cUZnQ1h0WHNCQk5PVFIwbnpaTEtTZHhja25nT2NPQUo3dllNbGc4SDhUeUFHZWIxdw?oc=5",
@@ -5311,24 +5401,6 @@
       "citation": "Teesside Live｜Sun, 29 Nov 2026 17:35:00 GMT｜North East MP calls for illegal e-bike crackdown with new law to tackle rogue sellers - Teesside Live｜https://news.google.com/rss/articles/CBMijgFBVV95cUxQWE10bTZCMFd1dm5HU3dTamVSUFFfQnk1bEVrc2VqRzNLMHVCWEI3QlZOc05yTEJIdTZOQUdLOUotTjlySWdyb3hiaTZVZG9LYl94c29OSExTV1RZN1VrZllfcGZuTkFGQVdDclhvQUJSRVA2cDRrV0R3MGFwcVRjRURYdzVVNUd1NWc0cWdR0gGTAUFVX3lxTE1hSW0tcDJoQzVWYkVyVmFKc3lRN016Ukpsb2hRVGZXU2xlellkc3dubG9ROEYyOTlRMmZWM0N4Q0I2aVJYZzRyRDh1ZkZTaUdzajZlUXpoZWQ4WlpVVy14NmJ6cUZnQ1h0WHNCQk5PVFIwbnpaTEtTZHhja25nT2NPQUo3dllNbGc4SDhUeUFHZWIxdw?oc=5｜擷取日 2026-11-30"
     },
     {
-      "key": "url:https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1dobXVZWFB5S0pvSjBCNGctYm1BTkJmWUo1ZXpOb25SS3hkTXJXbkNzRmtINVRNeGhGdDhPRVdsMWpUSjFGRzN3amk2bnpXNVplTnIteUtsQ0ctQmZvbmQ0WmxvUWkta0VURDdONmdxbWlBbU1DY2V4TUtJcU1ic3VGUEI3NnBjQ3NHRkktaHBicVJ2UzZoeFpyWGl1Rm1v?oc=5",
-      "firstSeenAt": "2026-11-29",
-      "publishedAt": "Sat, 28 Nov 2026 09:06:01 GMT",
-      "category": "法規更新",
-      "importance": "high",
-      "region": "全球",
-      "sourceName": "London Evening Standard",
-      "sourceFeed": "Google News：法規與補助",
-      "title": "No penalties issued under City’s new e-bike enforcement scheme, FoI reveals - London Evening Standard",
-      "titleZh": "",
-      "briefZh": "",
-      "summary": "No penalties issued under City’s new e-bike enforcement scheme, FoI reveals &nbsp;&nbsp; London Evening Standard",
-      "articleUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1dobXVZWFB5S0pvSjBCNGctYm1BTkJmWUo1ZXpOb25SS3hkTXJXbkNzRmtINVRNeGhGdDhPRVdsMWpUSjFGRzN3amk2bnpXNVplTnIteUtsQ0ctQmZvbmQ0WmxvUWkta0VURDdONmdxbWlBbU1DY2V4TUtJcU1ic3VGUEI3NnBjQ3NHRkktaHBicVJ2UzZoeFpyWGl1Rm1v?oc=5",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageCredit": "原始報導縮圖",
-      "citation": "London Evening Standard｜Sat, 28 Nov 2026 09:06:01 GMT｜No penalties issued under City’s new e-bike enforcement scheme, FoI reveals - London Evening Standard｜https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1dobXVZWFB5S0pvSjBCNGctYm1BTkJmWUo1ZXpOb25SS3hkTXJXbkNzRmtINVRNeGhGdDhPRVdsMWpUSjFGRzN3amk2bnpXNVplTnIteUtsQ0ctQmZvbmQ0WmxvUWkta0VURDdONmdxbWlBbU1DY2V4TUtJcU1ic3VGUEI3NnBjQ3NHRkktaHBicVJ2UzZoeFpyWGl1Rm1v?oc=5｜擷取日 2026-11-29"
-    },
-    {
       "key": "url:https://www.cpsc.gov/Recalls/2027/Gazelle-USA-Recalls-Urban-Arrow-Cargo-Electric-Bikes-Due-to-Fall-Hazard",
       "firstSeenAt": "2026-10-02",
       "publishedAt": "2027-01-01",
@@ -5347,6 +5419,24 @@
       "citation": "U.S. CPSC Recalls｜2027-01-01｜Gazelle USA Recalls Urban Arrow Cargo Electric Bikes Due to Fall Hazard｜https://www.cpsc.gov/Recalls/2027/Gazelle-USA-Recalls-Urban-Arrow-Cargo-Electric-Bikes-Due-to-Fall-Hazard｜擷取日 2026-10-08"
     },
     {
+      "key": "url:https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1dobXVZWFB5S0pvSjBCNGctYm1BTkJmWUo1ZXpOb25SS3hkTXJXbkNzRmtINVRNeGhGdDhPRVdsMWpUSjFGRzN3amk2bnpXNVplTnIteUtsQ0ctQmZvbmQ0WmxvUWkta0VURDdONmdxbWlBbU1DY2V4TUtJcU1ic3VGUEI3NnBjQ3NHRkktaHBicVJ2UzZoeFpyWGl1Rm1v?oc=5",
+      "firstSeenAt": "2026-11-29",
+      "publishedAt": "Sat, 28 Nov 2026 09:06:01 GMT",
+      "category": "法規更新",
+      "importance": "high",
+      "region": "全球",
+      "sourceName": "London Evening Standard",
+      "sourceFeed": "Google News：法規與補助",
+      "title": "No penalties issued under City’s new e-bike enforcement scheme, FoI reveals - London Evening Standard",
+      "titleZh": "",
+      "briefZh": "",
+      "summary": "No penalties issued under City’s new e-bike enforcement scheme, FoI reveals &nbsp;&nbsp; London Evening Standard",
+      "articleUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1dobXVZWFB5S0pvSjBCNGctYm1BTkJmWUo1ZXpOb25SS3hkTXJXbkNzRmtINVRNeGhGdDhPRVdsMWpUSjFGRzN3amk2bnpXNVplTnIteUtsQ0ctQmZvbmQ0WmxvUWkta0VURDdONmdxbWlBbU1DY2V4TUtJcU1ic3VGUEI3NnBjQ3NHRkktaHBicVJ2UzZoeFpyWGl1Rm1v?oc=5",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageCredit": "原始報導縮圖",
+      "citation": "London Evening Standard｜Sat, 28 Nov 2026 09:06:01 GMT｜No penalties issued under City’s new e-bike enforcement scheme, FoI reveals - London Evening Standard｜https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1dobXVZWFB5S0pvSjBCNGctYm1BTkJmWUo1ZXpOb25SS3hkTXJXbkNzRmtINVRNeGhGdDhPRVdsMWpUSjFGRzN3amk2bnpXNVplTnIteUtsQ0ctQmZvbmQ0WmxvUWkta0VURDdONmdxbWlBbU1DY2V4TUtJcU1ic3VGUEI3NnBjQ3NHRkktaHBicVJ2UzZoeFpyWGl1Rm1v?oc=5｜擷取日 2026-11-29"
+    },
+    {
       "key": "url:https://electrek.co/2026/11/24/two-tech-companies-tried-to-reinvent-the-e-bike-why-djis-amflow-soared-while-rivians-also-floundered/",
       "firstSeenAt": "2026-11-25",
       "publishedAt": "Tue, 24 Nov 2026 17:19:16 +0000",
@@ -5362,7 +5452,7 @@
       "articleUrl": "https://electrek.co/2026/11/24/two-tech-companies-tried-to-reinvent-the-e-bike-why-djis-amflow-soared-while-rivians-also-floundered/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/11/amflow-vs-also-head.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Tue, 24 Nov 2026 17:19:16 +0000｜Two tech companies tried to reinvent the e-bike. Why DJI’s Amflow soared while Rivian’s ALSO floundered｜https://electrek.co/2026/11/24/two-tech-companies-tried-to-reinvent-the-e-bike-why-djis-amflow-soared-while-rivians-also-floundered/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Tue, 24 Nov 2026 17:19:16 +0000｜Two tech companies tried to reinvent the e-bike. Why DJI’s Amflow soared while Rivian’s ALSO floundered｜https://electrek.co/2026/11/24/two-tech-companies-tried-to-reinvent-the-e-bike-why-djis-amflow-soared-while-rivians-also-floundered/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMiygFBVV95cUxPRUoxOEg1NG52NFFZd3NqczVLeXBteGlRTFZ5Q3ZDREI2LThQRWlzRFNQUEVkMW1KalFtNFprdjdoMV93enNDbmdrNDh3czV4dlU5UWY2SHlyRGFkTVNuaDFKR3BCUlJZTzU3UWlUNzRDcW9abU9GNVVXV3Fmd1J5OGNiVWVpYWc3TWNnWDdROUhDN2RYVldIUjhrR3lHS1ZtSUM3VGFFUlhiV2xQaEdIWUxMYVVvWC1Mb21uZ2lqckZUSzJrOTlNQlFB?oc=5",
@@ -5398,12 +5488,12 @@
       "articleUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTllnM3FSaHNkUUp5c0hkSHlDUE5hbUhfMVM1MkRmUDduWFBvRE1UcEVSZi1ZQ1BnWmpSN3ByV0JzU0s4U2Z4dzQ0MEVyOXBIMzhTNFg4NHc0MGlBU1VoTkNZYUxraUVNYjVLUy0zMnN6bExUNmRBYTRBU3dOLXEwOGt4SUVUbG5TT3liZVUxajVJMjVuYWs5WDAyLVJ4Q1JCdXF5SHcxcEFlZW9hSXI1SVhn?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "Fuel Cells Works｜Wed, 02 Dec 2026 12:54:00 GMT｜E-Bike and E-Scooter Battery Fire Safety Tips and Alert - Fuel Cells Works｜https://news.google.com/rss/articles/CBMisgFBVV95cUxPTllnM3FSaHNkUUp5c0hkSHlDUE5hbUhfMVM1MkRmUDduWFBvRE1UcEVSZi1ZQ1BnWmpSN3ByV0JzU0s4U2Z4dzQ0MEVyOXBIMzhTNFg4NHc0MGlBU1VoTkNZYUxraUVNYjVLUy0zMnN6bExUNmRBYTRBU3dOLXEwOGt4SUVUbG5TT3liZVUxajVJMjVuYWs5WDAyLVJ4Q1JCdXF5SHcxcEFlZW9hSXI1SVhn?oc=5｜擷取日 2026-12-02"
+      "citation": "Fuel Cells Works｜Wed, 02 Dec 2026 12:54:00 GMT｜E-Bike and E-Scooter Battery Fire Safety Tips and Alert - Fuel Cells Works｜https://news.google.com/rss/articles/CBMisgFBVV95cUxPTllnM3FSaHNkUUp5c0hkSHlDUE5hbUhfMVM1MkRmUDduWFBvRE1UcEVSZi1ZQ1BnWmpSN3ByV0JzU0s4U2Z4dzQ0MEVyOXBIMzhTNFg4NHc0MGlBU1VoTkNZYUxraUVNYjVLUy0zMnN6bExUNmRBYTRBU3dOLXEwOGt4SUVUbG5TT3liZVUxajVJMjVuYWs5WDAyLVJ4Q1JCdXF5SHcxcEFlZW9hSXI1SVhn?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMilAFBVV95cUxPU0tWZkdjX2dFZnVhcXh2ZDhteWJiZXo5TC1vWjFYdy1taGtjOW1HWkVONVRvbUZsTUtId0dfTk5NV0ROT3VEYklsR1hIeS0wUzZHc3NRUDh6QzJydk1ZXzlsMnZjWmxNRndFZm9uZzdPN21PQlVoRC10UDIxZ1QxdmpaUXZjRDV0eDN5YUFkaloxRGFD?oc=5",
       "firstSeenAt": "2026-11-25",
-      "publishedAt": "Tue, 24 Nov 2026 11:03:05 GMT",
+      "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
       "category": "品牌新品",
       "importance": "normal",
       "region": "全球",
@@ -5416,7 +5506,7 @@
       "articleUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU0tWZkdjX2dFZnVhcXh2ZDhteWJiZXo5TC1vWjFYdy1taGtjOW1HWkVONVRvbUZsTUtId0dfTk5NV0ROT3VEYklsR1hIeS0wUzZHc3NRUDh6QzJydk1ZXzlsMnZjWmxNRndFZm9uZzdPN21PQlVoRC10UDIxZ1QxdmpaUXZjRDV0eDN5YUFkaloxRGFD?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "Pakwheels｜Tue, 24 Nov 2026 11:03:05 GMT｜Millat Tractors to Launch Five Electric Scooters on November 29 - Pakwheels｜https://news.google.com/rss/articles/CBMilAFBVV95cUxPU0tWZkdjX2dFZnVhcXh2ZDhteWJiZXo5TC1vWjFYdy1taGtjOW1HWkVONVRvbUZsTUtId0dfTk5NV0ROT3VEYklsR1hIeS0wUzZHc3NRUDh6QzJydk1ZXzlsMnZjWmxNRndFZm9uZzdPN21PQlVoRC10UDIxZ1QxdmpaUXZjRDV0eDN5YUFkaloxRGFD?oc=5｜擷取日 2026-12-02"
+      "citation": "Pakwheels｜Tue, 24 Nov 2026 08:00:00 GMT｜Millat Tractors to Launch Five Electric Scooters on November 29 - Pakwheels｜https://news.google.com/rss/articles/CBMilAFBVV95cUxPU0tWZkdjX2dFZnVhcXh2ZDhteWJiZXo5TC1vWjFYdy1taGtjOW1HWkVONVRvbUZsTUtId0dfTk5NV0ROT3VEYklsR1hIeS0wUzZHc3NRUDh6QzJydk1ZXzlsMnZjWmxNRndFZm9uZzdPN21PQlVoRC10UDIxZ1QxdmpaUXZjRDV0eDN5YUFkaloxRGFD?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2hhbmtUa3NZQVlXRHlocjJkYVo3dU1IaS0wSkJZM3JScVAwbm9Cd0hpcUFYejE4bHh6dDR4ZnlFZ2JjbE1wcUFIRmluVU5adjdTSUswT3gwQXoyclJuT0ltdXY1MEtSRGNHeER3ZEE4Z01TQ2pCQUUxYnJUVUhYTmpSY0xoeVRYa29SWmFGdEVITWVSNXJmRFFoM2NhT2JMRkU4TkpibnpSUQ?oc=5",
@@ -5650,7 +5740,7 @@
       "articleUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN1ZhaVp6c080VnlQR3A4dlFNZzJOdVpuNkFFYXVVX3RaRHEzc2Rta3d2R1lYaVJqOVJkN0RvNG9zbldDblQ2aTdkeUU0eE9TeXgtTnUxUjVPMG83ZXZCLVlZYmdyY3ZRX2d2Q1c5emZiLUsweVYya1dBTmRVNWJVXzdjaGYxZ1pSQnRXZ0JhV0tGcG1Yek9XY0tDMjllSUo4S1lOQ3hja1JlaDZlYmpNVjlhSVBrcS01c0JJQzd0REZwNjh1WV84ZGtTNTZNQkNfWkhWUzBsTFl2U1R0SnlVTUcxY3rSAeoBQVVfeXFMUFNjRkJ0bUxPY19FVUk2blNIaHIybFVNd2dScFRCb0Rqc1NFaTVoRzl6NWdRZzMzY09NTXJ0RmpSUDNyNkpxTUZEU1hHX1pWNG9oZzFEbGxyYVU1a1U1LXR6Z1FQdEgzX1VGZDFpQmdDQnhhTTFKdXQ0NlNiMDQ5WEdHUXlpa3ZwVUR1WmoxcjJGbV9oQlVIX2g5d2hNSVNXcDYycHcwWHNvWG5EVmVWM0dtTVZ6NEhydW52aDFpaGRWNlM5eW1HWkxFb04yQVZ0ZjhRZUx0TFR0Yl9naFlSam10SDRxRW93Qm5R?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "Storyboard18｜Sun, 22 Nov 2026 11:01:02 GMT｜VinFast plans to launch two electric scooters in India in 2027, expand Tamil Nadu manufacturing - Storyboard18｜https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN1ZhaVp6c080VnlQR3A4dlFNZzJOdVpuNkFFYXVVX3RaRHEzc2Rta3d2R1lYaVJqOVJkN0RvNG9zbldDblQ2aTdkeUU0eE9TeXgtTnUxUjVPMG83ZXZCLVlZYmdyY3ZRX2d2Q1c5emZiLUsweVYya1dBTmRVNWJVXzdjaGYxZ1pSQnRXZ0JhV0tGcG1Yek9XY0tDMjllSUo4S1lOQ3hja1JlaDZlYmpNVjlhSVBrcS01c0JJQzd0REZwNjh1WV84ZGtTNTZNQkNfWkhWUzBsTFl2U1R0SnlVTUcxY3rSAeoBQVVfeXFMUFNjRkJ0bUxPY19FVUk2blNIaHIybFVNd2dScFRCb0Rqc1NFaTVoRzl6NWdRZzMzY09NTXJ0RmpSUDNyNkpxTUZEU1hHX1pWNG9oZzFEbGxyYVU1a1U1LXR6Z1FQdEgzX1VGZDFpQmdDQnhhTTFKdXQ0NlNiMDQ5WEdHUXlpa3ZwVUR1WmoxcjJGbV9oQlVIX2g5d2hNSVNXcDYycHcwWHNvWG5EVmVWM0dtTVZ6NEhydW52aDFpaGRWNlM5eW1HWkxFb04yQVZ0ZjhRZUx0TFR0Yl9naFlSam10SDRxRW93Qm5R?oc=5｜擷取日 2026-12-02"
+      "citation": "Storyboard18｜Sun, 22 Nov 2026 11:01:02 GMT｜VinFast plans to launch two electric scooters in India in 2027, expand Tamil Nadu manufacturing - Storyboard18｜https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN1ZhaVp6c080VnlQR3A4dlFNZzJOdVpuNkFFYXVVX3RaRHEzc2Rta3d2R1lYaVJqOVJkN0RvNG9zbldDblQ2aTdkeUU0eE9TeXgtTnUxUjVPMG83ZXZCLVlZYmdyY3ZRX2d2Q1c5emZiLUsweVYya1dBTmRVNWJVXzdjaGYxZ1pSQnRXZ0JhV0tGcG1Yek9XY0tDMjllSUo4S1lOQ3hja1JlaDZlYmpNVjlhSVBrcS01c0JJQzd0REZwNjh1WV84ZGtTNTZNQkNfWkhWUzBsTFl2U1R0SnlVTUcxY3rSAeoBQVVfeXFMUFNjRkJ0bUxPY19FVUk2blNIaHIybFVNd2dScFRCb0Rqc1NFaTVoRzl6NWdRZzMzY09NTXJ0RmpSUDNyNkpxTUZEU1hHX1pWNG9oZzFEbGxyYVU1a1U1LXR6Z1FQdEgzX1VGZDFpQmdDQnhhTTFKdXQ0NlNiMDQ5WEdHUXlpa3ZwVUR1WmoxcjJGbV9oQlVIX2g5d2hNSVNXcDYycHcwWHNvWG5EVmVWM0dtTVZ6NEhydW52aDFpaGRWNlM5eW1HWkxFb04yQVZ0ZjhRZUx0TFR0Yl9naFlSam10SDRxRW93Qm5R?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMipgFBVV95cUxPRDZ0dExJVkNMMHFQaDNLWDltdlZreVVHLXlMOGR2Y3Y5bW11ZTFJa0lrX0VoNUZKb0lqV0FOQW15QnN5Y0hINklqUDJPTm9leDI4cGVvYzVWdlVRNG92NkNxaklIRVlQYzZXMzJpcVZVaVZpUEIyYXFxdE84SjFKbGlDY2tpWFpNYWxYdElSOFJ2eExsR2M2VzN0MDBUT1BHQ0RPY3dB?oc=5",
@@ -5686,7 +5776,7 @@
       "articleUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZjdlcmI4el9BLWZzemVBYngxQkxWTWVqY00yVG1obTN6d3BNMWhqZEszSnVGRGZJNDluS3E0MUdiNDMtQ25iMlQ2Vm1EbTNpZVJhQ2M0dzlEdjhWNk1uWFMyRHU5am5mb1ZpN3ltMjhQVGdUSlp6SGVUUk1vMzFRLTVlc19Zbld0VUlnTkkyaVBQcXZkdUMxQ1ZMUWk?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "BikeAdvice｜Sun, 22 Nov 2026 08:00:00 GMT｜River RX02 Electric Scooter Spotted Testing, India Launch Expected In 2027 - BikeAdvice｜https://news.google.com/rss/articles/CBMinAFBVV95cUxPZjdlcmI4el9BLWZzemVBYngxQkxWTWVqY00yVG1obTN6d3BNMWhqZEszSnVGRGZJNDluS3E0MUdiNDMtQ25iMlQ2Vm1EbTNpZVJhQ2M0dzlEdjhWNk1uWFMyRHU5am5mb1ZpN3ltMjhQVGdUSlp6SGVUUk1vMzFRLTVlc19Zbld0VUlnTkkyaVBQcXZkdUMxQ1ZMUWk?oc=5｜擷取日 2026-12-02"
+      "citation": "BikeAdvice｜Sun, 22 Nov 2026 08:00:00 GMT｜River RX02 Electric Scooter Spotted Testing, India Launch Expected In 2027 - BikeAdvice｜https://news.google.com/rss/articles/CBMinAFBVV95cUxPZjdlcmI4el9BLWZzemVBYngxQkxWTWVqY00yVG1obTN6d3BNMWhqZEszSnVGRGZJNDluS3E0MUdiNDMtQ25iMlQ2Vm1EbTNpZVJhQ2M0dzlEdjhWNk1uWFMyRHU5am5mb1ZpN3ltMjhQVGdUSlp6SGVUUk1vMzFRLTVlc19Zbld0VUlnTkkyaVBQcXZkdUMxQ1ZMUWk?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://electrek.co/2026/11/21/toyota-just-built-a-tiny-folding-electric-bike-to-fit-in-your-trunk/",
@@ -5704,7 +5794,7 @@
       "articleUrl": "https://electrek.co/2026/11/21/toyota-just-built-a-tiny-folding-electric-bike-to-fit-in-your-trunk/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/11/toyotabke-1.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Sat, 21 Nov 2026 18:34:13 +0000｜Toyota just built a tiny folding electric bike to fit in your trunk｜https://electrek.co/2026/11/21/toyota-just-built-a-tiny-folding-electric-bike-to-fit-in-your-trunk/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Sat, 21 Nov 2026 18:34:13 +0000｜Toyota just built a tiny folding electric bike to fit in your trunk｜https://electrek.co/2026/11/21/toyota-just-built-a-tiny-folding-electric-bike-to-fit-in-your-trunk/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMid0FVX3lxTE5kTnJtODhYQTY1Sk91M2c3WElFSFJ3RWR1ZHA2Um5jOVJDM2U5dk1OSE1STHBvQ1NkZ0ZXN1ozWHQzQ1hKX1h0MVdZN1ZmdmlTX1pCcXZTX01CTC1VQ1doMVRoSVdXMW5ralhYMHpOMTZxU3ZIcGxB?oc=5",
@@ -5884,7 +5974,7 @@
       "articleUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjI1eUhzWFpLTGpwQzYxSEtkbVpocDFuZDA3ZjJkSU5kYnZoa1p2Wkg2YVlPZlBkLWNiam9vTWZYT19BbEhXTDliZ0U0VHJJZ3ZHSU5vYl9KbHRSdEE5QlBubGRGSnRWOHBiMXBIbkhiaDc3LV91UFc2ekY1TlZ5MGo4ZHEzOWJ1WTgxTDA2UTRLcjFaVy1QTEhDZWhucnZYS1FuczRKV2Y1T2E0Nzh0OVZTdDVaSkMtbGg2NmJ1MVFRRmRkYVRXSW1EVW51ZU53cTN0Y3F0R19rV0plQUs2cVU3ZVc2Y183TFHSAe8BQVVfeXFMUEFCQWRZMllNSzlhUzJsUkRVemVZR2NhdnN5N0JyVThIc0tlaWFGWXY5SlZLNTZ4c3h1blBmLXZkc2VHX1FUZHM4NEpkVHIxOUNpZ3BZVVdPWEl0TXpncUxyYThaZHZZUTY2bzB4Z0FSY0dNbDk5c3h2U0UzRFEzN19fXzg1dFBEZjNKejkxcWZyTmtiRXVoY2xfSjljUUdYMHBjRGloVkxpdm10aWFPbS1ZLVhfYjJwaEF1bXVtb3hXbC1Ua2JfdDBUemdmRy11c2lta3B1d1ZYSDdjc1Zqdm9WSm9kVGFkcDBEXzQzWG8?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "Asianet Newsable｜Thu, 19 Nov 2026 08:00:00 GMT｜VinFast To Launch Three New Electric Scooters in India by 2027 With a Solid 165 km Range - Asianet Newsable｜https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjI1eUhzWFpLTGpwQzYxSEtkbVpocDFuZDA3ZjJkSU5kYnZoa1p2Wkg2YVlPZlBkLWNiam9vTWZYT19BbEhXTDliZ0U0VHJJZ3ZHSU5vYl9KbHRSdEE5QlBubGRGSnRWOHBiMXBIbkhiaDc3LV91UFc2ekY1TlZ5MGo4ZHEzOWJ1WTgxTDA2UTRLcjFaVy1QTEhDZWhucnZYS1FuczRKV2Y1T2E0Nzh0OVZTdDVaSkMtbGg2NmJ1MVFRRmRkYVRXSW1EVW51ZU53cTN0Y3F0R19rV0plQUs2cVU3ZVc2Y183TFHSAe8BQVVfeXFMUEFCQWRZMllNSzlhUzJsUkRVemVZR2NhdnN5N0JyVThIc0tlaWFGWXY5SlZLNTZ4c3h1blBmLXZkc2VHX1FUZHM4NEpkVHIxOUNpZ3BZVVdPWEl0TXpncUxyYThaZHZZUTY2bzB4Z0FSY0dNbDk5c3h2U0UzRFEzN19fXzg1dFBEZjNKejkxcWZyTmtiRXVoY2xfSjljUUdYMHBjRGloVkxpdm10aWFPbS1ZLVhfYjJwaEF1bXVtb3hXbC1Ua2JfdDBUemdmRy11c2lta3B1d1ZYSDdjc1Zqdm9WSm9kVGFkcDBEXzQzWG8?oc=5｜擷取日 2026-12-02"
+      "citation": "Asianet Newsable｜Thu, 19 Nov 2026 08:00:00 GMT｜VinFast To Launch Three New Electric Scooters in India by 2027 With a Solid 165 km Range - Asianet Newsable｜https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjI1eUhzWFpLTGpwQzYxSEtkbVpocDFuZDA3ZjJkSU5kYnZoa1p2Wkg2YVlPZlBkLWNiam9vTWZYT19BbEhXTDliZ0U0VHJJZ3ZHSU5vYl9KbHRSdEE5QlBubGRGSnRWOHBiMXBIbkhiaDc3LV91UFc2ekY1TlZ5MGo4ZHEzOWJ1WTgxTDA2UTRLcjFaVy1QTEhDZWhucnZYS1FuczRKV2Y1T2E0Nzh0OVZTdDVaSkMtbGg2NmJ1MVFRRmRkYVRXSW1EVW51ZU53cTN0Y3F0R19rV0plQUs2cVU3ZVc2Y183TFHSAe8BQVVfeXFMUEFCQWRZMllNSzlhUzJsUkRVemVZR2NhdnN5N0JyVThIc0tlaWFGWXY5SlZLNTZ4c3h1blBmLXZkc2VHX1FUZHM4NEpkVHIxOUNpZ3BZVVdPWEl0TXpncUxyYThaZHZZUTY2bzB4Z0FSY0dNbDk5c3h2U0UzRFEzN19fXzg1dFBEZjNKejkxcWZyTmtiRXVoY2xfSjljUUdYMHBjRGloVkxpdm10aWFPbS1ZLVhfYjJwaEF1bXVtb3hXbC1Ua2JfdDBUemdmRy11c2lta3B1d1ZYSDdjc1Zqdm9WSm9kVGFkcDBEXzQzWG8?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://electrek.co/2026/11/18/rivians-also-pauses-high-tech-e-bike-deliveries-over-software-issues-that-we-saw-coming/",
@@ -5902,7 +5992,7 @@
       "articleUrl": "https://electrek.co/2026/11/18/rivians-also-pauses-high-tech-e-bike-deliveries-over-software-issues-that-we-saw-coming/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/10/also-e-bike-rivian-tm-b-header.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Wed, 18 Nov 2026 17:23:00 +0000｜Rivian’s ALSO pauses high-tech e-bike deliveries over ‘software issues’ that we saw coming｜https://electrek.co/2026/11/18/rivians-also-pauses-high-tech-e-bike-deliveries-over-software-issues-that-we-saw-coming/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Wed, 18 Nov 2026 17:23:00 +0000｜Rivian’s ALSO pauses high-tech e-bike deliveries over ‘software issues’ that we saw coming｜https://electrek.co/2026/11/18/rivians-also-pauses-high-tech-e-bike-deliveries-over-software-issues-that-we-saw-coming/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMirwFBVV95cUxQay11bnZLZmdTN0UtandrQ2tmYmFBU2djWlM1MEx2X2cyNDV1d0xSU3hYS2E5UG0zMm5FNGtTYlQtMkpDZGJOd2pMbHVxa2gxUHZITFoyMlJDdFdGemc0SGdiOGVyTDRnc1BGOXY5S3VRTG5fWXRpTkNXalBjX2xnTGYwYlhGaVVvTkxMd0lrTXZyMWd0YTItVWZ5Y2N5dGVpc0JveEV3ZURyTnc3V05J?oc=5",
@@ -5974,7 +6064,7 @@
       "articleUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUU1CMXdkU0UzaE1ncWxIeEFTbHVtZzNlMkdxeE1vcnhlVW1hN3lueUdMWEtUbllxNUJ1NHJvbXVadnVHdlVhd1B1VkdxeDZxLUtBZTdYbW9VZ0hsR1VwcmRmX0FkOWtoWmFjbDNYVldBUWxBNjVJMjhlb19NODV1QVBYSjV1V0ZjWENHei01Z0FNejF0VVJER0ZWUGtwV2xQbVkyV0V5azM1cFhjQzMwTFg2SzhaUENBZnhiX0x5dk5GOXY3Rjl1clk5X3JSZEpCWi1oaGd0VUxLbkVwNzRUTWhHaVVuTmxoeHZMX9IB8gFBVV95cUxPVlpGbFhSajNmSk84ZUdHMng1MjNNNnlJcjBVUUd6cTBWQkNxNDU4Nk50ZHVHYmpERWVtNjluMEpnZFphOTRIcDBQRzIwaGtXZldndTRRY3RsVDdweE0tZTIwdlh6RmVMNGRtQko3NVYwVUV1TTV6WVZsX0g1TFVZdk4wWWdGQWZxZ0hfVmpvYlNVU1RCd2gyY1dRWklkUmtJRmZraGNyY01fWXp0OEZJR3o3b1BmOEFXN015SDNHbzF6NEJlTEQ5LXlxN2xMVzFMREhIUTI1elBzblExX242Z3Z5SnNfa29uU242UVVMR0tYQQ?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "Livemint｜Wed, 18 Nov 2026 08:00:00 GMT｜VinFast to launch 3 made-for-India electric scooters in 2027: Evo, Kyo and Kinet-based models explained - Livemint｜https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUU1CMXdkU0UzaE1ncWxIeEFTbHVtZzNlMkdxeE1vcnhlVW1hN3lueUdMWEtUbllxNUJ1NHJvbXVadnVHdlVhd1B1VkdxeDZxLUtBZTdYbW9VZ0hsR1VwcmRmX0FkOWtoWmFjbDNYVldBUWxBNjVJMjhlb19NODV1QVBYSjV1V0ZjWENHei01Z0FNejF0VVJER0ZWUGtwV2xQbVkyV0V5azM1cFhjQzMwTFg2SzhaUENBZnhiX0x5dk5GOXY3Rjl1clk5X3JSZEpCWi1oaGd0VUxLbkVwNzRUTWhHaVVuTmxoeHZMX9IB8gFBVV95cUxPVlpGbFhSajNmSk84ZUdHMng1MjNNNnlJcjBVUUd6cTBWQkNxNDU4Nk50ZHVHYmpERWVtNjluMEpnZFphOTRIcDBQRzIwaGtXZldndTRRY3RsVDdweE0tZTIwdlh6RmVMNGRtQko3NVYwVUV1TTV6WVZsX0g1TFVZdk4wWWdGQWZxZ0hfVmpvYlNVU1RCd2gyY1dRWklkUmtJRmZraGNyY01fWXp0OEZJR3o3b1BmOEFXN015SDNHbzF6NEJlTEQ5LXlxN2xMVzFMREhIUTI1elBzblExX242Z3Z5SnNfa29uU242UVVMR0tYQQ?oc=5｜擷取日 2026-12-02"
+      "citation": "Livemint｜Wed, 18 Nov 2026 08:00:00 GMT｜VinFast to launch 3 made-for-India electric scooters in 2027: Evo, Kyo and Kinet-based models explained - Livemint｜https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUU1CMXdkU0UzaE1ncWxIeEFTbHVtZzNlMkdxeE1vcnhlVW1hN3lueUdMWEtUbllxNUJ1NHJvbXVadnVHdlVhd1B1VkdxeDZxLUtBZTdYbW9VZ0hsR1VwcmRmX0FkOWtoWmFjbDNYVldBUWxBNjVJMjhlb19NODV1QVBYSjV1V0ZjWENHei01Z0FNejF0VVJER0ZWUGtwV2xQbVkyV0V5azM1cFhjQzMwTFg2SzhaUENBZnhiX0x5dk5GOXY3Rjl1clk5X3JSZEpCWi1oaGd0VUxLbkVwNzRUTWhHaVVuTmxoeHZMX9IB8gFBVV95cUxPVlpGbFhSajNmSk84ZUdHMng1MjNNNnlJcjBVUUd6cTBWQkNxNDU4Nk50ZHVHYmpERWVtNjluMEpnZFphOTRIcDBQRzIwaGtXZldndTRRY3RsVDdweE0tZTIwdlh6RmVMNGRtQko3NVYwVUV1TTV6WVZsX0g1TFVZdk4wWWdGQWZxZ0hfVmpvYlNVU1RCd2gyY1dRWklkUmtJRmZraGNyY01fWXp0OEZJR3o3b1BmOEFXN015SDNHbzF6NEJlTEQ5LXlxN2xMVzFMREhIUTI1elBzblExX242Z3Z5SnNfa29uU242UVVMR0tYQQ?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMikwFBVV95cUxPc2FQb2ZtdElIUWp3Z05JVnJKSkNlUksxVzlVSUxtak1tZXJsSFBhT2s5T1hiYWZfdXVYTlBUMFVYM1RhQXg4a0haMXRXNlBvcGl5QTFkLXJkdDNCQ29oZGhRT3lBcDRZQy1USW5wd2tuSUJ6MlRVYjBqLUlyWWxXY1YxajhuN05hc3k5QTV0NUhrTlk?oc=5",
@@ -5992,7 +6082,7 @@
       "articleUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc2FQb2ZtdElIUWp3Z05JVnJKSkNlUksxVzlVSUxtak1tZXJsSFBhT2s5T1hiYWZfdXVYTlBUMFVYM1RhQXg4a0haMXRXNlBvcGl5QTFkLXJkdDNCQ29oZGhRT3lBcDRZQy1USW5wd2tuSUJ6MlRVYjBqLUlyWWxXY1YxajhuN05hc3k5QTV0NUhrTlk?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "Autopunditz｜Wed, 18 Nov 2026 08:00:00 GMT｜VinFast Electric Scooters For India – Range, Specs, Battery & Launch Details - Autopunditz｜https://news.google.com/rss/articles/CBMikwFBVV95cUxPc2FQb2ZtdElIUWp3Z05JVnJKSkNlUksxVzlVSUxtak1tZXJsSFBhT2s5T1hiYWZfdXVYTlBUMFVYM1RhQXg4a0haMXRXNlBvcGl5QTFkLXJkdDNCQ29oZGhRT3lBcDRZQy1USW5wd2tuSUJ6MlRVYjBqLUlyWWxXY1YxajhuN05hc3k5QTV0NUhrTlk?oc=5｜擷取日 2026-12-02"
+      "citation": "Autopunditz｜Wed, 18 Nov 2026 08:00:00 GMT｜VinFast Electric Scooters For India – Range, Specs, Battery & Launch Details - Autopunditz｜https://news.google.com/rss/articles/CBMikwFBVV95cUxPc2FQb2ZtdElIUWp3Z05JVnJKSkNlUksxVzlVSUxtak1tZXJsSFBhT2s5T1hiYWZfdXVYTlBUMFVYM1RhQXg4a0haMXRXNlBvcGl5QTFkLXJkdDNCQ29oZGhRT3lBcDRZQy1USW5wd2tuSUJ6MlRVYjBqLUlyWWxXY1YxajhuN05hc3k5QTV0NUhrTlk?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://electrek.co/2026/11/17/elderly-florida-man-leads-police-on-wild-16-mph-e-bike-chase-thank-goodness-they-caught-him/",
@@ -6010,7 +6100,7 @@
       "articleUrl": "https://electrek.co/2026/11/17/elderly-florida-man-leads-police-on-wild-16-mph-e-bike-chase-thank-goodness-they-caught-him/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/11/coptruckvolusiasheriff.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Wed, 18 Nov 2026 06:51:50 +0000｜Elderly Florida man leads police on wild 16 mph e-bike chase. Thank goodness they caught him｜https://electrek.co/2026/11/17/elderly-florida-man-leads-police-on-wild-16-mph-e-bike-chase-thank-goodness-they-caught-him/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Wed, 18 Nov 2026 06:51:50 +0000｜Elderly Florida man leads police on wild 16 mph e-bike chase. Thank goodness they caught him｜https://electrek.co/2026/11/17/elderly-florida-man-leads-police-on-wild-16-mph-e-bike-chase-thank-goodness-they-caught-him/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3c2d3ZTWi1xYzlWcHlHRU85Snh5UGtBZl9kcnRVZDZfVGdxbTVoQXlTZ0NubEhOQl8yRV9MMUhDdjVGeGktQUJSc0c0MS1TZEc5VXBwQ0FTeGJrdkFEbVBhSEZoN0pPTFBCV3QwREU2VHJ1Y3NmbVNDV2lkRkxHR2d3VlE4Zw?oc=5",
@@ -6064,7 +6154,7 @@
       "articleUrl": "https://electrek.co/2026/11/17/juiced-scrambler-mini-launched-as-a-cooler-and-safer-e-bike-option-for-teens-and-parents/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/11/juiced-scrambler-mini-header-1.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Tue, 17 Nov 2026 19:20:09 +0000｜Juiced Scrambler Mini launched as a cooler (and safer) e-bike option for teens and parents｜https://electrek.co/2026/11/17/juiced-scrambler-mini-launched-as-a-cooler-and-safer-e-bike-option-for-teens-and-parents/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Tue, 17 Nov 2026 19:20:09 +0000｜Juiced Scrambler Mini launched as a cooler (and safer) e-bike option for teens and parents｜https://electrek.co/2026/11/17/juiced-scrambler-mini-launched-as-a-cooler-and-safer-e-bike-option-for-teens-and-parents/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMiygFBVV95cUxPX2xVb3NRb010dVJEOEZ6Yk5kdHlMVFJFcTA3SHlTQjF3Ny1xMmkydkVFWGNKT1ozZ0NLZE9GMjRxZDJWX2ZDYWVKMHE0cFpsaXNiTWJEa1dMMnpMaFh5cmFVY1RnNEhMQlZWZHVuTDZHY01idldidXJVamtDcnp5NTVqSkctTkZrSGcxWHNIaFpLM21fZUhYZU1Ya1oxeGM5QTVtWjRpRkxEbjVSR3hfaEJtNnZtTkRreXBLbzBjM09HMHdEckhiTF9R?oc=5",
@@ -6118,7 +6208,7 @@
       "articleUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nMmFmaHBSSUloQVgxUUd6U0llNUZlYjB0cVRXWXJsVFY2WXJTRUNYanhXZkcyMExrcFNaRjExT0c0RTB4Y25Mb0ZLT1g3NEdwdjhYQTlkSi1ORUFaNF9pdVVlY1dFYzROMnJrQWJ4TFpoNnBIY3FjaU9BYXBJN0U?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "Auto India Daily｜Sun, 15 Nov 2026 08:00:00 GMT｜Vespa Electric Scooter Range Unveiled: 100km Range, Removable Battery & Retro Design - Auto India Daily｜https://news.google.com/rss/articles/CBMif0FVX3lxTE9nMmFmaHBSSUloQVgxUUd6U0llNUZlYjB0cVRXWXJsVFY2WXJTRUNYanhXZkcyMExrcFNaRjExT0c0RTB4Y25Mb0ZLT1g3NEdwdjhYQTlkSi1ORUFaNF9pdVVlY1dFYzROMnJrQWJ4TFpoNnBIY3FjaU9BYXBJN0U?oc=5｜擷取日 2026-12-02"
+      "citation": "Auto India Daily｜Sun, 15 Nov 2026 08:00:00 GMT｜Vespa Electric Scooter Range Unveiled: 100km Range, Removable Battery & Retro Design - Auto India Daily｜https://news.google.com/rss/articles/CBMif0FVX3lxTE9nMmFmaHBSSUloQVgxUUd6U0llNUZlYjB0cVRXWXJsVFY2WXJTRUNYanhXZkcyMExrcFNaRjExT0c0RTB4Y25Mb0ZLT1g3NEdwdjhYQTlkSi1ORUFaNF9pdVVlY1dFYzROMnJrQWJ4TFpoNnBIY3FjaU9BYXBJN0U?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMisgFBVV95cUxPQkQtMVhvTkhkV0Q4Ui0yOTZVeTRyMnBGYTVtWG90ZkREZjZDc2RlUzJ1ajZJeXNlYlZHM05WWWlFQmszN1ZjQURyYXluY1FTbHB5X05sa1ZHSWNTai0zWVZ6MFRvamowOTJSS0xUYTRQMWRsY2ZTNEJpM3FGbV9UeEFITWFSaFVnQWtSYXFvUG1BeWhqdmladmpkWDFSUWZRQUp1cFJpN0dmZUU2SHNWX1VB?oc=5",
@@ -6262,7 +6352,7 @@
       "articleUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRTBvei1JdGgzVHY3MUJNYVRWNUNOUlFXbExzOXZqUHA1alNkN1BJNzFEZDQySGFsdmw1T2VBQVlIMjF4X2VjcXNEY0xnZDd2VURFM1VDdjF0RTRiTVQtX1BtLUlGdTlCc1Y1R2RnS21abkY0X3NETXFUZzhheWRHWThwWGZGWGZ0T1FneHZ2NWJCOWJoOExsbTZUZUEzVUlkQVBoMUxEY2pIMlo0M21zLXFEZWnSAbQBQVVfeXFMT0Uwb3otSXRoM1R2NzFCTWFUVjVDTlJRV2xMczl2alBwNWpTZDdQSTcxRGQ0MkhhbHZsNU9lQUFZSDIxeF9lY3FzRGNMZ2Q3dlVERTNVQ3YxdEU0Yk1ULV9QbS1JRnU5QnNWNUdkZ0ttWm5GNF9zRE1xVGc4YXlkR1k4cFhmRlhmdE9RZ3h2djViQjliaDhMbG02VGVBM1VJZEFQaDFMRGNqSDJaNDNtcy1xRGVp?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "RushLane｜Sun, 15 Nov 2026 08:00:00 GMT｜New VinFast Electric Scooter, Motorcycle Patented - Launch At Bharat Auto Expo? - RushLane｜https://news.google.com/rss/articles/CBMitAFBVV95cUxPRTBvei1JdGgzVHY3MUJNYVRWNUNOUlFXbExzOXZqUHA1alNkN1BJNzFEZDQySGFsdmw1T2VBQVlIMjF4X2VjcXNEY0xnZDd2VURFM1VDdjF0RTRiTVQtX1BtLUlGdTlCc1Y1R2RnS21abkY0X3NETXFUZzhheWRHWThwWGZGWGZ0T1FneHZ2NWJCOWJoOExsbTZUZUEzVUlkQVBoMUxEY2pIMlo0M21zLXFEZWnSAbQBQVVfeXFMT0Uwb3otSXRoM1R2NzFCTWFUVjVDTlJRV2xMczl2alBwNWpTZDdQSTcxRGQ0MkhhbHZsNU9lQUFZSDIxeF9lY3FzRGNMZ2Q3dlVERTNVQ3YxdEU0Yk1ULV9QbS1JRnU5QnNWNUdkZ0ttWm5GNF9zRE1xVGc4YXlkR1k4cFhmRlhmdE9RZ3h2djViQjliaDhMbG02VGVBM1VJZEFQaDFMRGNqSDJaNDNtcy1xRGVp?oc=5｜擷取日 2026-12-02"
+      "citation": "RushLane｜Sun, 15 Nov 2026 08:00:00 GMT｜New VinFast Electric Scooter, Motorcycle Patented - Launch At Bharat Auto Expo? - RushLane｜https://news.google.com/rss/articles/CBMitAFBVV95cUxPRTBvei1JdGgzVHY3MUJNYVRWNUNOUlFXbExzOXZqUHA1alNkN1BJNzFEZDQySGFsdmw1T2VBQVlIMjF4X2VjcXNEY0xnZDd2VURFM1VDdjF0RTRiTVQtX1BtLUlGdTlCc1Y1R2RnS21abkY0X3NETXFUZzhheWRHWThwWGZGWGZ0T1FneHZ2NWJCOWJoOExsbTZUZUEzVUlkQVBoMUxEY2pIMlo0M21zLXFEZWnSAbQBQVVfeXFMT0Uwb3otSXRoM1R2NzFCTWFUVjVDTlJRV2xMczl2alBwNWpTZDdQSTcxRGQ0MkhhbHZsNU9lQUFZSDIxeF9lY3FzRGNMZ2Q3dlVERTNVQ3YxdEU0Yk1ULV9QbS1JRnU5QnNWNUdkZ0ttWm5GNF9zRE1xVGc4YXlkR1k4cFhmRlhmdE9RZ3h2djViQjliaDhMbG02VGVBM1VJZEFQaDFMRGNqSDJaNDNtcy1xRGVp?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMizwFBVV95cUxNVGY1djBJUDVCeUw1N0ZhN3hsUVlmQ2tBa29uUjM3V3RGRXctNnJUY2lTRmpWcmxMdnc3OE10T052bHBHcmczaEE0NjRud0lqNldLTjFSTFcyNU5oRjNKQ0VSaUZKVTAtS2o3NGUtcU1jSkNoUEo4QnJpNkFTNFIzZHhlLWNuS3RKWnhWVFRiRzQyQnFqTk9IS2xMb2FVYjhSWHZLelpGQ3MtU0plSzNTWHZUYURuS2h4SVU4YlFGb0ZaRkZjQkptUm50bkd4MlE?oc=5",
@@ -6281,6 +6371,24 @@
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
       "citation": "KHQA｜Wed, 18 Nov 2026 14:53:00 GMT｜Illinois enacts new e-bike safety law starting Jan. 1 - KHQA｜https://news.google.com/rss/articles/CBMizwFBVV95cUxNVGY1djBJUDVCeUw1N0ZhN3hsUVlmQ2tBa29uUjM3V3RGRXctNnJUY2lTRmpWcmxMdnc3OE10T052bHBHcmczaEE0NjRud0lqNldLTjFSTFcyNU5oRjNKQ0VSaUZKVTAtS2o3NGUtcU1jSkNoUEo4QnJpNkFTNFIzZHhlLWNuS3RKWnhWVFRiRzQyQnFqTk9IS2xMb2FVYjhSWHZLelpGQ3MtU0plSzNTWHZUYURuS2h4SVU4YlFGb0ZaRkZjQkptUm50bkd4MlE?oc=5｜擷取日 2026-11-24"
+    },
+    {
+      "key": "url:https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkJKSWgtdFA4NHY0a3BOSFhGRENTT0NPRHRLb21QMGhobFJUS0U5dmtuSTVadFp3ZE9yNWJ5UnZBSTBOdi04YktKZzRCTUltSGtHNjRKSVpOUmhiTTM2eVA0cS1Lb2tFb1dFZl93MTJYTWdWb2tZNlA5SnFoNEJkMHQ1c0ZiVmdiRlFiaWtsQjJaRFZLeVRoa2c4RG3SAaQBQVVfeXFMUHhPdXRGcGl2Nm5BbGFKUFpEQUVUMXRJWmI3QXVkVFFpU2wtM19BNlFINno1VFNTNENCR1BBUkx6RU8ySHhoNExoS0RSLXI3enFMMzdyblE2WWsza1V4amJsQmNnNmJwNjZ5X2hiRm03YnJ0TUlSX1p0U1Y1WEIyOHJndlgzdF9uRHVqZmN4WE5YNmdXTlpJTGNHU1FhcFhldEZKZFo?oc=5",
+      "firstSeenAt": "2026-12-03",
+      "publishedAt": "Thu, 03 Dec 2026 16:25:11 GMT",
+      "category": "產業趨勢",
+      "importance": "normal",
+      "region": "全球",
+      "sourceName": "Autocar Professional",
+      "sourceFeed": "Google News：供應鏈與市場",
+      "title": "TVS Motor Enters Sierra Leone EV Market with iQube Scooter - Autocar Professional",
+      "titleZh": "",
+      "briefZh": "",
+      "summary": "TVS Motor Enters Sierra Leone EV Market with iQube Scooter &nbsp;&nbsp; Autocar Professional",
+      "articleUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkJKSWgtdFA4NHY0a3BOSFhGRENTT0NPRHRLb21QMGhobFJUS0U5dmtuSTVadFp3ZE9yNWJ5UnZBSTBOdi04YktKZzRCTUltSGtHNjRKSVpOUmhiTTM2eVA0cS1Lb2tFb1dFZl93MTJYTWdWb2tZNlA5SnFoNEJkMHQ1c0ZiVmdiRlFiaWtsQjJaRFZLeVRoa2c4RG3SAaQBQVVfeXFMUHhPdXRGcGl2Nm5BbGFKUFpEQUVUMXRJWmI3QXVkVFFpU2wtM19BNlFINno1VFNTNENCR1BBUkx6RU8ySHhoNExoS0RSLXI3enFMMzdyblE2WWsza1V4amJsQmNnNmJwNjZ5X2hiRm03YnJ0TUlSX1p0U1Y1WEIyOHJndlgzdF9uRHVqZmN4WE5YNmdXTlpJTGNHU1FhcFhldEZKZFo?oc=5",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageCredit": "原始報導縮圖",
+      "citation": "Autocar Professional｜Thu, 03 Dec 2026 16:25:11 GMT｜TVS Motor Enters Sierra Leone EV Market with iQube Scooter - Autocar Professional｜https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkJKSWgtdFA4NHY0a3BOSFhGRENTT0NPRHRLb21QMGhobFJUS0U5dmtuSTVadFp3ZE9yNWJ5UnZBSTBOdi04YktKZzRCTUltSGtHNjRKSVpOUmhiTTM2eVA0cS1Lb2tFb1dFZl93MTJYTWdWb2tZNlA5SnFoNEJkMHQ1c0ZiVmdiRlFiaWtsQjJaRFZLeVRoa2c4RG3SAaQBQVVfeXFMUHhPdXRGcGl2Nm5BbGFKUFpEQUVUMXRJWmI3QXVkVFFpU2wtM19BNlFINno1VFNTNENCR1BBUkx6RU8ySHhoNExoS0RSLXI3enFMMzdyblE2WWsza1V4amJsQmNnNmJwNjZ5X2hiRm03YnJ0TUlSX1p0U1Y1WEIyOHJndlgzdF9uRHVqZmN4WE5YNmdXTlpJTGNHU1FhcFhldEZKZFo?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGowSWNWZXozX2hVUnBCRFY0NDJOSDRUWW9QaS1hLWVZNEdJYmlULXdrTWk2aFREdDYwRUJGWDJzVVhUUjBXTThLVzkySVZzaG5CLWlwNmtDNll3RnBuWXZ5ckxrVWtqcVcyVlc4Skw4YlU1blcxN05oQlV0dDgxZUNTUHAxcjg4eXFmVWlRb1UtazJadGxOMzNfX0tlcDBTUktaVGVRM0lKWnpka2NZ?oc=5",
@@ -6370,7 +6478,7 @@
       "articleUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbjVOU1NzYXp4RUNLd1FhcC05c2NlYXpYNkFhQnVBWWQwYkdMU3V5S1BfWkdMcVZHaDJTTGs4SzBueXhjaXNhaTA2a1BDMW4xQld6Xzl0RTY1cmF4a3BaUWJDYWdkaFUzNDFTenBYeDN2LVFYNnloVnZRMXJyRmtXRUpDQUJ2dk9uZjEzZXFISnVFdXNycldoQUQ4TzNrTDRzT2t4amZsblJGbnJBWDdkaTYyVlNZMDB6MzNvR1ViWGRCRkZnRmNZSXBEMDVRS1FCRUlJNVpUVEhFNFpyMVpIcXRR0gHnAUFVX3lxTE9XSVI1bFdkRG1XMEI3N2RFSzVDaFpSenZ0cVpCZW9GckZ6b2JfS3AyeTNmRzZfRHNvVTBZcWFyeVVjVm44Z2xtZXZpNm9vMmJGNWYyMnpVRzdSRnpCS2d6QXY3bk1tbU1GN0x6aXhvekNtM01BbmJITWFDMmIxYjM1d2V3a1Jad1A0SVYzc25DamRtOHNrQWl3a0N2cGc5NjkzVzNneWFmbG9oRmd4RnctWTZKNldvcjdpWEgzLVJUaEZaQXJjTzc3blVkTExYTkk2NEp2YzUyMEpZM1I2WUhOSEJMZTBzUQ?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "Livemint｜Fri, 13 Nov 2026 08:00:00 GMT｜Yamaha Xenter E electric scooter unveiled at EICMA: 108 km range, 16-inch wheels, launch details - Livemint｜https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbjVOU1NzYXp4RUNLd1FhcC05c2NlYXpYNkFhQnVBWWQwYkdMU3V5S1BfWkdMcVZHaDJTTGs4SzBueXhjaXNhaTA2a1BDMW4xQld6Xzl0RTY1cmF4a3BaUWJDYWdkaFUzNDFTenBYeDN2LVFYNnloVnZRMXJyRmtXRUpDQUJ2dk9uZjEzZXFISnVFdXNycldoQUQ4TzNrTDRzT2t4amZsblJGbnJBWDdkaTYyVlNZMDB6MzNvR1ViWGRCRkZnRmNZSXBEMDVRS1FCRUlJNVpUVEhFNFpyMVpIcXRR0gHnAUFVX3lxTE9XSVI1bFdkRG1XMEI3N2RFSzVDaFpSenZ0cVpCZW9GckZ6b2JfS3AyeTNmRzZfRHNvVTBZcWFyeVVjVm44Z2xtZXZpNm9vMmJGNWYyMnpVRzdSRnpCS2d6QXY3bk1tbU1GN0x6aXhvekNtM01BbmJITWFDMmIxYjM1d2V3a1Jad1A0SVYzc25DamRtOHNrQWl3a0N2cGc5NjkzVzNneWFmbG9oRmd4RnctWTZKNldvcjdpWEgzLVJUaEZaQXJjTzc3blVkTExYTkk2NEp2YzUyMEpZM1I2WUhOSEJMZTBzUQ?oc=5｜擷取日 2026-12-02"
+      "citation": "Livemint｜Fri, 13 Nov 2026 08:00:00 GMT｜Yamaha Xenter E electric scooter unveiled at EICMA: 108 km range, 16-inch wheels, launch details - Livemint｜https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbjVOU1NzYXp4RUNLd1FhcC05c2NlYXpYNkFhQnVBWWQwYkdMU3V5S1BfWkdMcVZHaDJTTGs4SzBueXhjaXNhaTA2a1BDMW4xQld6Xzl0RTY1cmF4a3BaUWJDYWdkaFUzNDFTenBYeDN2LVFYNnloVnZRMXJyRmtXRUpDQUJ2dk9uZjEzZXFISnVFdXNycldoQUQ4TzNrTDRzT2t4amZsblJGbnJBWDdkaTYyVlNZMDB6MzNvR1ViWGRCRkZnRmNZSXBEMDVRS1FCRUlJNVpUVEhFNFpyMVpIcXRR0gHnAUFVX3lxTE9XSVI1bFdkRG1XMEI3N2RFSzVDaFpSenZ0cVpCZW9GckZ6b2JfS3AyeTNmRzZfRHNvVTBZcWFyeVVjVm44Z2xtZXZpNm9vMmJGNWYyMnpVRzdSRnpCS2d6QXY3bk1tbU1GN0x6aXhvekNtM01BbmJITWFDMmIxYjM1d2V3a1Jad1A0SVYzc25DamRtOHNrQWl3a0N2cGc5NjkzVzNneWFmbG9oRmd4RnctWTZKNldvcjdpWEgzLVJUaEZaQXJjTzc3blVkTExYTkk2NEp2YzUyMEpZM1I2WUhOSEJMZTBzUQ?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3EzUi0xX3ctUm1vXzNWTmVRWmdhcHRSRXZOYWY3YlZ6Z2g1TURNNXo2Yk5CSDVVc0hlTVlxYU9Ic3NQSVhldm42a2s4Smd3Vm1MQ1pXNVdtTlJpcUlMc05zek15a0gtYzE1VWRqWEVRUmRNTlZZeVM2eVI2QnFnc0Z1MUE0cE41aDhrRHpzc1RzcDZDZDVzRlRTNlZyYkxwcHBOQkMyOE8?oc=5",
@@ -6389,78 +6497,6 @@
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
       "citation": "The Coronado News｜Mon, 16 Nov 2026 18:49:08 GMT｜Coronado schools adopt a new e-bike policy requiring student permits - The Coronado News｜https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3EzUi0xX3ctUm1vXzNWTmVRWmdhcHRSRXZOYWY3YlZ6Z2g1TURNNXo2Yk5CSDVVc0hlTVlxYU9Ic3NQSVhldm42a2s4Smd3Vm1MQ1pXNVdtTlJpcUlMc05zek15a0gtYzE1VWRqWEVRUmRNTlZZeVM2eVI2QnFnc0Z1MUE0cE41aDhrRHpzc1RzcDZDZDVzRlRTNlZyYkxwcHBOQkMyOE8?oc=5｜擷取日 2026-11-25"
-    },
-    {
-      "key": "url:https://news.google.com/rss/articles/CBMixAFBVV95cUxQbktnY194WGJ4WkJQUEZkcklNX2o3bzZEZmlZZGtVUXJLQTljQm5FLVJRd2dCRHNmbGVQcjNGMTVVZUdjTnhhSHRPcmZ0LTNocmNMbmZBOFNTbFBNeE5mZE9KN1hYZzR2VExHQTF6bXFKUDdTMXZnZk1ZcVdTWVU4ZzZnZ3czNW9KVy1uN05GV1BZYzZjb280VEl0bDB4NkkxUDlRWTZfWGgzOWVLakJjaUFkcXBiQlp6aFBSdnFBdll3UEpG?oc=5",
-      "firstSeenAt": "2026-12-01",
-      "publishedAt": "Tue, 01 Dec 2026 11:30:00 GMT",
-      "category": "產業趨勢",
-      "importance": "normal",
-      "region": "全球",
-      "sourceName": "PR Newswire",
-      "sourceFeed": "Google News：供應鏈與市場",
-      "title": "Electric Scooter Market worth $12.47 billion by 2035 | MarketsandMarkets™ - PR Newswire",
-      "titleZh": "",
-      "briefZh": "",
-      "summary": "Electric Scooter Market worth $12.47 billion by 2035 | MarketsandMarkets™ &nbsp;&nbsp; PR Newswire",
-      "articleUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbktnY194WGJ4WkJQUEZkcklNX2o3bzZEZmlZZGtVUXJLQTljQm5FLVJRd2dCRHNmbGVQcjNGMTVVZUdjTnhhSHRPcmZ0LTNocmNMbmZBOFNTbFBNeE5mZE9KN1hYZzR2VExHQTF6bXFKUDdTMXZnZk1ZcVdTWVU4ZzZnZ3czNW9KVy1uN05GV1BZYzZjb280VEl0bDB4NkkxUDlRWTZfWGgzOWVLakJjaUFkcXBiQlp6aFBSdnFBdll3UEpG?oc=5",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageCredit": "原始報導縮圖",
-      "citation": "PR Newswire｜Tue, 01 Dec 2026 11:30:00 GMT｜Electric Scooter Market worth $12.47 billion by 2035 | MarketsandMarkets™ - PR Newswire｜https://news.google.com/rss/articles/CBMixAFBVV95cUxQbktnY194WGJ4WkJQUEZkcklNX2o3bzZEZmlZZGtVUXJLQTljQm5FLVJRd2dCRHNmbGVQcjNGMTVVZUdjTnhhSHRPcmZ0LTNocmNMbmZBOFNTbFBNeE5mZE9KN1hYZzR2VExHQTF6bXFKUDdTMXZnZk1ZcVdTWVU4ZzZnZ3czNW9KVy1uN05GV1BZYzZjb280VEl0bDB4NkkxUDlRWTZfWGgzOWVLakJjaUFkcXBiQlp6aFBSdnFBdll3UEpG?oc=5｜擷取日 2026-12-02"
-    },
-    {
-      "key": "url:https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT3hTUEU0NV9nYmVsRjk4SEd3X0s4TGhjVWJZV245ektDYlBBa1VabTlvTjAxaW42ZUdJdzJDN25xdEs0SzNVZ29YanBKQnZoUnU4QkR1czluV09uWmRlTjBtMU5RNGd1RXozSkUwckNQRHZRTHFLYzkyUzBRUXdTWWItN0NBZkJiUnV6TXZLeXdKa3pKMVFTeEZMWGMyOEtFb09CTXBibV9JT1NtVjlRRFZkQXhISWVobHY0OXk4ZTFVbFc0NlFfQm9uWGttUWhocXVzOFVB?oc=5",
-      "firstSeenAt": "2026-11-26",
-      "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "category": "品牌新品",
-      "importance": "normal",
-      "region": "全球",
-      "sourceName": "Speaks Media",
-      "sourceFeed": "Google News：新車與新品",
-      "title": "Tension may increase between Ola and Ather! VinFast is going to launch electric scooters and bikes in India - Speaks Media",
-      "titleZh": "",
-      "briefZh": "",
-      "summary": "Tension may increase between Ola and Ather! VinFast is going to launch electric scooters and bikes in India &nbsp;&nbsp; Speaks Media",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT3hTUEU0NV9nYmVsRjk4SEd3X0s4TGhjVWJZV245ektDYlBBa1VabTlvTjAxaW42ZUdJdzJDN25xdEs0SzNVZ29YanBKQnZoUnU4QkR1czluV09uWmRlTjBtMU5RNGd1RXozSkUwckNQRHZRTHFLYzkyUzBRUXdTWWItN0NBZkJiUnV6TXZLeXdKa3pKMVFTeEZMWGMyOEtFb09CTXBibV9JT1NtVjlRRFZkQXhISWVobHY0OXk4ZTFVbFc0NlFfQm9uWGttUWhocXVzOFVB?oc=5",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageCredit": "原始報導縮圖",
-      "citation": "Speaks Media｜Thu, 12 Nov 2026 08:00:00 GMT｜Tension may increase between Ola and Ather! VinFast is going to launch electric scooters and bikes in India - Speaks Media｜https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT3hTUEU0NV9nYmVsRjk4SEd3X0s4TGhjVWJZV245ektDYlBBa1VabTlvTjAxaW42ZUdJdzJDN25xdEs0SzNVZ29YanBKQnZoUnU4QkR1czluV09uWmRlTjBtMU5RNGd1RXozSkUwckNQRHZRTHFLYzkyUzBRUXdTWWItN0NBZkJiUnV6TXZLeXdKa3pKMVFTeEZMWGMyOEtFb09CTXBibV9JT1NtVjlRRFZkQXhISWVobHY0OXk4ZTFVbFc0NlFfQm9uWGttUWhocXVzOFVB?oc=5｜擷取日 2026-11-27"
-    },
-    {
-      "key": "url:https://news.google.com/rss/articles/CBMigwFBVV95cUxQVllCT0ZfdWpKZXF6bnR5SmxnQ1FWYzZGMjdLS0NydGxmeXhtYlljWkNxOUtXX1FuSFJGTXRVc1Q1SHl6WlR3ZTNJVWV3ZGMtemlhQmRhOTZpZWFKMUtCWXlCNHdRdU9EbkRTaTlQaU96SkN4VG02ZGNVSmx0ODZGaDktYw?oc=5",
-      "firstSeenAt": "2026-11-13",
-      "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "category": "品牌新品",
-      "importance": "normal",
-      "region": "全球",
-      "sourceName": "Mezha.net",
-      "sourceFeed": "Google News：新車與新品",
-      "title": "Honda UC3 electric scooter costs about $2,100 in Vietnam, but has no announced US launch - Mezha.net",
-      "titleZh": "",
-      "briefZh": "",
-      "summary": "Honda UC3 electric scooter costs about $2,100 in Vietnam, but has no announced US launch &nbsp;&nbsp; Mezha.net",
-      "articleUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVllCT0ZfdWpKZXF6bnR5SmxnQ1FWYzZGMjdLS0NydGxmeXhtYlljWkNxOUtXX1FuSFJGTXRVc1Q1SHl6WlR3ZTNJVWV3ZGMtemlhQmRhOTZpZWFKMUtCWXlCNHdRdU9EbkRTaTlQaU96SkN4VG02ZGNVSmx0ODZGaDktYw?oc=5",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageCredit": "原始報導縮圖",
-      "citation": "Mezha.net｜Thu, 12 Nov 2026 08:00:00 GMT｜Honda UC3 electric scooter costs about $2,100 in Vietnam, but has no announced US launch - Mezha.net｜https://news.google.com/rss/articles/CBMigwFBVV95cUxQVllCT0ZfdWpKZXF6bnR5SmxnQ1FWYzZGMjdLS0NydGxmeXhtYlljWkNxOUtXX1FuSFJGTXRVc1Q1SHl6WlR3ZTNJVWV3ZGMtemlhQmRhOTZpZWFKMUtCWXlCNHdRdU9EbkRTaTlQaU96SkN4VG02ZGNVSmx0ODZGaDktYw?oc=5｜擷取日 2026-12-02"
-    },
-    {
-      "key": "url:https://news.google.com/rss/articles/CBMisgFBVV95cUxOWjVOTkVvbzdqcF9CMFphaTVYNWd0ZFZGdU9tNzBpTTJpT1BsNVU1aC1kSms0YW1RbkxzSXBlMnBOWHpxZ1o5T2Zra1FwN2ZrbjFEZ0pKVUU1dG9YckZJbHNZV3hRRWx3UEt1WmRKczhmN1NJZ1hkLUQ5Wm03a3Axd0xLdThXd0k2NEpRR01DVUdCSlNPWjQ5NVVzalFJZGF5YXc4Mk14MkVINXJBWFM3TmdR?oc=5",
-      "firstSeenAt": "2026-12-01",
-      "publishedAt": "Mon, 30 Nov 2026 19:20:25 GMT",
-      "category": "產業趨勢",
-      "importance": "normal",
-      "region": "全球",
-      "sourceName": "ACKO Drive",
-      "sourceFeed": "Google News：供應鏈與市場",
-      "title": "Greaves Electric Mobility To Assess New Manufacturing Capacity For Ampere E-Scooters - ACKO Drive",
-      "titleZh": "",
-      "briefZh": "",
-      "summary": "Greaves Electric Mobility To Assess New Manufacturing Capacity For Ampere E-Scooters &nbsp;&nbsp; ACKO Drive",
-      "articleUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWjVOTkVvbzdqcF9CMFphaTVYNWd0ZFZGdU9tNzBpTTJpT1BsNVU1aC1kSms0YW1RbkxzSXBlMnBOWHpxZ1o5T2Zra1FwN2ZrbjFEZ0pKVUU1dG9YckZJbHNZV3hRRWx3UEt1WmRKczhmN1NJZ1hkLUQ5Wm03a3Axd0xLdThXd0k2NEpRR01DVUdCSlNPWjQ5NVVzalFJZGF5YXc4Mk14MkVINXJBWFM3TmdR?oc=5",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageCredit": "原始報導縮圖",
-      "citation": "ACKO Drive｜Mon, 30 Nov 2026 19:20:25 GMT｜Greaves Electric Mobility To Assess New Manufacturing Capacity For Ampere E-Scooters - ACKO Drive｜https://news.google.com/rss/articles/CBMisgFBVV95cUxOWjVOTkVvbzdqcF9CMFphaTVYNWd0ZFZGdU9tNzBpTTJpT1BsNVU1aC1kSms0YW1RbkxzSXBlMnBOWHpxZ1o5T2Zra1FwN2ZrbjFEZ0pKVUU1dG9YckZJbHNZV3hRRWx3UEt1WmRKczhmN1NJZ1hkLUQ5Wm03a3Axd0xLdThXd0k2NEpRR01DVUdCSlNPWjQ5NVVzalFJZGF5YXc4Mk14MkVINXJBWFM3TmdR?oc=5｜擷取日 2026-12-02"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMiW0FVX3lxTE80cl9oYS1GZURpWlFjbDVnQ2ZIaXRETXFGaS1zT0RvTDZzTllJT3Z2cWpYSzJmekdjRnFVdm5RODR5MFJCcThnaElQWFZJNERhX2dWU3VvYV80dzQ?oc=5",
@@ -6496,7 +6532,7 @@
       "articleUrl": "https://electrek.co/2026/11/09/electric-dirt-bikes-keep-getting-called-e-bikes-the-bicycle-industry-wants-that-to-stop/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/02/yozma-in10-pro-e-moto-header.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Mon, 09 Nov 2026 12:54:00 +0000｜Electric dirt bikes keep getting called e-bikes. The bicycle industry wants that to stop｜https://electrek.co/2026/11/09/electric-dirt-bikes-keep-getting-called-e-bikes-the-bicycle-industry-wants-that-to-stop/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Mon, 09 Nov 2026 12:54:00 +0000｜Electric dirt bikes keep getting called e-bikes. The bicycle industry wants that to stop｜https://electrek.co/2026/11/09/electric-dirt-bikes-keep-getting-called-e-bikes-the-bicycle-industry-wants-that-to-stop/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdmRETmFQY3ZsSGw0akl6cGpMWG5MeENvcFJlZTBRRTdWUHdjXy1JcDMxSElrd1gyTUxZTnhRRXRfaGtHUmdnSDY5SWhRdDl3ZHZpMXJKZDNsdHVYZWpwTWJnQXBaZS1jSHZnbUlJTDFuZU5ZcFZzSkU5VDNjSXZGemdycDRrcmhNeEdsSnhoN1hRaEs5S1YyRkVqMFF5VjV4QWQydW9uQ0RVQ2NrcFNVNkRES1pSLVcxQW1YWXNfSXo2TUhScmhVVFdjMTI5N0VYb0RZUGU3OFVpSHZOMUE?oc=5",
@@ -6640,7 +6676,7 @@
       "articleUrl": "https://electrek.co/2026/10/29/someone-ran-rivians-pedal-by-wire-e-bike-out-of-battery-and-things-got-weird/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/10/also-ebike-low-battery-head.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Fri, 30 Oct 2026 06:51:21 +0000｜Someone ran Rivian’s pedal-by-wire e-bike out of battery and things got weird｜https://electrek.co/2026/10/29/someone-ran-rivians-pedal-by-wire-e-bike-out-of-battery-and-things-got-weird/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Fri, 30 Oct 2026 06:51:21 +0000｜Someone ran Rivian’s pedal-by-wire e-bike out of battery and things got weird｜https://electrek.co/2026/10/29/someone-ran-rivians-pedal-by-wire-e-bike-out-of-battery-and-things-got-weird/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://electrek.co/2026/10/29/new-trek-e-bike-is-first-to-get-boschs-new-motor-with-a-major-power-upgrade/",
@@ -6658,7 +6694,7 @@
       "articleUrl": "https://electrek.co/2026/10/29/new-trek-e-bike-is-first-to-get-boschs-new-motor-with-a-major-power-upgrade/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/10/trek-marlin-emtb-header.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Thu, 29 Oct 2026 12:00:00 +0000｜New Trek e-bike is first to get Bosch’s new motor with a major power upgrade｜https://electrek.co/2026/10/29/new-trek-e-bike-is-first-to-get-boschs-new-motor-with-a-major-power-upgrade/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Thu, 29 Oct 2026 12:00:00 +0000｜New Trek e-bike is first to get Bosch’s new motor with a major power upgrade｜https://electrek.co/2026/10/29/new-trek-e-bike-is-first-to-get-boschs-new-motor-with-a-major-power-upgrade/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://electrek.co/2026/10/28/boschs-popular-e-bike-motor-just-got-upgraded-with-more-power-and-less-weight/",
@@ -6676,7 +6712,7 @@
       "articleUrl": "https://electrek.co/2026/10/28/boschs-popular-e-bike-motor-just-got-upgraded-with-more-power-and-less-weight/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/10/bosch-active-line-e-bike-header.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Wed, 28 Oct 2026 07:32:46 +0000｜Bosch’s popular e-bike motor just got upgraded with more power and less weight｜https://electrek.co/2026/10/28/boschs-popular-e-bike-motor-just-got-upgraded-with-more-power-and-less-weight/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Wed, 28 Oct 2026 07:32:46 +0000｜Bosch’s popular e-bike motor just got upgraded with more power and less weight｜https://electrek.co/2026/10/28/boschs-popular-e-bike-motor-just-got-upgraded-with-more-power-and-less-weight/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMitwFBVV95cUxQNzEwRGJIenpLYk9tdWxzS3A4c24zRU1yNFdTWkdOWTNraGRSY3BHRGdvNlRvak9jNGxwZ21Ha1ljdnc5U3lvMzhCUFU0bmVxT2Y0ZmVSMEJMNjg1bmRCRHVwa3hwTXo2b1FSRG45WUNQa1I2aEZjSENQTUUxMmM5bWQ1RmpqQ3huQks5SGIwUEhzNXlIMEFZN0QwMXd3UVVWZm04dDVjVl8xRmVsWFE0dHRpblFFQ2M?oc=5",
@@ -6730,7 +6766,7 @@
       "articleUrl": "https://electrek.co/2026/10/19/why-this-major-e-bike-brand-just-started-selling-battery-less-electric-bikes/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/06/monarc-marker-header.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Mon, 19 Oct 2026 13:57:15 +0000｜Why this major e-bike brand just started selling battery-less electric bikes｜https://electrek.co/2026/10/19/why-this-major-e-bike-brand-just-started-selling-battery-less-electric-bikes/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Mon, 19 Oct 2026 13:57:15 +0000｜Why this major e-bike brand just started selling battery-less electric bikes｜https://electrek.co/2026/10/19/why-this-major-e-bike-brand-just-started-selling-battery-less-electric-bikes/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMilAJBVV95cUxNVlRrRHdfLXZoeHgyZGpzVDhEZmltb0daQjg1b0RHV0prNEVmMUJzdEVBSlV5bm5ZX255VHc0SHRhODdWb1lDaHlBUWdrZnNQN000MWZsWk9ienBjbTJnRGxRZ05aUGRSVkpVTldpQ1FNZEFKenVOcFZWUENXbDNOaDQ1U1F5LTFWcVM5MnVfeHNScUk5enlBQTNXcGY2elRrZnhJb3NUVFA4M2lGTlRIaWQtc2hYT2swZ3VtNFJ4VEo2a2owZTItR1MzSnk4S0JGZUF6WjJMWlBYWDc1a0V4c1I0bkNLNTc3VXotUzRnbVlkWjUzb2VFM2N6VDVDT1VYQmZmWDV1dGtBYzhXYWx4aTVGdEo?oc=5",
@@ -6766,7 +6802,7 @@
       "articleUrl": "https://electrek.co/2026/10/16/this-cool-accessory-turns-your-bike-electric-in-just-three-seconds/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/10/spiny2-ebike-kit-friction-drive-lead-1.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Fri, 16 Oct 2026 13:58:10 +0000｜This cool accessory turns your bike electric in just three seconds｜https://electrek.co/2026/10/16/this-cool-accessory-turns-your-bike-electric-in-just-three-seconds/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Fri, 16 Oct 2026 13:58:10 +0000｜This cool accessory turns your bike electric in just three seconds｜https://electrek.co/2026/10/16/this-cool-accessory-turns-your-bike-electric-in-just-three-seconds/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://bikerumor.com/2027-scott-e-ville-full-suspension-city-commuter-ebike/",
@@ -6874,7 +6910,7 @@
       "articleUrl": "https://electrek.co/2026/10/07/this-e-bike-fits-seven-riders-and-thats-not-even-the-craziest-thing-about-it/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/10/sixthreezerohead-1.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Wed, 07 Oct 2026 15:26:54 +0000｜This e-bike fits seven riders, and that’s not even the craziest thing about it｜https://electrek.co/2026/10/07/this-e-bike-fits-seven-riders-and-thats-not-even-the-craziest-thing-about-it/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Wed, 07 Oct 2026 15:26:54 +0000｜This e-bike fits seven riders, and that’s not even the craziest thing about it｜https://electrek.co/2026/10/07/this-e-bike-fits-seven-riders-and-thats-not-even-the-craziest-thing-about-it/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMixgFBVV95cUxOLXNhSEFvWkVPVVBSU0xOVU5NT0dTN0dWbXlUS0tIbkJHS2NEODMxUm0wWE1mV0d2eGxfVjBTMzk2S0N4RXMyZjJIU1hnZFh5dGo5Znowem04TTR1V3VmVnhseHdqVldfb1o3Y2p0dThEdXRIaGVVRUliSGRWLUgxVC1MWFpXbFpaa2djVnludTRseWVnTV92YXItX3NpNEFUcmdROFBlczdEa3g2VjU5bjJnZlBibzB5eFVwa0FoVVpCeXBvTFE?oc=5",
@@ -6910,7 +6946,7 @@
       "articleUrl": "https://electrek.co/2026/10/06/this-funky-solar-electric-scooter-could-handle-your-commute-without-ever-plugging-in/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/10/lightfoot-solar-scooter-head.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Tue, 06 Oct 2026 13:11:43 +0000｜This funky solar electric scooter could handle your commute without ever plugging in｜https://electrek.co/2026/10/06/this-funky-solar-electric-scooter-could-handle-your-commute-without-ever-plugging-in/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Tue, 06 Oct 2026 13:11:43 +0000｜This funky solar electric scooter could handle your commute without ever plugging in｜https://electrek.co/2026/10/06/this-funky-solar-electric-scooter-could-handle-your-commute-without-ever-plugging-in/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://electrek.co/2026/10/02/ride1up-just-launched-a-28-mph-german-mid-drive-e-bike-for-an-insanely-low-1295/",
@@ -6928,7 +6964,7 @@
       "articleUrl": "https://electrek.co/2026/10/02/ride1up-just-launched-a-28-mph-german-mid-drive-e-bike-for-an-insanely-low-1295/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2023/09/ride1up-prodigy-v2-header.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Fri, 02 Oct 2026 11:16:00 +0000｜Ride1Up just launched a 28 MPH German mid-drive e-bike for an insanely low $1,295｜https://electrek.co/2026/10/02/ride1up-just-launched-a-28-mph-german-mid-drive-e-bike-for-an-insanely-low-1295/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Fri, 02 Oct 2026 11:16:00 +0000｜Ride1Up just launched a 28 MPH German mid-drive e-bike for an insanely low $1,295｜https://electrek.co/2026/10/02/ride1up-just-launched-a-28-mph-german-mid-drive-e-bike-for-an-insanely-low-1295/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMi7AFBVV95cUxNd0pFRVcxZW5fSGlrZjVNVzBmNE1mc2ZibnFnZlYzZERjTjF3LWh2SnJrLUFZQmhkTHFqdUdwaTZuRG9qZUFUSUVSUlR5VjZlc1Nxc2Z4RWhvNFRjbnhFQ05KRTJ6SllQU2xwWFlEVnpSQkMzcWx4bHIzQXNmTlZhWWx3dFZKbHZ0YmZzV1VoU3B1SzhvRnRuUHMycGhqWVcxSGxtdDR6ZE1TcC1Ed1FSWGlmYnhMQkxmX2lLeEVxeVZJTUI1RWotMnoyNDBvVmFtWUt5TjUxaF9HR3JhQURCQnNGNkdLRE5EWkl6WQ?oc=5",
@@ -6964,7 +7000,7 @@
       "articleUrl": "https://electrek.co/2026/09/29/we-dont-need-more-e-bike-laws-this-11-year-olds-ticket-shows-why/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2023/07/sur-ron-header-police.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Tue, 29 Sep 2026 19:16:24 +0000｜We don’t need more e-bike laws. This 11-year-old’s ticket shows why｜https://electrek.co/2026/09/29/we-dont-need-more-e-bike-laws-this-11-year-olds-ticket-shows-why/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Tue, 29 Sep 2026 19:16:24 +0000｜We don’t need more e-bike laws. This 11-year-old’s ticket shows why｜https://electrek.co/2026/09/29/we-dont-need-more-e-bike-laws-this-11-year-olds-ticket-shows-why/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNG1PdHpkeUtOa0FfbkNDSzFGYVQ2cTJQa0Q2enpUcUhjc2VKR1BaYVl5UktpZmZCRThRTFI3UlhHaktSZlItN1FnQzZkdjBBS2xKWXZwWkYzcFpmUF9xa2QwTmJid3FrNTZXdkZadmhHMDJwTnV2VGZmNUJnMHdiNkVXVnJfSnUwQzhob1B1V1RiMjc2Z2RtUU1rT0Y1VmxPODNQNk4wRTZOdk5Xc0RKUW5ZeHJfZWNpVnBVQ3dWeWdwUmVMOUZCU0RfdXIxV2V5aWcxTmJkbzRMZw?oc=5",
@@ -7129,40 +7165,76 @@
       "citation": "Наша Ніва｜Sat, 05 Sep 2026 18:18:15 GMT｜Man hospitalized after electric scooter battery explosion - Наша Ніва｜https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QUHlkdkxtdkFtX3VXcHR4bC1JQkRJbmJ2amREclV1c2NDc0IxQkV4a0hTYzRPUzZLZFNRajZoajc1ekZqV3dEdmhFSdIBS0FVX3lxTE1QUHlkdkxtdkFtX3VXcHR4bC1JQkRJbmJ2amREclV1c2NDc0IxQkV4a0hTYzRPUzZLZFNRajZoajc1ekZqV3dEdmhFSQ?oc=5｜擷取日 2026-09-19"
     },
     {
-      "key": "url:https://news.google.com/rss/articles/CBMifEFVX3lxTE9fdzFnTFhzOWtpYzI1dnV0M01xcTM2bXBSOGJjSmFJY2p2UjJrWERnS1ZseFl4YUZ1a1laMTFlTklYN2VKMVl0a25STlBvU3Vibm1ZTVEwbEZmaDVBZVR5WXBzTk5lNEkxemhWRlFDX21MUU9nWEFDNjJhMWI?oc=5",
-      "firstSeenAt": "2026-09-08",
-      "publishedAt": "Fri, 04 Sep 2026 07:00:00 GMT",
-      "category": "技術元件",
+      "key": "url:https://news.google.com/rss/articles/CBMixAFBVV95cUxQbktnY194WGJ4WkJQUEZkcklNX2o3bzZEZmlZZGtVUXJLQTljQm5FLVJRd2dCRHNmbGVQcjNGMTVVZUdjTnhhSHRPcmZ0LTNocmNMbmZBOFNTbFBNeE5mZE9KN1hYZzR2VExHQTF6bXFKUDdTMXZnZk1ZcVdTWVU4ZzZnZ3czNW9KVy1uN05GV1BZYzZjb280VEl0bDB4NkkxUDlRWTZfWGgzOWVLakJjaUFkcXBiQlp6aFBSdnFBdll3UEpG?oc=5",
+      "firstSeenAt": "2026-12-01",
+      "publishedAt": "Tue, 01 Dec 2026 11:30:00 GMT",
+      "category": "產業趨勢",
       "importance": "normal",
       "region": "全球",
-      "sourceName": "The Journal",
-      "sourceFeed": "Google News：電池、馬達與控制",
-      "title": "'Like hot lava': Family suffers devastating house fire 'caused by e-scooter battery pack' - The Journal",
+      "sourceName": "PR Newswire",
+      "sourceFeed": "Google News：供應鏈與市場",
+      "title": "Electric Scooter Market worth $12.47 billion by 2035 | MarketsandMarkets™ - PR Newswire",
       "titleZh": "",
       "briefZh": "",
-      "summary": "'Like hot lava': Family suffers devastating house fire 'caused by e-scooter battery pack' &nbsp;&nbsp; The Journal",
-      "articleUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fdzFnTFhzOWtpYzI1dnV0M01xcTM2bXBSOGJjSmFJY2p2UjJrWERnS1ZseFl4YUZ1a1laMTFlTklYN2VKMVl0a25STlBvU3Vibm1ZTVEwbEZmaDVBZVR5WXBzTk5lNEkxemhWRlFDX21MUU9nWEFDNjJhMWI?oc=5",
+      "summary": "Electric Scooter Market worth $12.47 billion by 2035 | MarketsandMarkets™ &nbsp;&nbsp; PR Newswire",
+      "articleUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbktnY194WGJ4WkJQUEZkcklNX2o3bzZEZmlZZGtVUXJLQTljQm5FLVJRd2dCRHNmbGVQcjNGMTVVZUdjTnhhSHRPcmZ0LTNocmNMbmZBOFNTbFBNeE5mZE9KN1hYZzR2VExHQTF6bXFKUDdTMXZnZk1ZcVdTWVU4ZzZnZ3czNW9KVy1uN05GV1BZYzZjb280VEl0bDB4NkkxUDlRWTZfWGgzOWVLakJjaUFkcXBiQlp6aFBSdnFBdll3UEpG?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "The Journal｜Fri, 04 Sep 2026 07:00:00 GMT｜'Like hot lava': Family suffers devastating house fire 'caused by e-scooter battery pack' - The Journal｜https://news.google.com/rss/articles/CBMifEFVX3lxTE9fdzFnTFhzOWtpYzI1dnV0M01xcTM2bXBSOGJjSmFJY2p2UjJrWERnS1ZseFl4YUZ1a1laMTFlTklYN2VKMVl0a25STlBvU3Vibm1ZTVEwbEZmaDVBZVR5WXBzTk5lNEkxemhWRlFDX21MUU9nWEFDNjJhMWI?oc=5｜擷取日 2026-09-30"
+      "citation": "PR Newswire｜Tue, 01 Dec 2026 11:30:00 GMT｜Electric Scooter Market worth $12.47 billion by 2035 | MarketsandMarkets™ - PR Newswire｜https://news.google.com/rss/articles/CBMixAFBVV95cUxQbktnY194WGJ4WkJQUEZkcklNX2o3bzZEZmlZZGtVUXJLQTljQm5FLVJRd2dCRHNmbGVQcjNGMTVVZUdjTnhhSHRPcmZ0LTNocmNMbmZBOFNTbFBNeE5mZE9KN1hYZzR2VExHQTF6bXFKUDdTMXZnZk1ZcVdTWVU4ZzZnZ3czNW9KVy1uN05GV1BZYzZjb280VEl0bDB4NkkxUDlRWTZfWGgzOWVLakJjaUFkcXBiQlp6aFBSdnFBdll3UEpG?oc=5｜擷取日 2026-12-03"
     },
     {
-      "key": "url:https://news.google.com/rss/articles/CBMilgFBVV95cUxQT01tZUwxYmxsd1hXaEREX2pUbmFVTmdyNTlWckQtZnd0SzhIWVRCLVBobmJaWmVFSlJheVQydnJPUkdSYzNCc1dZR1NFVm9qZS1MN2s2MXhGNnFEYW5XUVY1R3czWjVIRXZYbGZUWGJMcnVHT2hkQ0pGelFJdXg2Si1UaXhncW9hMy1HcG41cWtaY3dKR0E?oc=5",
-      "firstSeenAt": "2026-11-16",
-      "publishedAt": "Sun, 15 Nov 2026 09:55:24 GMT",
-      "category": "法規更新",
-      "importance": "high",
+      "key": "url:https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT3hTUEU0NV9nYmVsRjk4SEd3X0s4TGhjVWJZV245ektDYlBBa1VabTlvTjAxaW42ZUdJdzJDN25xdEs0SzNVZ29YanBKQnZoUnU4QkR1czluV09uWmRlTjBtMU5RNGd1RXozSkUwckNQRHZRTHFLYzkyUzBRUXdTWWItN0NBZkJiUnV6TXZLeXdKa3pKMVFTeEZMWGMyOEtFb09CTXBibV9JT1NtVjlRRFZkQXhISWVobHY0OXk4ZTFVbFc0NlFfQm9uWGttUWhocXVzOFVB?oc=5",
+      "firstSeenAt": "2026-11-26",
+      "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "category": "品牌新品",
+      "importance": "normal",
       "region": "全球",
-      "sourceName": "The Droitwich Standard",
-      "sourceFeed": "Google News：法規與補助",
-      "title": "Dangerously ridden e-scooter seized on Droitwich's A38 - The Droitwich Standard",
+      "sourceName": "Speaks Media",
+      "sourceFeed": "Google News：新車與新品",
+      "title": "Tension may increase between Ola and Ather! VinFast is going to launch electric scooters and bikes in India - Speaks Media",
       "titleZh": "",
       "briefZh": "",
-      "summary": "Dangerously ridden e-scooter seized on Droitwich's A38 &nbsp;&nbsp; The Droitwich Standard",
-      "articleUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT01tZUwxYmxsd1hXaEREX2pUbmFVTmdyNTlWckQtZnd0SzhIWVRCLVBobmJaWmVFSlJheVQydnJPUkdSYzNCc1dZR1NFVm9qZS1MN2s2MXhGNnFEYW5XUVY1R3czWjVIRXZYbGZUWGJMcnVHT2hkQ0pGelFJdXg2Si1UaXhncW9hMy1HcG41cWtaY3dKR0E?oc=5",
+      "summary": "Tension may increase between Ola and Ather! VinFast is going to launch electric scooters and bikes in India &nbsp;&nbsp; Speaks Media",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT3hTUEU0NV9nYmVsRjk4SEd3X0s4TGhjVWJZV245ektDYlBBa1VabTlvTjAxaW42ZUdJdzJDN25xdEs0SzNVZ29YanBKQnZoUnU4QkR1czluV09uWmRlTjBtMU5RNGd1RXozSkUwckNQRHZRTHFLYzkyUzBRUXdTWWItN0NBZkJiUnV6TXZLeXdKa3pKMVFTeEZMWGMyOEtFb09CTXBibV9JT1NtVjlRRFZkQXhISWVobHY0OXk4ZTFVbFc0NlFfQm9uWGttUWhocXVzOFVB?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "The Droitwich Standard｜Sun, 15 Nov 2026 09:55:24 GMT｜Dangerously ridden e-scooter seized on Droitwich's A38 - The Droitwich Standard｜https://news.google.com/rss/articles/CBMilgFBVV95cUxQT01tZUwxYmxsd1hXaEREX2pUbmFVTmdyNTlWckQtZnd0SzhIWVRCLVBobmJaWmVFSlJheVQydnJPUkdSYzNCc1dZR1NFVm9qZS1MN2s2MXhGNnFEYW5XUVY1R3czWjVIRXZYbGZUWGJMcnVHT2hkQ0pGelFJdXg2Si1UaXhncW9hMy1HcG41cWtaY3dKR0E?oc=5｜擷取日 2026-11-16"
+      "citation": "Speaks Media｜Thu, 12 Nov 2026 08:00:00 GMT｜Tension may increase between Ola and Ather! VinFast is going to launch electric scooters and bikes in India - Speaks Media｜https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT3hTUEU0NV9nYmVsRjk4SEd3X0s4TGhjVWJZV245ektDYlBBa1VabTlvTjAxaW42ZUdJdzJDN25xdEs0SzNVZ29YanBKQnZoUnU4QkR1czluV09uWmRlTjBtMU5RNGd1RXozSkUwckNQRHZRTHFLYzkyUzBRUXdTWWItN0NBZkJiUnV6TXZLeXdKa3pKMVFTeEZMWGMyOEtFb09CTXBibV9JT1NtVjlRRFZkQXhISWVobHY0OXk4ZTFVbFc0NlFfQm9uWGttUWhocXVzOFVB?oc=5｜擷取日 2026-11-27"
+    },
+    {
+      "key": "url:https://news.google.com/rss/articles/CBMigwFBVV95cUxQVllCT0ZfdWpKZXF6bnR5SmxnQ1FWYzZGMjdLS0NydGxmeXhtYlljWkNxOUtXX1FuSFJGTXRVc1Q1SHl6WlR3ZTNJVWV3ZGMtemlhQmRhOTZpZWFKMUtCWXlCNHdRdU9EbkRTaTlQaU96SkN4VG02ZGNVSmx0ODZGaDktYw?oc=5",
+      "firstSeenAt": "2026-11-13",
+      "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "category": "品牌新品",
+      "importance": "normal",
+      "region": "全球",
+      "sourceName": "Mezha.net",
+      "sourceFeed": "Google News：新車與新品",
+      "title": "Honda UC3 electric scooter costs about $2,100 in Vietnam, but has no announced US launch - Mezha.net",
+      "titleZh": "",
+      "briefZh": "",
+      "summary": "Honda UC3 electric scooter costs about $2,100 in Vietnam, but has no announced US launch &nbsp;&nbsp; Mezha.net",
+      "articleUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVllCT0ZfdWpKZXF6bnR5SmxnQ1FWYzZGMjdLS0NydGxmeXhtYlljWkNxOUtXX1FuSFJGTXRVc1Q1SHl6WlR3ZTNJVWV3ZGMtemlhQmRhOTZpZWFKMUtCWXlCNHdRdU9EbkRTaTlQaU96SkN4VG02ZGNVSmx0ODZGaDktYw?oc=5",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageCredit": "原始報導縮圖",
+      "citation": "Mezha.net｜Thu, 12 Nov 2026 08:00:00 GMT｜Honda UC3 electric scooter costs about $2,100 in Vietnam, but has no announced US launch - Mezha.net｜https://news.google.com/rss/articles/CBMigwFBVV95cUxQVllCT0ZfdWpKZXF6bnR5SmxnQ1FWYzZGMjdLS0NydGxmeXhtYlljWkNxOUtXX1FuSFJGTXRVc1Q1SHl6WlR3ZTNJVWV3ZGMtemlhQmRhOTZpZWFKMUtCWXlCNHdRdU9EbkRTaTlQaU96SkN4VG02ZGNVSmx0ODZGaDktYw?oc=5｜擷取日 2026-12-02"
+    },
+    {
+      "key": "url:https://news.google.com/rss/articles/CBMisgFBVV95cUxOWjVOTkVvbzdqcF9CMFphaTVYNWd0ZFZGdU9tNzBpTTJpT1BsNVU1aC1kSms0YW1RbkxzSXBlMnBOWHpxZ1o5T2Zra1FwN2ZrbjFEZ0pKVUU1dG9YckZJbHNZV3hRRWx3UEt1WmRKczhmN1NJZ1hkLUQ5Wm03a3Axd0xLdThXd0k2NEpRR01DVUdCSlNPWjQ5NVVzalFJZGF5YXc4Mk14MkVINXJBWFM3TmdR?oc=5",
+      "firstSeenAt": "2026-12-01",
+      "publishedAt": "Mon, 30 Nov 2026 19:20:25 GMT",
+      "category": "產業趨勢",
+      "importance": "normal",
+      "region": "全球",
+      "sourceName": "ACKO Drive",
+      "sourceFeed": "Google News：供應鏈與市場",
+      "title": "Greaves Electric Mobility To Assess New Manufacturing Capacity For Ampere E-Scooters - ACKO Drive",
+      "titleZh": "",
+      "briefZh": "",
+      "summary": "Greaves Electric Mobility To Assess New Manufacturing Capacity For Ampere E-Scooters &nbsp;&nbsp; ACKO Drive",
+      "articleUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWjVOTkVvbzdqcF9CMFphaTVYNWd0ZFZGdU9tNzBpTTJpT1BsNVU1aC1kSms0YW1RbkxzSXBlMnBOWHpxZ1o5T2Zra1FwN2ZrbjFEZ0pKVUU1dG9YckZJbHNZV3hRRWx3UEt1WmRKczhmN1NJZ1hkLUQ5Wm03a3Axd0xLdThXd0k2NEpRR01DVUdCSlNPWjQ5NVVzalFJZGF5YXc4Mk14MkVINXJBWFM3TmdR?oc=5",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageCredit": "原始報導縮圖",
+      "citation": "ACKO Drive｜Mon, 30 Nov 2026 19:20:25 GMT｜Greaves Electric Mobility To Assess New Manufacturing Capacity For Ampere E-Scooters - ACKO Drive｜https://news.google.com/rss/articles/CBMisgFBVV95cUxOWjVOTkVvbzdqcF9CMFphaTVYNWd0ZFZGdU9tNzBpTTJpT1BsNVU1aC1kSms0YW1RbkxzSXBlMnBOWHpxZ1o5T2Zra1FwN2ZrbjFEZ0pKVUU1dG9YckZJbHNZV3hRRWx3UEt1WmRKczhmN1NJZ1hkLUQ5Wm03a3Axd0xLdThXd0k2NEpRR01DVUdCSlNPWjQ5NVVzalFJZGF5YXc4Mk14MkVINXJBWFM3TmdR?oc=5｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMiREFVX3lxTE0yQ1dvbDgwa0Q4RURjMElzWnljbmwyTW1MQm94bHFiRFM5N2NNR0tZb1NYLUlXSHgzSjZZRWtXTDI2Wnox0gFCQVVfeXFMTjdWZXN0eUlpdW92akc2U0ZiMFV6SHNia1hqdm1wcC1hV3AxVkNMaEhfc3RKeEFSNmsxb1NNTW5iY2pn?oc=5",
@@ -7183,24 +7255,6 @@
       "citation": "VOI.ID｜Wed, 11 Nov 2026 01:35:00 GMT｜Yamaha NMAX E Officially Introduced as a Global Electric Scooter - VOI.ID｜https://news.google.com/rss/articles/CBMiREFVX3lxTE0yQ1dvbDgwa0Q4RURjMElzWnljbmwyTW1MQm94bHFiRFM5N2NNR0tZb1NYLUlXSHgzSjZZRWtXTDI2Wnox0gFCQVVfeXFMTjdWZXN0eUlpdW92akc2U0ZiMFV6SHNia1hqdm1wcC1hV3AxVkNMaEhfc3RKeEFSNmsxb1NNTW5iY2pn?oc=5｜擷取日 2026-11-22"
     },
     {
-      "key": "url:https://electrek.co/2026/11/14/i-finally-got-a-usb-c-charging-e-bike-and-it-costs-75-less-than-rivians-bike/",
-      "firstSeenAt": "2026-11-15",
-      "publishedAt": "Sat, 14 Nov 2026 13:02:00 +0000",
-      "category": "法規更新",
-      "importance": "high",
-      "region": "全球",
-      "sourceName": "Electrek e-bikes",
-      "sourceFeed": "Electrek e-bikes",
-      "title": "I finally got a USB-C charging e-bike, and it costs 75% less than Rivian’s bike",
-      "titleZh": "",
-      "briefZh": "",
-      "summary": "I’ve been waiting years for electric bikes to finally embrace USB-C charging. We’ve already standardized much of our lives around the convenient little connector, from phones and laptops to tablets and countless other gadgets. But for some reason, electric bikes have largely missed the memo. Now, though, I’m finally riding an e-bike that charges with USB-C, and the best part is that it doesn’t cost an arm and a leg. more…",
-      "articleUrl": "https://electrek.co/2026/11/14/i-finally-got-a-usb-c-charging-e-bike-and-it-costs-75-less-than-rivians-bike/",
-      "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/05/engwe-zip-foldig-bike-head.jpg?quality=82&strip=all&w=1600",
-      "imageCredit": "",
-      "citation": "Electrek e-bikes｜Sat, 14 Nov 2026 13:02:00 +0000｜I finally got a USB-C charging e-bike, and it costs 75% less than Rivian’s bike｜https://electrek.co/2026/11/14/i-finally-got-a-usb-c-charging-e-bike-and-it-costs-75-less-than-rivians-bike/｜擷取日 2026-11-25"
-    },
-    {
       "key": "url:https://electrek.co/2026/11/07/yamahas-new-electric-scooter-takes-aim-at-europes-125cc-commuters/",
       "firstSeenAt": "2026-11-08",
       "publishedAt": "Sat, 07 Nov 2026 12:30:10 +0000",
@@ -7216,7 +7270,7 @@
       "articleUrl": "https://electrek.co/2026/11/07/yamahas-new-electric-scooter-takes-aim-at-europes-125cc-commuters/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/11/XENTER-E-yamaha-electric-scooter-charging-header.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek electric scooters｜Sat, 07 Nov 2026 12:30:10 +0000｜Yamaha’s new electric scooter takes aim at Europe’s 125cc commuters｜https://electrek.co/2026/11/07/yamahas-new-electric-scooter-takes-aim-at-europes-125cc-commuters/｜擷取日 2026-12-02"
+      "citation": "Electrek electric scooters｜Sat, 07 Nov 2026 12:30:10 +0000｜Yamaha’s new electric scooter takes aim at Europe’s 125cc commuters｜https://electrek.co/2026/11/07/yamahas-new-electric-scooter-takes-aim-at-europes-125cc-commuters/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZnU1cVBxVmZON0R5MXZsbFA1SC1IMnBFTURKX1IwMW1pTU0wbDFaMC1Edk4yQzJDUzZIbmtIMV83b1Z4X0RxcngwT21ESzI2NTRwSGl1U1RhdGFoTXVIY3Bad3hON0lWa3BQV2swVVQ1Z1pDR2ZnX0RsWFRVaDZVWGJQc19rT1BpYU1XdmIyOE9XNTg4emhEajU5TFVJNzZWQzFCZUd2dk5QbWx2NEwxanJBbU85QlRTSHh5Mm1FZ2QyQXdLZE5UMmVSYk9Uelh4SzlOcUxTLVZzVnI0bHViOE1YZmw1U2FiUnlDNFZ6Ri16cUlC?oc=5",
@@ -8155,40 +8209,40 @@
       "citation": "Electrek e-bikes｜Sun, 06 Sep 2026 10:35:41 +0000｜The story of SONDORS’ new mystery e-bike just got even weirder with just two words｜https://electrek.co/2026/09/06/the-story-of-sondors-new-mystery-e-bike-just-got-even-weirder-with-just-two-words/｜擷取日 2026-11-24"
     },
     {
-      "key": "url:https://news.google.com/rss/articles/CBMilwFBVV95cUxNTHBRbm10T3FmS1FEdm14UlFFX213MW5ON2dQYm9nUGxPS2xpMUxPMXlmV1hiTUpscEtyTVgyRk9rOFFEMF9FN3lGMEpybjFNcFVjZWRSazNCRWtXNGxmQUtkd1dwdl9FX091bUs5eXFZVGgyVUlrbE5fS0xXbksxUkRmSWFuNjUyalRkYzVoZWR1THlJajh3?oc=5",
-      "firstSeenAt": "2026-09-21",
-      "publishedAt": "Fri, 04 Sep 2026 21:36:31 GMT",
-      "category": "品牌新品",
-      "importance": "normal",
+      "key": "url:https://news.google.com/rss/articles/CBMilgFBVV95cUxQT01tZUwxYmxsd1hXaEREX2pUbmFVTmdyNTlWckQtZnd0SzhIWVRCLVBobmJaWmVFSlJheVQydnJPUkdSYzNCc1dZR1NFVm9qZS1MN2s2MXhGNnFEYW5XUVY1R3czWjVIRXZYbGZUWGJMcnVHT2hkQ0pGelFJdXg2Si1UaXhncW9hMy1HcG41cWtaY3dKR0E?oc=5",
+      "firstSeenAt": "2026-11-16",
+      "publishedAt": "Sun, 15 Nov 2026 09:55:24 GMT",
+      "category": "法規更新",
+      "importance": "high",
       "region": "全球",
-      "sourceName": "xiaomitoday.com",
-      "sourceFeed": "Google News：新車與新品",
-      "title": "Razer x NIU Launch FQiX Special Edition Electric Scooter for Gamers - xiaomitoday.com",
+      "sourceName": "The Droitwich Standard",
+      "sourceFeed": "Google News：法規與補助",
+      "title": "Dangerously ridden e-scooter seized on Droitwich's A38 - The Droitwich Standard",
       "titleZh": "",
       "briefZh": "",
-      "summary": "Razer x NIU Launch FQiX Special Edition Electric Scooter for Gamers &nbsp;&nbsp; xiaomitoday.com",
-      "articleUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTHBRbm10T3FmS1FEdm14UlFFX213MW5ON2dQYm9nUGxPS2xpMUxPMXlmV1hiTUpscEtyTVgyRk9rOFFEMF9FN3lGMEpybjFNcFVjZWRSazNCRWtXNGxmQUtkd1dwdl9FX091bUs5eXFZVGgyVUlrbE5fS0xXbksxUkRmSWFuNjUyalRkYzVoZWR1THlJajh3?oc=5",
+      "summary": "Dangerously ridden e-scooter seized on Droitwich's A38 &nbsp;&nbsp; The Droitwich Standard",
+      "articleUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT01tZUwxYmxsd1hXaEREX2pUbmFVTmdyNTlWckQtZnd0SzhIWVRCLVBobmJaWmVFSlJheVQydnJPUkdSYzNCc1dZR1NFVm9qZS1MN2s2MXhGNnFEYW5XUVY1R3czWjVIRXZYbGZUWGJMcnVHT2hkQ0pGelFJdXg2Si1UaXhncW9hMy1HcG41cWtaY3dKR0E?oc=5",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
-      "citation": "xiaomitoday.com｜Fri, 04 Sep 2026 21:36:31 GMT｜Razer x NIU Launch FQiX Special Edition Electric Scooter for Gamers - xiaomitoday.com｜https://news.google.com/rss/articles/CBMilwFBVV95cUxNTHBRbm10T3FmS1FEdm14UlFFX213MW5ON2dQYm9nUGxPS2xpMUxPMXlmV1hiTUpscEtyTVgyRk9rOFFEMF9FN3lGMEpybjFNcFVjZWRSazNCRWtXNGxmQUtkd1dwdl9FX091bUs5eXFZVGgyVUlrbE5fS0xXbksxUkRmSWFuNjUyalRkYzVoZWR1THlJajh3?oc=5｜擷取日 2026-09-25"
+      "citation": "The Droitwich Standard｜Sun, 15 Nov 2026 09:55:24 GMT｜Dangerously ridden e-scooter seized on Droitwich's A38 - The Droitwich Standard｜https://news.google.com/rss/articles/CBMilgFBVV95cUxQT01tZUwxYmxsd1hXaEREX2pUbmFVTmdyNTlWckQtZnd0SzhIWVRCLVBobmJaWmVFSlJheVQydnJPUkdSYzNCc1dZR1NFVm9qZS1MN2s2MXhGNnFEYW5XUVY1R3czWjVIRXZYbGZUWGJMcnVHT2hkQ0pGelFJdXg2Si1UaXhncW9hMy1HcG41cWtaY3dKR0E?oc=5｜擷取日 2026-11-16"
     },
     {
-      "key": "url:https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaE5MbmdTeGlKZHgzOV9nazN1bVVaM3gyVFFQT0NRUkxZLW9hSEhleDNzem9vRXVvNTFvZ1k4RkFqWDF0UFRPNzZTQUZUUHJCblhnQWNKSUJhNlJzanpfbW56T01WMmh4WnZRV0dxLVBNZVltUTFkc2JfZFpFOF9EX1BTYjAtOUp6SnFBbVBHcE5Pek5PN2NpNU1WVkV1X1hlN1A5UFBObzY1VU1KaW0tc0ZEdGY0Xy1f0gHAAUFVX3lxTE1tem5HUDhZMmZfczFqNmFGVlBGOW9mYnVQUHRsRzBiX2d0bThha3Ewd25HWVN5eFBtbHpuamIyMW5RZWVkVXgzZ2tfbkxSbG1wMGdfVUotX2FnOWQzZlphaXRCcjUyMGRrbVRmZkt6ajVmbW9Ea0d0SDJuNWdKc1hTNmgyZUtkRnV4TUZkU196MmR4NXlYdWZqMGlncjdYbFJ0b2VsMEFreURnOFQtcDJFRFZleWM3MVB3TlppREM1WA?oc=5",
-      "firstSeenAt": "2026-09-10",
-      "publishedAt": "Fri, 04 Sep 2026 07:00:00 GMT",
-      "category": "品牌新品",
-      "importance": "normal",
+      "key": "url:https://electrek.co/2026/11/14/i-finally-got-a-usb-c-charging-e-bike-and-it-costs-75-less-than-rivians-bike/",
+      "firstSeenAt": "2026-11-15",
+      "publishedAt": "Sat, 14 Nov 2026 13:02:00 +0000",
+      "category": "法規更新",
+      "importance": "high",
       "region": "全球",
-      "sourceName": "autocarpro.in",
-      "sourceFeed": "Google News：新車與新品",
-      "title": "EMotorad Partners with Mercedes-Benz India to Launch AMG Petronas E-Bike Lineup - autocarpro.in",
+      "sourceName": "Electrek e-bikes",
+      "sourceFeed": "Electrek e-bikes",
+      "title": "I finally got a USB-C charging e-bike, and it costs 75% less than Rivian’s bike",
       "titleZh": "",
       "briefZh": "",
-      "summary": "EMotorad Partners with Mercedes-Benz India to Launch AMG Petronas E-Bike Lineup &nbsp;&nbsp; autocarpro.in",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaE5MbmdTeGlKZHgzOV9nazN1bVVaM3gyVFFQT0NRUkxZLW9hSEhleDNzem9vRXVvNTFvZ1k4RkFqWDF0UFRPNzZTQUZUUHJCblhnQWNKSUJhNlJzanpfbW56T01WMmh4WnZRV0dxLVBNZVltUTFkc2JfZFpFOF9EX1BTYjAtOUp6SnFBbVBHcE5Pek5PN2NpNU1WVkV1X1hlN1A5UFBObzY1VU1KaW0tc0ZEdGY0Xy1f0gHAAUFVX3lxTE1tem5HUDhZMmZfczFqNmFGVlBGOW9mYnVQUHRsRzBiX2d0bThha3Ewd25HWVN5eFBtbHpuamIyMW5RZWVkVXgzZ2tfbkxSbG1wMGdfVUotX2FnOWQzZlphaXRCcjUyMGRrbVRmZkt6ajVmbW9Ea0d0SDJuNWdKc1hTNmgyZUtkRnV4TUZkU196MmR4NXlYdWZqMGlncjdYbFJ0b2VsMEFreURnOFQtcDJFRFZleWM3MVB3TlppREM1WA?oc=5",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageCredit": "原始報導縮圖",
-      "citation": "autocarpro.in｜Fri, 04 Sep 2026 07:00:00 GMT｜EMotorad Partners with Mercedes-Benz India to Launch AMG Petronas E-Bike Lineup - autocarpro.in｜https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaE5MbmdTeGlKZHgzOV9nazN1bVVaM3gyVFFQT0NRUkxZLW9hSEhleDNzem9vRXVvNTFvZ1k4RkFqWDF0UFRPNzZTQUZUUHJCblhnQWNKSUJhNlJzanpfbW56T01WMmh4WnZRV0dxLVBNZVltUTFkc2JfZFpFOF9EX1BTYjAtOUp6SnFBbVBHcE5Pek5PN2NpNU1WVkV1X1hlN1A5UFBObzY1VU1KaW0tc0ZEdGY0Xy1f0gHAAUFVX3lxTE1tem5HUDhZMmZfczFqNmFGVlBGOW9mYnVQUHRsRzBiX2d0bThha3Ewd25HWVN5eFBtbHpuamIyMW5RZWVkVXgzZ2tfbkxSbG1wMGdfVUotX2FnOWQzZlphaXRCcjUyMGRrbVRmZkt6ajVmbW9Ea0d0SDJuNWdKc1hTNmgyZUtkRnV4TUZkU196MmR4NXlYdWZqMGlncjdYbFJ0b2VsMEFreURnOFQtcDJFRFZleWM3MVB3TlppREM1WA?oc=5｜擷取日 2026-09-25"
+      "summary": "I’ve been waiting years for electric bikes to finally embrace USB-C charging. We’ve already standardized much of our lives around the convenient little connector, from phones and laptops to tablets and countless other gadgets. But for some reason, electric bikes have largely missed the memo. Now, though, I’m finally riding an e-bike that charges with USB-C, and the best part is that it doesn’t cost an arm and a leg. more…",
+      "articleUrl": "https://electrek.co/2026/11/14/i-finally-got-a-usb-c-charging-e-bike-and-it-costs-75-less-than-rivians-bike/",
+      "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/05/engwe-zip-foldig-bike-head.jpg?quality=82&strip=all&w=1600",
+      "imageCredit": "",
+      "citation": "Electrek e-bikes｜Sat, 14 Nov 2026 13:02:00 +0000｜I finally got a USB-C charging e-bike, and it costs 75% less than Rivian’s bike｜https://electrek.co/2026/11/14/i-finally-got-a-usb-c-charging-e-bike-and-it-costs-75-less-than-rivians-bike/｜擷取日 2026-11-25"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMilgFBVV95cUxNYkdxS1I4a1NHREtHenRmdXdkNUVQVVZ3LURRREhxZTA5YTJpZjBKdHEycUhUSHJER0YwaGRQNDBNU3VlNmtjR1hqMC0weUFacFlOaUxYUDF2NDZTSzZNZUNKUjFaREtFd2E2NmRTVk5fV191M0NSeThNdDBzWGRETVVReVhiUGhvakhuNDRLR3A3SHAtTHc?oc=5",
@@ -9250,7 +9304,7 @@
       "articleUrl": "https://electrek.co/2026/11/23/the-e-bike-industry-has-a-horsepower-problem/",
       "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/08/heybike-titan-header-teens-e-bike-moped.jpg?quality=82&strip=all&w=1600",
       "imageCredit": "",
-      "citation": "Electrek e-bikes｜Tue, 24 Nov 2026 06:38:11 +0000｜The e-bike industry has a horsepower problem｜https://electrek.co/2026/11/23/the-e-bike-industry-has-a-horsepower-problem/｜擷取日 2026-12-02"
+      "citation": "Electrek e-bikes｜Tue, 24 Nov 2026 06:38:11 +0000｜The e-bike industry has a horsepower problem｜https://electrek.co/2026/11/23/the-e-bike-industry-has-a-horsepower-problem/｜擷取日 2026-12-03"
     },
     {
       "key": "url:https://news.google.com/rss/articles/CBMirgFBVV95cUxQeTNaOGRZUUFtM3ExQ2xTOTRqMmYzREdacThPV0g3OEEzenl2OVcyc3VOSno0WEkyckVsd1FRcFRxdDhCTlh3WUFrRXZ0TkZoLWtFYVp3djFuU2FLWXdDaHV0QWZXdHEtUFBMdkphdlNqNjd4ZlhGRmV4Q1dxWVdEWXlOakFWbmEtMC00UTI2ZUloRkljdUZYNDhwYkxxU3pxNGFVZ0Zvc2JjU2pVS2c?oc=5",
@@ -9269,60 +9323,6 @@
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageCredit": "原始報導縮圖",
       "citation": "Manufacturing Today India｜Tue, 24 Nov 2026 05:17:55 GMT｜VinFast targets 10 lakh annual capacity for Tamil Nadu e-scooter line - Manufacturing Today India｜https://news.google.com/rss/articles/CBMirgFBVV95cUxQeTNaOGRZUUFtM3ExQ2xTOTRqMmYzREdacThPV0g3OEEzenl2OVcyc3VOSno0WEkyckVsd1FRcFRxdDhCTlh3WUFrRXZ0TkZoLWtFYVp3djFuU2FLWXdDaHV0QWZXdHEtUFBMdkphdlNqNjd4ZlhGRmV4Q1dxWVdEWXlOakFWbmEtMC00UTI2ZUloRkljdUZYNDhwYkxxU3pxNGFVZ0Zvc2JjU2pVS2c?oc=5｜擷取日 2026-11-27"
-    },
-    {
-      "key": "url:https://news.google.com/rss/articles/CBMiogFBVV95cUxNcENFajgxb1FKS25IdkQyQUctZFRONmd2NFM0QmhIUGRHTFBURC1UYUc4ci1kbVJMaU9oMmk0WnE5M0cyei1JaElNR09JVW03OU0tVmZlZm5Ba1UtM1VGaFI1Z2hTWnVNSzFBZjJMcFFNUDlRTlJlNldBR05rVE5WMUZjYkxaU0tXZUxla3JpZ1oxdHdjZWd0VE1lUEpIeVdGbnc?oc=5",
-      "firstSeenAt": "2026-11-24",
-      "publishedAt": "Tue, 24 Nov 2026 00:30:51 GMT",
-      "category": "產業趨勢",
-      "importance": "normal",
-      "region": "全球",
-      "sourceName": "The Core",
-      "sourceFeed": "Google News：供應鏈與市場",
-      "title": "VinFast Bets On Electric Scooters To Crack India's Mass Market - The Core",
-      "titleZh": "",
-      "briefZh": "",
-      "summary": "VinFast Bets On Electric Scooters To Crack India's Mass Market &nbsp;&nbsp; The Core",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcENFajgxb1FKS25IdkQyQUctZFRONmd2NFM0QmhIUGRHTFBURC1UYUc4ci1kbVJMaU9oMmk0WnE5M0cyei1JaElNR09JVW03OU0tVmZlZm5Ba1UtM1VGaFI1Z2hTWnVNSzFBZjJMcFFNUDlRTlJlNldBR05rVE5WMUZjYkxaU0tXZUxla3JpZ1oxdHdjZWd0VE1lUEpIeVdGbnc?oc=5",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageCredit": "原始報導縮圖",
-      "citation": "The Core｜Tue, 24 Nov 2026 00:30:51 GMT｜VinFast Bets On Electric Scooters To Crack India's Mass Market - The Core｜https://news.google.com/rss/articles/CBMiogFBVV95cUxNcENFajgxb1FKS25IdkQyQUctZFRONmd2NFM0QmhIUGRHTFBURC1UYUc4ci1kbVJMaU9oMmk0WnE5M0cyei1JaElNR09JVW03OU0tVmZlZm5Ba1UtM1VGaFI1Z2hTWnVNSzFBZjJMcFFNUDlRTlJlNldBR05rVE5WMUZjYkxaU0tXZUxla3JpZ1oxdHdjZWd0VE1lUEpIeVdGbnc?oc=5｜擷取日 2026-11-30"
-    },
-    {
-      "key": "url:https://news.google.com/rss/articles/CBMilwFBVV95cUxPaS1PeDB6ME8wSVlRQlN3Y3hfZUlNREc2QnZUamp1VWtfTUVRaXJYUllIUGRSUldUaWpmRGtaTUdUN0VGWUs2ZHRmTC1BNVA5Zmw5M3dROEdrb1cxVmRLUWFaZHJ0bEZKOFB6bTdvSTJmcTZsY0RLaGxpQXRsT3o5VkZ1TzNNanh2UnNCdmZzbGdCTHgwMWZF?oc=5",
-      "firstSeenAt": "2026-11-24",
-      "publishedAt": "Mon, 23 Nov 2026 09:05:23 GMT",
-      "category": "產業趨勢",
-      "importance": "normal",
-      "region": "全球",
-      "sourceName": "openPR.com",
-      "sourceFeed": "Google News：供應鏈與市場",
-      "title": "Kids E-Scooter Market to Reach US$604.53 Million by 2033 | - openPR.com",
-      "titleZh": "",
-      "briefZh": "",
-      "summary": "Kids E-Scooter Market to Reach US$604.53 Million by 2033 | &nbsp;&nbsp; openPR.com",
-      "articleUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaS1PeDB6ME8wSVlRQlN3Y3hfZUlNREc2QnZUamp1VWtfTUVRaXJYUllIUGRSUldUaWpmRGtaTUdUN0VGWUs2ZHRmTC1BNVA5Zmw5M3dROEdrb1cxVmRLUWFaZHJ0bEZKOFB6bTdvSTJmcTZsY0RLaGxpQXRsT3o5VkZ1TzNNanh2UnNCdmZzbGdCTHgwMWZF?oc=5",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageCredit": "原始報導縮圖",
-      "citation": "openPR.com｜Mon, 23 Nov 2026 09:05:23 GMT｜Kids E-Scooter Market to Reach US$604.53 Million by 2033 | - openPR.com｜https://news.google.com/rss/articles/CBMilwFBVV95cUxPaS1PeDB6ME8wSVlRQlN3Y3hfZUlNREc2QnZUamp1VWtfTUVRaXJYUllIUGRSUldUaWpmRGtaTUdUN0VGWUs2ZHRmTC1BNVA5Zmw5M3dROEdrb1cxVmRLUWFaZHJ0bEZKOFB6bTdvSTJmcTZsY0RLaGxpQXRsT3o5VkZ1TzNNanh2UnNCdmZzbGdCTHgwMWZF?oc=5｜擷取日 2026-11-24"
-    },
-    {
-      "key": "url:https://news.google.com/rss/articles/CBMikAFBVV95cUxPVG5VTG5pREVlV0JiU01XMy1aVU5ROUtDNFY3TFVsWExKS1RQM1pfZFpVLW1aRU13ZGJMSUp4OVRSR1I3MnhkeXJ6UHRZV3c2Wkg5OVU3MEItck13ajRCYmRlaVJqbmlLekMxczlQX1d5NTVNQTRxSGZySnBvZm5odWxMTGE0RnRfV1RxeXRxZ3HSAZYBQVVfeXFMTlVBZU9qWFFud3I3QlVtcFFrd0FWUHZlMlhXOTVMYXd0Y0RRMjNtcFV0aEIyZkprWXZTb3J0bl9QTzJnTHVPZEhwbUs5TkEtMWNXbUJneG5JeDE5ZjQ1VHpOOVRZV1RyTzUtQXNkQWZwZ2d1QXU5Z2s1OUhLNi1uS3E1aGhjd3ZvT2l2ZXdMYjcyWWNNSVdB?oc=5",
-      "firstSeenAt": "2026-11-24",
-      "publishedAt": "Mon, 23 Nov 2026 06:58:10 GMT",
-      "category": "產業趨勢",
-      "importance": "normal",
-      "region": "全球",
-      "sourceName": "BikeJunction",
-      "sourceFeed": "Google News：供應鏈與市場",
-      "title": "Ampere Records 7,956 E2W Registrations in November 2026, Secures 6% Market Share - BikeJunction",
-      "titleZh": "",
-      "briefZh": "",
-      "summary": "Ampere Records 7,956 E2W Registrations in November 2026, Secures 6% Market Share &nbsp;&nbsp; BikeJunction",
-      "articleUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVG5VTG5pREVlV0JiU01XMy1aVU5ROUtDNFY3TFVsWExKS1RQM1pfZFpVLW1aRU13ZGJMSUp4OVRSR1I3MnhkeXJ6UHRZV3c2Wkg5OVU3MEItck13ajRCYmRlaVJqbmlLekMxczlQX1d5NTVNQTRxSGZySnBvZm5odWxMTGE0RnRfV1RxeXRxZ3HSAZYBQVVfeXFMTlVBZU9qWFFud3I3QlVtcFFrd0FWUHZlMlhXOTVMYXd0Y0RRMjNtcFV0aEIyZkprWXZTb3J0bl9QTzJnTHVPZEhwbUs5TkEtMWNXbUJneG5JeDE5ZjQ1VHpOOVRZV1RyTzUtQXNkQWZwZ2d1QXU5Z2s1OUhLNi1uS3E1aGhjd3ZvT2l2ZXdMYjcyWWNNSVdB?oc=5",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageCredit": "原始報導縮圖",
-      "citation": "BikeJunction｜Mon, 23 Nov 2026 06:58:10 GMT｜Ampere Records 7,956 E2W Registrations in November 2026, Secures 6% Market Share - BikeJunction｜https://news.google.com/rss/articles/CBMikAFBVV95cUxPVG5VTG5pREVlV0JiU01XMy1aVU5ROUtDNFY3TFVsWExKS1RQM1pfZFpVLW1aRU13ZGJMSUp4OVRSR1I3MnhkeXJ6UHRZV3c2Wkg5OVU3MEItck13ajRCYmRlaVJqbmlLekMxczlQX1d5NTVNQTRxSGZySnBvZm5odWxMTGE0RnRfV1RxeXRxZ3HSAZYBQVVfeXFMTlVBZU9qWFFud3I3QlVtcFFrd0FWUHZlMlhXOTVMYXd0Y0RRMjNtcFV0aEIyZkprWXZTb3J0bl9QTzJnTHVPZEhwbUs5TkEtMWNXbUJneG5JeDE5ZjQ1VHpOOVRZV1RyTzUtQXNkQWZwZ2d1QXU5Z2s1OUhLNi1uS3E1aGhjd3ZvT2l2ZXdMYjcyWWNNSVdB?oc=5｜擷取日 2026-11-24"
     }
   ]
 }
